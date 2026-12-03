@@ -4,6 +4,31 @@ This is a development prototype, not a completed physical-device validation.
 The source contains the iPhone/iPad and Vision Pro clients and the native Mac app.
 All commanded motion remains simulated; there is no physical motor transport.
 
+## Build 4 camera follow-up
+
+The Mac permission stall was investigated beyond the initial UI check. System
+Settings showed camera access enabled, but macOS TCC logs rejected the rebuilt
+app against the stored ad-hoc code hash and delayed a new prompt. A standard
+`tccutil reset Camera ai.obliqueresearch.reachable.local` cleared only Reachable's
+stale grant. The new prompt remains delayed in this remote session; capture was
+stopped. Fresh Opal receipt on build 4 is **not verified**. Complete the normal
+macOS camera consent prompt on the Mac before retrying; no camera grant was
+written directly to a system database or bypassed.
+
+The launcher previously rebuilt the ad-hoc executable on every invocation. It
+now reuses the exact executable only when source/toolchain fingerprints match
+and code-signature verification passes. Unchanged-build hash preservation and
+rejection/rebuild of a deliberately modified test bundle both passed. Camera
+authorization now follows [Apple's status-first flow](https://developer.apple.com/documentation/avfoundation/requesting-authorization-to-capture-and-save-media):
+existing grants proceed, denied/restricted access stays blocked, and undecided
+access waits for the normal system response. The signed Mac bundle includes its
+camera entitlement. The permission helper's four authorization states pass, and
+the updated iOS and visionOS device-SDK builds compile. These checks do not
+replace the physical-device or human-camera tests still required below.
+
+Run the cache regression check with `python3 native/scripts/test-build-cache.py`.
+It only creates temporary build artifacts and never opens a camera or app.
+
 | Surface | Observed evidence | Still required |
 |---|---|---|
 | Shared control core | 25 Node tests pass; bounded targets, release, stale input, pending switch and unsupported capabilities | No hardware transport exists |

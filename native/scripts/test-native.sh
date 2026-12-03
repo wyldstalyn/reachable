@@ -8,6 +8,8 @@ bash "$ROOT/scripts/build.sh"
 RES="${REACHABLE_BUILD_DIR:-$HOME/Library/Caches/Reachable}/Reachable.app/Contents/Resources"
 codesign --verify --deep --strict "${RES%/Contents/Resources}"
 node --test "$ROOT"/../test/*.test.mjs
+xcrun swiftc "$ROOT/Sources/CameraAuthorization.swift" "$ROOT/scripts/CameraAuthorizationTests.swift" -framework AVFoundation -o "$BIN/camera-permission"
+"$BIN/camera-permission"
 xcrun swift "$ROOT/scripts/CoreTests.swift" "$RES/intent-core.js" "$ROOT/evidence/camera-hand-trace.jsonl"
 xcrun swiftc "$ROOT/Sources/HandGesture.swift" "$ROOT/scripts/HandTests.swift" -o "$BIN/gesture"
 "$BIN/gesture"

@@ -90,7 +90,7 @@ final class PhoneCamera:NSObject,ObservableObject,AVCaptureVideoDataOutputSample
         guard let device=devices.first(where:{$0.uniqueID==selection}) else {status="No camera available on this device/simulator";return}
         requested=true;startedAt=0;lastFrameAt=0
         status="Requesting camera permission"
-        AVCaptureDevice.requestAccess(for:.video) { allowed in DispatchQueue.main.async {
+        CameraAuthorization.video { allowed in DispatchQueue.main.async {
             guard self.generation==token,self.requested else{return}
             guard allowed else {self.stop();self.status="Camera permission denied · enable in Settings";return}
             self.startedAt=ProcessInfo.processInfo.systemUptime

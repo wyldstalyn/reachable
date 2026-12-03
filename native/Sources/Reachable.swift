@@ -78,8 +78,9 @@ final class CameraModel: NSObject, ObservableObject, AVCaptureVideoDataOutputSam
         guard cameras.indices.contains(webcamIndex) else { status="No webcam detected · connect a USB camera or use this app on your MacBook"; return }
         let camera=cameras[webcamIndex], token=generation
         UserDefaults.standard.set(camera.uniqueID,forKey:"localCameraID")
-        localFrames=0; status="Requesting camera permission for \(camera.localizedName)…"
-        AVCaptureDevice.requestAccess(for:.video) { granted in DispatchQueue.main.async {
+        let authorization=AVCaptureDevice.authorizationStatus(for:.video)
+        localFrames=0; status=authorization == .notDetermined ? "Requesting camera permission for \(camera.localizedName)…" : "Checking camera access for \(camera.localizedName)…"
+        CameraAuthorization.video(status:authorization) { granted in DispatchQueue.main.async {
             guard self.generation == token else { return }
             guard granted else { self.status="Camera permission denied · enable Reachable in System Settings → Privacy & Security → Camera"; return }
             self.localRequested=true; self.lastLocalFrame=ProcessInfo.processInfo.systemUptime

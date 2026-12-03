@@ -17,7 +17,7 @@ final class LiDARTarget:NSObject,ObservableObject,ARSessionDelegate {
     func start() {
         stop();guard supported else { status="LiDAR scene depth unsupported on this device/simulator";return }
         let token=generation
-        AVCaptureDevice.requestAccess(for:.video) { allowed in DispatchQueue.main.async {
+        CameraAuthorization.video { allowed in DispatchQueue.main.async {
             guard self.generation==token else{return}
             guard allowed else {self.status="Camera permission denied";return}
             let config=ARWorldTrackingConfiguration();config.frameSemantics=[.sceneDepth]

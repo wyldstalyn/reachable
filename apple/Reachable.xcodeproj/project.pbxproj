@@ -27,6 +27,7 @@
 		A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DC0729EB400C5A5624183 /* DepthProjection.swift */; };
 		A7C05D83BCA5A020E85E3679 /* lamp-kinematics.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9EB358F14A868354052C15 /* lamp-kinematics.json */; };
 		ADA31A83C62150ECF7BB8F8B /* LiDARTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */; };
+		AFA2F0F5AD7F4CC29BC94AF3 /* CameraAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E9C66B19B42AE1B5CC0B578 /* CameraAuthorization.swift */; };
 		C18666D311C2BA4EEEFC3C55 /* ReachableUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */; };
 		C4C0BA44514D1D10F378EE70 /* lamp-kinematics.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9EB358F14A868354052C15 /* lamp-kinematics.json */; };
 		C5D56E3318C165D10C1629FE /* DepthProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DC0729EB400C5A5624183 /* DepthProjection.swift */; };
@@ -39,6 +40,7 @@
 		ED98902F5D6F8261869C427B /* PhoneCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB2AD3E9274996E57978EAF /* PhoneCamera.swift */; };
 		EDCCED054DCC547FED939941 /* RobotVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149EEAFCE56540134832C458 /* RobotVideo.swift */; };
 		F18C14865CEE263AB2A78334 /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */; };
+		F326FC8AFD03C36DBF7D21C6 /* CameraAuthorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E9C66B19B42AE1B5CC0B578 /* CameraAuthorization.swift */; };
 		F4D796F15F6E029672DEC2ED /* HandGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041246AC95E032C38B8D37BF /* HandGesture.swift */; };
 		F705635D78EB199A2FAFDAC3 /* LiDARTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */; };
 /* End PBXBuildFile section */
@@ -84,6 +86,7 @@
 		7660F93FFF292412078E8572 /* ReachableTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachableTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialHands.swift; sourceTree = "<group>"; };
 		84F0E2CDB5B5D6EE467B186B /* ReachablePhoneUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachablePhoneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E9C66B19B42AE1B5CC0B578 /* CameraAuthorization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAuthorization.swift; sourceTree = "<group>"; };
 		90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReachableUITests.swift; sourceTree = "<group>"; };
 		A587507539B33ABA015699CC /* CameraOrientation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraOrientation.swift; sourceTree = "<group>"; };
 		AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARTarget.swift; sourceTree = "<group>"; };
@@ -116,6 +119,7 @@
 		1CB9EED317C948A124D8C910 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
+				8E9C66B19B42AE1B5CC0B578 /* CameraAuthorization.swift */,
 				A587507539B33ABA015699CC /* CameraOrientation.swift */,
 				CF1DC0729EB400C5A5624183 /* DepthProjection.swift */,
 				041246AC95E032C38B8D37BF /* HandGesture.swift */,
@@ -438,6 +442,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AFA2F0F5AD7F4CC29BC94AF3 /* CameraAuthorization.swift in Sources */,
 				05ED524457E39B01AE17666A /* CameraOrientation.swift in Sources */,
 				A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */,
 				417283C63F58F889CCB9D1FE /* HandGesture.swift in Sources */,
@@ -466,6 +471,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F326FC8AFD03C36DBF7D21C6 /* CameraAuthorization.swift in Sources */,
 				A17B1816F817E7CF348C2536 /* CameraOrientation.swift in Sources */,
 				C5D56E3318C165D10C1629FE /* DepthProjection.swift in Sources */,
 				F4D796F15F6E029672DEC2ED /* HandGesture.swift in Sources */,
@@ -577,7 +583,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 2RN583G436;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -788,7 +794,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 2RN583G436;
 				ENABLE_NS_ASSERTIONS = NO;

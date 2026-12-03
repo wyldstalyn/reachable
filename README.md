@@ -14,7 +14,7 @@ acknowledgement and reports unreachable targets.
 ## Run on MacBook or Mac mini
 
 A prebuilt Apple Silicon development app is available in the
-[v0.2.0-alpha.2 release](https://github.com/wyldstalyn/reachable/releases/tag/v0.2.0-alpha.2).
+[v0.2.0-alpha.3 release](https://github.com/wyldstalyn/reachable/releases/tag/v0.2.0-alpha.3).
 It is ad-hoc signed, not notarized or App Store distributed. The source-build
 route below is repeatable and avoids relying on a downloaded executable.
 
@@ -31,6 +31,8 @@ Or download the GitHub source ZIP, extract it, and double-click
 `native/start.command`. It builds and opens a native SwiftUI/SceneKit app locally.
 No browser, Node server, Python package, robot SDK or robot connection is required
 for local webcams. The build requires macOS 14+; testing so far used macOS 27.3.
+The launcher reuses an unchanged, signature-verified build so normal launches do
+not repeatedly replace the app's camera-consent identity.
 
 1. Choose the built-in, Opal or another camera exposed by macOS.
 2. Click **View local webcam** and approve the normal Camera prompt.
