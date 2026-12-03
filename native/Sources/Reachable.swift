@@ -29,6 +29,7 @@ final class CameraModel: NSObject, ObservableObject, AVCaptureVideoDataOutputSam
     private let queue=DispatchQueue(label:"reachable.camera")
     private var generation=UUID()
     private var captureGeneration: UUID?
+    private var videoOutput:AVCaptureVideoDataOutput?
     private var localCount=0
     private var lastLocalPublish: TimeInterval=0
     private var localName=""
@@ -68,7 +69,7 @@ final class CameraModel: NSObject, ObservableObject, AVCaptureVideoDataOutputSam
         generation=UUID(); localRequested=false; localVisible=false
         tracker.configure(enabled:false,mirror:mirror,source:generation)
         process?.terminate(); process=nil; frame=nil
-        queue.async { self.captureGeneration=nil; self.capture.stopRunning(); self.capture.beginConfiguration(); self.capture.inputs.forEach { self.capture.removeInput($0) }; self.capture.outputs.forEach { self.capture.removeOutput($0) }; self.capture.commitConfiguration() }
+        queue.async { self.captureGeneration=nil; self.videoOutput=nil; self.capture.stopRunning(); self.capture.beginConfiguration(); self.capture.inputs.forEach { self.capture.removeInput($0) }; self.capture.outputs.forEach { self.capture.removeOutput($0) }; self.capture.commitConfiguration() }
         status="Camera off · nothing recorded"
     }
     func webcam() {
@@ -95,14 +96,14 @@ final class CameraModel: NSObject, ObservableObject, AVCaptureVideoDataOutputSam
                     output.setSampleBufferDelegate(self,queue:self.queue)
                     guard self.capture.canAddOutput(output) else { self.capture.commitConfiguration(); throw NSError(domain:"Reachable",code:2,userInfo:[NSLocalizedDescriptionKey:"Cannot receive webcam frames"]) }
                     self.capture.addOutput(output); self.capture.commitConfiguration()
-                    self.captureGeneration=token; self.localCount=0; self.lastLocalPublish=0; self.localName=camera.localizedName
+                    self.captureGeneration=token; self.videoOutput=output; self.localCount=0; self.lastLocalPublish=0; self.localName=camera.localizedName
                     self.capture.startRunning()
                 } catch { DispatchQueue.main.async { guard self.generation == token else { return }; self.stop(); self.status=error.localizedDescription } }
             }
         } }
     }
     func captureOutput(_ output:AVCaptureOutput,didOutput sampleBuffer:CMSampleBuffer,from connection:AVCaptureConnection) {
-        guard let token=captureGeneration else { return }
+        guard let token=captureGeneration,videoOutput === output else { return }
         localCount += 1
         let now=ProcessInfo.processInfo.systemUptime
         if let pixels=CMSampleBufferGetImageBuffer(sampleBuffer) { tracker.pixels(pixels,time:now*1000,source:token) }

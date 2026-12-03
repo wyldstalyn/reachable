@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		05ED524457E39B01AE17666A /* CameraOrientation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A587507539B33ABA015699CC /* CameraOrientation.swift */; };
 		0F08CDAFA6BC400212230060 /* Simulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C029915D863917F9D8D1939 /* Simulation.swift */; };
 		1CD61D68D48051B3978CB46F /* HandVision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292D4191AE470B96F7CC2A06 /* HandVision.swift */; };
 		27FA0BA727D1B293DF530F60 /* SpatialGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3AA9F413D6037B27FA6CB30 /* SpatialGesture.swift */; };
@@ -22,6 +23,7 @@
 		6537164E0CD450676EFD9688 /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */; };
 		8E95F03EE78ACE09E79D7B98 /* RobotVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149EEAFCE56540134832C458 /* RobotVideo.swift */; };
 		94B98B3B90CE097196519285 /* ReachableUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */; };
+		A17B1816F817E7CF348C2536 /* CameraOrientation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A587507539B33ABA015699CC /* CameraOrientation.swift */; };
 		A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DC0729EB400C5A5624183 /* DepthProjection.swift */; };
 		A7C05D83BCA5A020E85E3679 /* lamp-kinematics.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9EB358F14A868354052C15 /* lamp-kinematics.json */; };
 		ADA31A83C62150ECF7BB8F8B /* LiDARTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */; };
@@ -83,6 +85,7 @@
 		7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialHands.swift; sourceTree = "<group>"; };
 		84F0E2CDB5B5D6EE467B186B /* ReachablePhoneUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachablePhoneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReachableUITests.swift; sourceTree = "<group>"; };
+		A587507539B33ABA015699CC /* CameraOrientation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraOrientation.swift; sourceTree = "<group>"; };
 		AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARTarget.swift; sourceTree = "<group>"; };
 		B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandTracker.swift; sourceTree = "<group>"; };
 		B8C5C735F14FB2502DF96A08 /* intent-core.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "intent-core.js"; sourceTree = "<group>"; };
@@ -113,6 +116,7 @@
 		1CB9EED317C948A124D8C910 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
+				A587507539B33ABA015699CC /* CameraOrientation.swift */,
 				CF1DC0729EB400C5A5624183 /* DepthProjection.swift */,
 				041246AC95E032C38B8D37BF /* HandGesture.swift */,
 				B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */,
@@ -434,6 +438,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				05ED524457E39B01AE17666A /* CameraOrientation.swift in Sources */,
 				A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */,
 				417283C63F58F889CCB9D1FE /* HandGesture.swift in Sources */,
 				6537164E0CD450676EFD9688 /* HandTracker.swift in Sources */,
@@ -461,6 +466,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A17B1816F817E7CF348C2536 /* CameraOrientation.swift in Sources */,
 				C5D56E3318C165D10C1629FE /* DepthProjection.swift in Sources */,
 				F4D796F15F6E029672DEC2ED /* HandGesture.swift in Sources */,
 				F18C14865CEE263AB2A78334 /* HandTracker.swift in Sources */,
@@ -571,7 +577,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 2RN583G436;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -782,7 +788,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 2RN583G436;
 				ENABLE_NS_ASSERTIONS = NO;

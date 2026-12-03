@@ -70,8 +70,8 @@ struct OperatorView:View {
                     #if os(iOS)
                     if mode=="hand" {
                         Text("Show one whole open hand, pinch thumb + index, move, then release. Open again after switching robots.").font(.callout)
-                        Picker("Camera",selection:$camera.selection) {ForEach(camera.devices,id:\.uniqueID) {Text($0.localizedName).tag($0.uniqueID)}}.onChange(of:camera.selection) {_,_ in model.stop("camera changed");camera.stop()}
-                        ZStack {Color.black;PhonePreview(camera:camera);fingertips}.frame(height:260).clipShape(RoundedRectangle(cornerRadius:12))
+                        Picker("Camera",selection:$camera.selection) {ForEach(camera.devices,id:\.uniqueID) {Text($0.localizedName).tag($0.uniqueID)}}.onChange(of:camera.selection) {_,_ in if camera.requested {model.stop("camera changed");camera.stop()}}
+                        ZStack {Color.black;PhonePreview(camera:camera).opacity(camera.visible ? 1 : 0);if camera.visible {fingertips}}.frame(height:260).clipShape(RoundedRectangle(cornerRadius:12))
                         Text(camera.status).font(.caption);Text(model.gestureStatus).font(.caption)
                         HStack {Button("Start camera") {model.stop("camera started");camera.start()};Button("Stop camera") {camera.stop();model.stop("camera stopped")}}.buttonStyle(.bordered)
                     }
@@ -88,9 +88,17 @@ struct OperatorView:View {
                     #else
                     if mode=="spatial" {
                         Text("Open your right hand, pinch, then move it to aim. Hand position maps to a virtual plane; this is not remote-world registration.").font(.callout)
-                        Text(hands.status).font(.caption);Text(model.gestureStatus).font(.caption)
+                        Text(hands.supported ? hands.status : "Spatial hand tracking unavailable in this environment").font(.caption);Text(model.gestureStatus).font(.caption)
                         HStack {
-                            Button("Start spatial hands") { Task { await dismissSpace();model.stop("spatial input started");_ = await openSpace(id:"spatial-hands") } }
+                            Button("Start spatial hands") { Task {
+                                await dismissSpace();model.stop("spatial input started")
+                                switch await openSpace(id:"spatial-hands") {
+                                case .opened: break
+                                case .userCancelled: hands.stop();hands.status="Spatial space cancelled · start again when ready"
+                                case .error: hands.stop();hands.status="Could not open spatial space · try again"
+                                @unknown default: hands.stop();hands.status="Spatial space unavailable"
+                                }
+                            } }.disabled(!hands.supported)
                             Button("Stop spatial hands") {model.stop("spatial input stopped");hands.stop();Task {await dismissSpace()} }
                         }.buttonStyle(.bordered)
                     }
@@ -126,7 +134,12 @@ struct OperatorView:View {
         #if os(visionOS)
         .onReceive(hands.$hand) {sample in if mode=="spatial" {model.acceptHand(sample)} }
         #endif
-        .onChange(of:phase) { _,value in if value != .active {stopInputs()} }.onDisappear {stopInputs()}
+        .onChange(of:phase) { _,value in
+            if value != .active {model.stop("inactive")}
+            // System camera/AR permission prompts briefly make a scene inactive.
+            // Keep their pending request alive, but never allow inactive input.
+            if value == .background {stopInputs()}
+        }.onDisappear {stopInputs()}
     }
     private var clutch:some View {
         Text(model.held ? "DRIVING · RELEASE TO STOP" : "HOLD TO DRIVE SIMULATION").font(.headline).frame(maxWidth:.infinity,minHeight:60).background(model.held ? Color.green.opacity(0.4) : Color.blue.opacity(0.2),in:RoundedRectangle(cornerRadius:14)).contentShape(Rectangle())
@@ -135,7 +148,7 @@ struct OperatorView:View {
     private func scene(_ fpv:Bool)->some View {
         VStack(alignment:.leading) {
             Text(fpv ? (model.selected=="reachy" ? "ROBOT FPV · SIMULATED" : "LAMP AIM · VIRTUAL") : "OUTSIDE VIEW").font(.caption.bold())
-            ZStack { SceneView(scene:model.simulation.scene,pointOfView:fpv ? model.simulation.fpvCamera : model.simulation.camera,options:[]);if fpv {Text("＋").font(.title).foregroundStyle(.white).allowsHitTesting(false)} }.frame(height:200).clipShape(RoundedRectangle(cornerRadius:12))
+            ZStack { SceneView(scene:model.simulation.scene,pointOfView:fpv ? model.simulation.fpvCamera : model.simulation.camera,options:[]).accessibilityHidden(true);if fpv {Text("＋").font(.title).foregroundStyle(.white).allowsHitTesting(false)} }.frame(height:200).clipShape(RoundedRectangle(cornerRadius:12))
         }.frame(maxWidth:.infinity)
     }
     private func stopInputs() {

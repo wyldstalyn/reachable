@@ -2,12 +2,42 @@ import XCTest
 
 final class ReachableUITests:XCTestCase {
     let app=XCUIApplication()
-    override func setUpWithError() throws {continueAfterFailure=false;app.launch()}
+    override func setUpWithError() throws {
+        continueAfterFailure=false
+        #if os(iOS)
+        XCUIDevice.shared.orientation = .portrait
+        #endif
+        app.launch()
+    }
     func capture(_ name:String) {let item=XCTAttachment(screenshot:app.screenshot());item.name=name;item.lifetime = .keepAlways;add(item)}
     func find(_ id:String)->XCUIElement {app.descendants(matching:.any).matching(identifier:id).firstMatch}
+    override func tearDownWithError() throws {
+        if (testRun?.failureCount ?? 0)>0 {capture("failure")}
+    }
     func show(_ element:XCUIElement,up:Bool=true) {
-        for _ in 0..<8 {if element.isHittable {return};if up {app.swipeUp()} else {app.swipeDown()}}
-        XCTAssertTrue(element.isHittable,"Control is not reachable: \(element)")
+        for _ in 0..<10 {
+            let window=app.windows.firstMatch.frame,frame=element.frame
+            var top=window.minY+40,bottom=window.maxY-30
+            let clutch=find("clutch")
+            // The fixed drive control already sits inside the app's safe area.
+            // Do not subtract a second phone-sized bottom inset on iPad.
+            if element.identifier == "clutch" {top=window.minY;bottom=window.maxY}
+            if clutch.exists,element.identifier != "clutch" {bottom=min(bottom,clutch.frame.minY-10)}
+            if app.keyboards.firstMatch.exists {bottom=min(bottom,app.keyboards.firstMatch.frame.minY-10)}
+            if window.height<100 {top = -.infinity;bottom = .infinity}
+            if element.isHittable,frame.minY>=top,frame.maxY<=bottom {return}
+            // visionOS requires the scroll view's scene. On iOS the app's
+            // viewport gives stable swipes across rotation and fixed insets.
+            #if os(visionOS)
+            let scroll=app.scrollViews.firstMatch
+            #else
+            let scroll:XCUIElement=app
+            #endif
+            if frame.minY<top {scroll.swipeDown()}
+            else if frame.maxY>bottom {scroll.swipeUp()}
+            else if up {scroll.swipeUp()} else {scroll.swipeDown()}
+        }
+        XCTFail("Control is not fully visible: \(element)")
     }
     func yaw()->Double {
         let label=find("pose-readout").label
@@ -44,7 +74,7 @@ final class ReachableUITests:XCTestCase {
         try XCTSkipUnless(available,"Start the synthetic loopback relay to exercise video receipt")
         let address=find("relay-address");show(address);address.tap()
         app.buttons["Clear relay address"].tap();address.typeText("http://127.0.0.1:18766")
-        let token=find("relay-token");show(token);token.tap();token.typeText("synthetic-test-token\n")
+        let token=find("relay-token");show(token);token.tap();token.typeText("synthetic-test-token")
         let start=app.buttons["Start robot video"];show(start);start.tap()
         XCTAssertTrue(app.staticTexts["SYNTHETIC video fixture · not robot footage"].waitForExistence(timeout:12))
         XCTAssertTrue(find("robot-video-image").exists);capture("06-synthetic-robot-video")
@@ -53,6 +83,16 @@ final class ReachableUITests:XCTestCase {
         XCTAssertFalse(find("robot-video-image").exists)
     }
     #if os(iOS)
+    func testLandscapeTouchControlRemainsReachable() {
+        XCUIDevice.shared.orientation = .landscapeLeft
+        let exhibit=app.buttons["Exhibit"];show(exhibit);exhibit.tap()
+        let clutch=find("clutch");XCTAssertTrue(clutch.isHittable)
+        clutch.press(forDuration:1.3)
+        XCTAssertGreaterThan(yaw(),5,find("interruption").label)
+        XCTAssertTrue(find("command-state").label.contains("STOPPED"))
+        capture("07-landscape-released")
+        XCUIDevice.shared.orientation = .portrait
+    }
     func testUnavailableSensorsAreExplicitInSimulator() {
         let depth=app.buttons["LiDAR target"];show(depth);depth.tap()
         let start=app.buttons["Start LiDAR"];show(start)
@@ -65,7 +105,7 @@ final class ReachableUITests:XCTestCase {
     #else
     func testSpatialModeIsExplicitInSimulator() {
         let spatial=app.buttons["Spatial hand"];show(spatial);spatial.tap()
-        let start=app.buttons["Start spatial hands"];show(start);start.tap()
+        let start=app.buttons["Start spatial hands"];show(start);XCTAssertFalse(start.isEnabled)
         XCTAssertTrue(app.staticTexts["Spatial hand tracking unavailable in this environment"].waitForExistence(timeout:15));capture("04-spatial-unavailable")
         app.buttons["Stop spatial hands"].tap()
     }

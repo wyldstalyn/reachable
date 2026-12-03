@@ -4,6 +4,7 @@
 node_modules/
 **/build*/
 **/evidence/
+!docs/evidence/
 **/vendor/
 **/.venv/
 **/__pycache__/

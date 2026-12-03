@@ -8,12 +8,13 @@ import QuartzCore
     @Published var status="Spatial hands off"
     @Published var hand=HandObservation.lost(0,"Open right hand, then pinch")
     @Published var active=false
+    var supported:Bool {HandTrackingProvider.isSupported && WorldTrackingProvider.isSupported}
     private var session:ARKitSession?
     private var filter=SpatialGesture()
     func stop() {session?.stop();session=nil;active=false;filter.reset();hand = .lost(ProcessInfo.processInfo.systemUptime*1000,"Spatial hands stopped");status="Spatial hands off"}
     func run() async {
         stop()
-        guard HandTrackingProvider.isSupported,WorldTrackingProvider.isSupported else {status="Spatial hand tracking unavailable in this environment";return}
+        guard supported else {status="Spatial hand tracking unavailable in this environment";return}
         let current=ARKitSession(),hands=HandTrackingProvider(),world=WorldTrackingProvider()
         session=current
         let permissions=await current.requestAuthorization(for:[.handTracking,.worldSensing])

@@ -14,7 +14,7 @@ acknowledgement and reports unreachable targets.
 ## Run on MacBook or Mac mini
 
 A prebuilt Apple Silicon development app is available in the
-[v0.2.0-alpha.1 release](https://github.com/wyldstalyn/reachable/releases/tag/v0.2.0-alpha.1).
+[v0.2.0-alpha.2 release](https://github.com/wyldstalyn/reachable/releases/tag/v0.2.0-alpha.2).
 It is ad-hoc signed, not notarized or App Store distributed. The source-build
 route below is repeatable and avoids relying on a downloaded executable.
 
@@ -91,6 +91,8 @@ An independent **Start robot FPV** panel on Mac lets the webcam remain your hand
 input. The Apple clients use an opt-in, token-protected LAN receiver; see the
 [robot-video setup](apple/README.md#real-robot-fpv). Real footage stays separate
 from the simulated head because physical movement is disabled.
+
+The [48-second generated-hand walkthrough](https://github.com/wyldstalyn/reachable/releases/download/v0.2.0-alpha.2/Reachable-synthetic-hand-walkthrough.mp4) shows open → pinch → aim → release, switching embodiments, and stale-input recovery. It is an offline instructional replay using the real detector, not live webcam or hardware evidence.
 
 Current validation details are in [the test matrix](docs/TEST-MATRIX.md).
 

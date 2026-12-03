@@ -1,35 +1,80 @@
 # Validation matrix — December 3, 2026
 
 This is a development prototype, not a completed physical-device validation.
+The source contains the iPhone/iPad and Vision Pro clients and the native Mac app.
+All commanded motion remains simulated; there is no physical motor transport.
 
 | Surface | Observed evidence | Still required |
 |---|---|---|
 | Shared control core | 25 Node tests pass; bounded targets, release, stale input, pending switch and unsupported capabilities | No hardware transport exists |
-| Native Mac | Fresh exported source builds; 36 model checks (including idle publication), 11 FPV and 11 generated-image Vision checks pass | Public arm64 ZIP downloaded again; checksum and extracted signature verified. Current human trials on each camera and smooth continuous control remain required |
-| Generated-hand streaming | Pixel-buffer movement/safety checks pass with one hold interruption; JPEG run failed fresh recovery under concurrent host load | Repeat at settled load; investigate further if reproduced. The 200 ms watchdog is unchanged |
-| iPhone simulator | 7 hosted unit tests and 2 UI workflows pass on the earlier UI revision; before/after screenshots show 24.2° commanded aim, release and lamp limits | Final receiver/keyboard revision UI rerun; end-to-end robot-video receipt |
-| iPad simulator | 7 hosted unit tests pass | UI run hit prolonged animation waits; subsequent attempt timed out booting. Idle redraws removed. Final UI rerun pending |
-| Vision Pro simulator | Earlier 6 hosted unit tests pass; current app + unit/UI test targets compile for arm64 simulator | Final runtime/UI pass, including receive-only video panel |
-| Physical iPhone/LiDAR | Current arm64 iOS device build succeeds without signing. Paired phone found; Developer Mode disabled; earlier lock probe was locked | Install, camera permission, live hand/depth projection, interruption and orientation checks |
-| Physical iPad | Paired device unavailable | Install, live camera workflow; capability-gate LiDAR on actual device |
-| Physical Vision Pro | Current arm64 visionOS device build succeeds without signing; paired headset unavailable | Install, hand/world authorization, immersive tracking and interruption checks |
-| MacBook webcam | Downloadable native source; local webcam uses standard AVFoundation | Fresh build and human gesture test on the MacBook |
-| Mac mini Opal | Prior live frame receipt on Opal C1/Composer; generated images exercise the real detector | Fresh human hand trial for each camera |
-| Robot FPV | Native Mac UI received live video alongside simulated aim; lamp switch stopped the viewer. Receive-only Reachy probe: 11 frames in 15.08 seconds; no audio, recording or motor output | Smooth FPV and end-to-end receipt on physical Apple clients |
-| LAN video relay | 2 Python tests pass: authentication/read-only routing, frame-size validation and stale frame removal. Apple image/endpoint unit checks pass on iPad | UI loopback receipt test remains pending; no remote internet deployment claimed |
+| Native Mac | Source builds; 36 model checks, 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera and sustained continuous control |
+| Generated-hand streaming | Latest short asynchronous run passes both pixel-buffer and JPEG paths: zero unintended held interruptions, all three held checkpoints active, one required held-switch stop per source. Maximum accepted delivery: 17.15 ms / 24.95 ms | Longer runs and real human camera trials; earlier timing failures remain relevant |
+| iPhone simulator | 9 hosted tests pass. Four UI workflows covered: portrait aim/switch/limits/release, landscape drive, unavailable sensors, synthetic robot-video receipt/stop | Physical camera and LiDAR tests; simulator receipt is not real robot footage |
+| iPad simulator | 9 hosted tests pass. Four UI workflows covered, including landscape and synthetic video start/stop | Physical camera, USB camera and supported-device LiDAR tests |
+| Vision Pro simulator | 9 hosted tests pass. Three UI workflows covered: aim/switch/limits/release, explicit unavailable spatial tracking, synthetic video start/stop | Physical headset authorization, gaze/pinch and immersive hand/world tracking |
+| Physical iPhone/LiDAR | Paired phone reached over LAN at 01:55 PST; Developer Mode still disabled. Final unsigned arm64 device-SDK build passes | Enable Developer Mode on the phone, then install and test camera/depth, permissions, interruptions and rotation |
+| Physical iPad | Paired device unavailable at 01:55 PST | Install and live camera workflow; capability-gate LiDAR on the actual device |
+| Physical Vision Pro | Paired headset unavailable at 01:55 PST. Final unsigned arm64 device-SDK build passes | Install, hand/world authorization, immersive tracking and interruption checks |
+| MacBook webcam | Downloadable native source; local webcam uses standard AVFoundation | Build and human gesture test on the MacBook; no executable remote MacBook connection was available in this session |
+| Mac mini Opal | Prior actual frame receipt on Opal C1/Composer; generated images exercise the real detector | Fresh human hand trial on each camera |
+| Robot FPV | Native Mac UI received actual Reachy video alongside simulated aim; lamp switch stopped the viewer. Receive-only probe: 11 frames in 15.08 seconds; no audio, recording or motor output | Smooth real FPV and end-to-end receipt on physical Apple clients |
+| LAN video relay | Python tests pass for authentication/read-only routing, frame-size validation and stale frame removal. Apple image/endpoint checks and synthetic loopback UI receipt pass on all three simulator types | Physical LAN-client receipt; no remote internet deployment claimed |
 
-The host ran concurrent simulator workloads. At the user's coordinated request,
-Reachable simulator testing was paused around 00:26 PST on December 3 and its
-three dedicated simulators were shut down. No shared CoreSimulator service was
-restarted. Runtime checks resume after the coordinated endurance run; compiling
-source does not count as running those tests.
+## What changed after failures
 
-Camera, LiDAR and headset capability cannot be proven by simulator tests.
-A safe stop during a timing gap is correct, but it is not a smooth-control pass.
-No physical motor commands are enabled on any platform. Motor-output-off means
-Reachable does not send commands; it does not disable motors owned by other apps.
+- iOS camera orientation now uses the device rotation coordinator rather than
+  forcing external cameras into portrait. Analysis and preview share quarter-turn
+  orientation. Rotation requires a fresh open hand; actual camera rotation still
+  requires device validation.
+- Camera disconnection/interruption stops capture, stale preview is hidden, and
+  callbacks from removed camera outputs are rejected on both Mac and iOS.
+- A system permission prompt stops movement without cancelling its pending camera
+  request. Backgrounding still stops inputs and robot video.
+- Noninteractive SceneKit geometry is excluded from accessibility navigation;
+  accessible target buttons and pose/status text remain available.
+- UI tests now account for the fixed clutch and keyboard, avoid an extra bottom
+  inset on iPad, and address the correct scroll surface on visionOS. The iPad
+  keyboard-dismissal stall is retained as a failed run; connecting with the
+  keyboard open passed. This is not proof that all keyboard behavior is resolved.
+- The streaming report now counts the mandatory held-device-switch stop separately
+  from unintended held interruptions. No production freshness limit was relaxed.
 
-## Reproduce
+Earlier JPEG runs failed fresh pinch/recovery during delayed delivery, and earlier
+simulator runs failed due to boot timeouts, keyboard animation waits or test scroll
+navigation. They were not relabeled as passes. The final hand-streaming run used
+all simulators shut down (host load average about 39), the production asynchronous
+tracker and real monotonic time. Its generated camera supplied 30 fps; inference
+was throttled by the normal tracker. This is a short functional/timing check, not
+an endurance result or a human webcam trial. A safe stop during a timing gap is
+correct but is not smooth continuous control.
+
+The coordinated simulator pause was released before these checks. Tests ran
+sequentially and dedicated simulators were shut down afterward. No shared
+CoreSimulator service was restarted.
+
+## Evidence and reproduction
+
+Retained local result bundles under `apple/evidence/`:
+
+- `iPhone-full-04.xcresult`: hosted checks and earlier UI results; receiver setup failed.
+- `iPhone-ui-08.xcresult`: receiver, touch/switch/limits and sensor checks passed;
+  landscape scrolling failed after a test helper change.
+- `iPhone-landscape-09.xcresult`: landscape passed after restoring iOS scrolling.
+- `iPad-full-06.xcresult`: hosted, landscape and unavailable-sensor checks passed;
+  keyboard wait and an overly strict test inset failed.
+- `iPad-recheck-07.xcresult`: receiver and aim/switch/limits/release passed.
+- `Vision-full-05.xcresult`: hosted and unsupported-spatial UI checks passed;
+  whole-application scroll automation failed.
+- `Vision-recheck-06.xcresult`: receiver and aim/switch/limits/release passed.
+
+The latest generated-hand report and per-source traces are in
+[`docs/evidence/`](evidence/). They contain synthetic gesture/target metadata only.
+Simulator screenshots contain synthetic scene/fixture imagery, not home footage.
+
+iPad before and after a short hold followed by release (the latter correctly
+remains NOT ALIGNED because the operator released before reaching the target):
+
+<img src="screenshots/ipad-fpv-before.png" width="280" alt="iPad before aiming at Exhibit"> <img src="screenshots/ipad-fpv-released.png" width="280" alt="iPad stopped at 19.5 degrees toward a requested 24.2 degrees">
 
 ```sh
 node --test test/*.test.mjs
@@ -38,14 +83,20 @@ python3 native/scripts/test_fpv_relay.py
 ```
 
 The native script exits 1 for a functional failure, 2 for interrupted continuous
-control with other checks passed, and 0 for all covered checks passed. Keep the
-per-source traces, which contain only synthetic target/gesture metadata.
+control with other checks passed, and 0 for all covered checks passed.
 
-For Apple UI video testing, run `python3 native/scripts/fpv_test_server.py` in a
+For Apple UI video tests, first run `python3 native/scripts/fpv_test_server.py` in a
 separate terminal. It serves an explicitly synthetic JPEG on loopback only, never
-opens a camera, and stops with Ctrl-C. Without it the receipt UI test is skipped,
-not marked passed. Use `xcodebuild test` with the target simulator destination and
-`-parallel-testing-enabled NO -collect-test-diagnostics never`. Avoid concurrent
-simulator endurance workloads when measuring live control timing.
+opens a camera, and stops with Ctrl-C. Without it, receipt is skipped rather than
+passed. Run `xcodebuild test` with the selected simulator destination and
+`-parallel-testing-enabled NO -collect-test-diagnostics never`.
 
-Mac entry point verified through `native/start.command`: actual UI drove Exhibit to yaw 0.423 rad, released, switched to Lamp with the same target, then reported edge yaw 0.611 rad unreachable with commanded yaw bounded at 0.524 rad. Real robot video was received in the independent panel; no screenshot of home footage was saved. Cameras were off at the end.
+Mac entry point previously verified through `native/start.command`: actual UI
+drove Exhibit to yaw 0.423 rad, released, switched to Lamp with the same target,
+then reported edge yaw 0.611 rad unreachable with commanded yaw bounded at 0.524
+rad. Actual robot video appeared independently; no screenshot of home footage was
+saved. Cameras were off afterward.
+
+Camera, LiDAR and headset capability cannot be proven by simulator tests. The
+SPECS Lens Studio Preview remains a separate, unverified integration. Reachable
+sends no motor commands; it does not disable motors owned by other apps.

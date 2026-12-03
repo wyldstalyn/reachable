@@ -1,5 +1,6 @@
 import XCTest
 import UIKit
+import AVFoundation
 import simd
 #if os(visionOS)
 @testable import ReachableVision
@@ -18,6 +19,24 @@ final class ReachableTests:XCTestCase {
         XCTAssertNotNil(frame().image(after:0))
         XCTAssertNil(frame().image(after:1));XCTAssertNil(frame(2,1600).image(after:1));XCTAssertNil(frame(2,0,true).image(after:1));XCTAssertNil(frame(2,0,false,"unknown").image(after:1))
     }
+    func testCameraOrientationUsesDeviceAngles() {
+        XCTAssertEqual(CameraOrientation.quarterTurn(0),0) // External camera, no forced portrait rotation.
+        XCTAssertEqual(CameraOrientation.quarterTurn(89.8),90)
+        XCTAssertEqual(CameraOrientation.quarterTurn(180.2),180)
+        XCTAssertEqual(CameraOrientation.quarterTurn(-90),270)
+        XCTAssertEqual(CameraOrientation.quarterTurn(359.9),0)
+    }
+    #if os(iOS)
+    func testStoppedCameraDoesNotRestartOnSessionEvents() {
+        let camera=PhoneCamera()
+        camera.stop()
+        XCTAssertFalse(camera.visible);XCTAssertFalse(camera.requested)
+        XCTAssertEqual(camera.hand.phase,"lost")
+        NotificationCenter.default.post(name:AVCaptureSession.wasInterruptedNotification,object:camera.session)
+        XCTAssertFalse(camera.requested) // An unsolicited session event never starts capture.
+        XCTAssertEqual(camera.status,"Camera off · no recording")
+    }
+    #endif
     func testDepthProjectionAndInvalidSamples() {
         let k=simd_float3x3(SIMD3(500,0,0),SIMD3(0,500,0),SIMD3(500,500,1)), identity=matrix_identity_float4x4
         func project(_ uv:SIMD2<Float>,_ depth:Float=2,_ confidence:UInt8=2)->[Double]? {DepthProjection.target(uv:uv,depth:depth,confidence:confidence,intrinsics:k,imageSize:SIMD2(1000,1000),camera:identity,view:identity)}

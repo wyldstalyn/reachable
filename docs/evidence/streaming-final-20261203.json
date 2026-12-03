@@ -1,0 +1,58 @@
+[
+  {
+    "clock" : "real monotonic clock and production asynchronous tracker",
+    "continuousHoldVerified" : true,
+    "expectedHeldSwitchStops" : 1,
+    "heldCheckpointActive" : [
+      true,
+      true,
+      true
+    ],
+    "input" : "AI-generated hand images",
+    "interruptionsWhilePinched" : 0,
+    "maxAcceptedDeliveryMs" : 17.148541808128357,
+    "medianDeliveryMs" : 4.4026248455047607,
+    "noHandStopped" : true,
+    "phases" : {
+      "closing" : 8,
+      "lost" : 6,
+      "open" : 39,
+      "pinched" : 42
+    },
+    "physicalOutput" : false,
+    "reachyAndLamp" : true,
+    "receivedObservations" : 95,
+    "releaseAndStaleStopped" : true,
+    "source" : "pixel-buffer",
+    "switchWhilePinchedBlocked" : true,
+    "syntheticCameraFps" : 30
+  },
+  {
+    "clock" : "real monotonic clock and production asynchronous tracker",
+    "continuousHoldVerified" : true,
+    "expectedHeldSwitchStops" : 1,
+    "heldCheckpointActive" : [
+      true,
+      true,
+      true
+    ],
+    "input" : "AI-generated hand images",
+    "interruptionsWhilePinched" : 0,
+    "maxAcceptedDeliveryMs" : 24.953041672706604,
+    "medianDeliveryMs" : 9.140458345413208,
+    "noHandStopped" : true,
+    "phases" : {
+      "closing" : 8,
+      "lost" : 6,
+      "open" : 36,
+      "pinched" : 43
+    },
+    "physicalOutput" : false,
+    "reachyAndLamp" : true,
+    "receivedObservations" : 93,
+    "releaseAndStaleStopped" : true,
+    "source" : "jpeg",
+    "switchWhilePinchedBlocked" : true,
+    "syntheticCameraFps" : 30
+  }
+]

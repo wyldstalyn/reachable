@@ -22,13 +22,13 @@ import ImageIO
             }
             let model=OperatorModel(resourceDirectory:resources,autoTick:true,isActive:{true}), tracker=HandTracker(), source=UUID()
             var received=0, latencies=[Double](), phases=[String:Int](), trace=[[String:Any]]()
-            var lastTime=0.0
+            var lastTime=0.0, stage="warm-up"
             tracker.onObservation={ o in
                 received += 1;phases[o.phase,default:0] += 1
                 if o.thumb != nil { latencies.append(ProcessInfo.processInfo.systemUptime*1000-o.time) }
                 let before=model.state!.reason
                 model.acceptHand(o)
-                trace.append(["time":o.time,"gap":o.time-lastTime,"age":ProcessInfo.processInfo.systemUptime*1000-o.time,"phase":o.phase,"before":before,"after":model.state!.reason,"active":model.state!.active,"ready":model.state!.ready,"gesture":model.gestureStatus])
+                trace.append(["stage":stage,"device":model.state!.device,"time":o.time,"gap":o.time-lastTime,"age":ProcessInfo.processInfo.systemUptime*1000-o.time,"phase":o.phase,"before":before,"after":model.state!.reason,"active":model.state!.active,"ready":model.state!.ready,"gesture":model.gestureStatus])
                 lastTime=o.time
             }
             func check(_ condition:Bool,_ message:String) {
@@ -59,32 +59,36 @@ import ImageIO
             }
 
             // Warm-up and deliberate release, followed by actual asynchronous inference.
-            send("open",15);send("pinch",10)
+            send("open",15);stage="reachy-hold";send("pinch",10)
             var heldCheckpoints=[model.state!.active]
             check(trace.contains { $0["active"] as? Bool == true } && model.state!.pose[0]>0.1,"\(kind): real-time Vision did not drive Reachy")
-            model.selected="lamp";model.switchDevice();let stopped=model.state!.pose
+            stage="switch-held";model.selected="lamp";model.switchDevice();let stopped=model.state!.pose
             send("pinch",5)
             check(!model.state!.active && model.state!.pose==stopped,"\(kind): held switch moved Lamp")
             let lampBegin=trace.count
-            send("open",5);send("pinch",10);heldCheckpoints.append(model.state!.active)
+            stage="lamp-open";send("open",5);stage="lamp-hold";send("pinch",10);heldCheckpoints.append(model.state!.active)
             check(trace[lampBegin...].contains { $0["active"] as? Bool == true } && model.state!.pose[0]>0.1,"\(kind): fresh pinch did not drive Lamp")
-            send("open",3);let released=model.state!.pose
+            stage="release";send("open",3);let released=model.state!.pose
             RunLoop.current.run(until:Date().addingTimeInterval(0.35))
             check(!model.state!.active && model.state!.pose==released,"\(kind): release did not freeze")
-            send("pinch",4);check(!model.state!.active,"\(kind): stale held input rearmed")
+            stage="stale-held";send("pinch",4);check(!model.state!.active,"\(kind): stale held input rearmed")
             let recoveryBegin=trace.count
-            send("open",3);send("pinch",6);heldCheckpoints.append(model.state!.active)
+            stage="recovery-open";send("open",3);stage="recovery-hold";send("pinch",6);heldCheckpoints.append(model.state!.active)
             check(trace[recoveryBegin...].contains { $0["active"] as? Bool == true },"\(kind): fresh recovery failed")
-            send("blank",3);check(!model.state!.active,"\(kind): lost hand still driving")
+            stage="hand-lost";send("blank",3);check(!model.state!.active,"\(kind): lost hand still driving")
             producer.cancel();tracker.configure(enabled:false,mirror:false,source:UUID());model.timer?.invalidate()
             let sorted=latencies.sorted()
-            let dropouts=zip(trace,trace.dropFirst()).filter { a,b in a["active"] as? Bool == true && b["active"] as? Bool == false && b["phase"] as? String == "pinched" }.count
+            let transitions=zip(trace,trace.dropFirst()).filter { a,b in a["active"] as? Bool == true && b["active"] as? Bool == false && b["phase"] as? String == "pinched" }
+            // A required stop when selecting another embodiment is not a live
+            // tracking failure. Preserve/count it separately from held dropouts.
+            let expectedSwitchStops=transitions.filter { a,b in a["device"] as? String != b["device"] as? String && b["stage"] as? String == "switch-held" }.count
+            let dropouts=transitions.count-expectedSwitchStops
             let continuous=heldCheckpoints.allSatisfy { $0 } && dropouts==0
             interrupted = interrupted || !continuous
             if CommandLine.arguments.count>3 {
                 try JSONSerialization.data(withJSONObject:trace,options:[.prettyPrinted,.sortedKeys]).write(to:URL(fileURLWithPath:CommandLine.arguments[3]+"."+kind+".trace.json"))
             }
-            let report:[String:Any]=["source":kind,"continuousHoldVerified":continuous,"heldCheckpointActive":heldCheckpoints,"interruptionsWhilePinched":dropouts,"input":"AI-generated hand images","clock":"real monotonic clock and production asynchronous tracker","syntheticCameraFps":30,"receivedObservations":received,"phases":phases,"medianDeliveryMs":sorted[sorted.count/2],"maxAcceptedDeliveryMs":sorted.last!,"reachyAndLamp":true,"switchWhilePinchedBlocked":true,"releaseAndStaleStopped":true,"noHandStopped":true,"physicalOutput":model.state!.hardware]
+            let report:[String:Any]=["source":kind,"continuousHoldVerified":continuous,"heldCheckpointActive":heldCheckpoints,"interruptionsWhilePinched":dropouts,"expectedHeldSwitchStops":expectedSwitchStops,"input":"AI-generated hand images","clock":"real monotonic clock and production asynchronous tracker","syntheticCameraFps":30,"receivedObservations":received,"phases":phases,"medianDeliveryMs":sorted[sorted.count/2],"maxAcceptedDeliveryMs":sorted.last!,"reachyAndLamp":true,"switchWhilePinchedBlocked":true,"releaseAndStaleStopped":true,"noHandStopped":true,"physicalOutput":model.state!.hardware]
             reports.append(report);print(String(data:try JSONSerialization.data(withJSONObject:report,options:.sortedKeys),encoding:.utf8)!);fflush(stdout)
         }
         if CommandLine.arguments.count>3 { try JSONSerialization.data(withJSONObject:reports,options:[.prettyPrinted,.sortedKeys]).write(to:URL(fileURLWithPath:CommandLine.arguments[3])) }
