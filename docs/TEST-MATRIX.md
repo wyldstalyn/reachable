@@ -7,7 +7,7 @@ All commanded motion remains simulated; there is no physical motor transport.
 | Surface | Observed evidence | Still required |
 |---|---|---|
 | Shared control core | 25 Node tests pass; bounded targets, release, stale input, pending switch and unsupported capabilities | No hardware transport exists |
-| Native Mac | Source builds; 36 model checks, 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera and sustained continuous control |
+| Native Mac | Fresh GitHub clone builds; public alpha.2 ZIP downloaded, SHA-256 and extracted signature verified; build 3 reopened through `native/start.command`. 36 model checks, 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera and sustained continuous control |
 | Generated-hand streaming | Latest short asynchronous run passes both pixel-buffer and JPEG paths: zero unintended held interruptions, all three held checkpoints active, one required held-switch stop per source. Maximum accepted delivery: 17.15 ms / 24.95 ms | Longer runs and real human camera trials; earlier timing failures remain relevant |
 | iPhone simulator | 9 hosted tests pass. Four UI workflows covered: portrait aim/switch/limits/release, landscape drive, unavailable sensors, synthetic robot-video receipt/stop | Physical camera and LiDAR tests; simulator receipt is not real robot footage |
 | iPad simulator | 9 hosted tests pass. Four UI workflows covered, including landscape and synthetic video start/stop | Physical camera, USB camera and supported-device LiDAR tests |
@@ -16,7 +16,7 @@ All commanded motion remains simulated; there is no physical motor transport.
 | Physical iPad | Paired device unavailable at 01:55 PST | Install and live camera workflow; capability-gate LiDAR on the actual device |
 | Physical Vision Pro | Paired headset unavailable at 01:55 PST. Final unsigned arm64 device-SDK build passes | Install, hand/world authorization, immersive tracking and interruption checks |
 | MacBook webcam | Downloadable native source; local webcam uses standard AVFoundation | Build and human gesture test on the MacBook; no executable remote MacBook connection was available in this session |
-| Mac mini Opal | Prior actual frame receipt on Opal C1/Composer; generated images exercise the real detector | Fresh human hand trial on each camera |
+| Mac mini Opal | Prior actual frame receipt on Opal C1/Composer. Current build 3 stayed at Requesting camera permission; request was stopped and no fresh frame receipt is claimed | Complete the normal camera permission flow, then fresh human hand trials on each camera |
 | Robot FPV | Native Mac UI received actual Reachy video alongside simulated aim; lamp switch stopped the viewer. Receive-only probe: 11 frames in 15.08 seconds; no audio, recording or motor output | Smooth real FPV and end-to-end receipt on physical Apple clients |
 | LAN video relay | Python tests pass for authentication/read-only routing, frame-size validation and stale frame removal. Apple image/endpoint checks and synthetic loopback UI receipt pass on all three simulator types | Physical LAN-client receipt; no remote internet deployment claimed |
 
@@ -91,11 +91,13 @@ opens a camera, and stops with Ctrl-C. Without it, receipt is skipped rather tha
 passed. Run `xcodebuild test` with the selected simulator destination and
 `-parallel-testing-enabled NO -collect-test-diagnostics never`.
 
-Mac entry point previously verified through `native/start.command`: actual UI
+Mac build 3 entry point reverified through `native/start.command`: actual UI
 drove Exhibit to yaw 0.423 rad, released, switched to Lamp with the same target,
 then reported edge yaw 0.611 rad unreachable with commanded yaw bounded at 0.524
-rad. Actual robot video appeared independently; no screenshot of home footage was
-saved. Cameras were off afterward.
+rad. Actual robot video appeared independently in the earlier pass; no screenshot of
+home footage was saved. Build 3 repeated the visible aim, release, switch and
+bounds checks, but its Opal permission request remained pending and was stopped.
+Cameras were off afterward.
 
 Camera, LiDAR and headset capability cannot be proven by simulator tests. The
 SPECS Lens Studio Preview remains a separate, unverified integration. Reachable
