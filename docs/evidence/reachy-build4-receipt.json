@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-03T06:30:00-08:00",
+  "app_build": 4,
+  "observation": "passive native app accessibility status",
+  "source": "actual Reachy camera",
+  "decoded_frame_counters": [
+    18,
+    30
+  ],
+  "saved_frames": 0,
+  "detector_reported_states": [
+    "Two hands detected \u00b7 use one hand to drive",
+    "No hand \u00b7 show one whole hand to the active camera"
+  ],
+  "simulation_command_estimate": [
+    0.0,
+    0.0
+  ],
+  "stream_stale_warning_observed": true,
+  "single_hand_aim_release_verified": false,
+  "smooth_stream_verified": false,
+  "physical_motor_output": false
+}
