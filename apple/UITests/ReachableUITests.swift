@@ -43,10 +43,7 @@ final class ReachableUITests:XCTestCase {
         wait(for:[ready],timeout:4)
         try XCTSkipUnless(available,"Start the synthetic loopback relay to exercise video receipt")
         let address=find("relay-address");show(address);address.tap()
-        address.press(forDuration:1)
-        // Select-all avoids assuming the current hostname's length.
-        if app.menuItems["Select All"].exists {app.menuItems["Select All"].tap()} else {address.tap(withNumberOfTaps:3,numberOfTouches:1)}
-        address.typeText(String(repeating:XCUIKeyboardKey.delete.rawValue,count:60)+"http://127.0.0.1:18766")
+        app.buttons["Clear relay address"].tap();address.typeText("http://127.0.0.1:18766")
         let token=find("relay-token");show(token);token.tap();token.typeText("synthetic-test-token\n")
         let start=app.buttons["Start robot video"];show(start);start.tap()
         XCTAssertTrue(app.staticTexts["SYNTHETIC video fixture · not robot footage"].waitForExistence(timeout:12))

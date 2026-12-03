@@ -13,6 +13,12 @@ acknowledgement and reports unreachable targets.
 
 ## Run on MacBook or Mac mini
 
+A prebuilt Apple Silicon development app is available in the
+[v0.2.0-alpha.1 release](https://github.com/wyldstalyn/reachable/releases/tag/v0.2.0-alpha.1).
+It is ad-hoc signed, not notarized or App Store distributed. The source-build
+route below is repeatable and avoids relying on a downloaded executable.
+
+
 Install Apple's Xcode command line tools if needed, then:
 
 ```sh

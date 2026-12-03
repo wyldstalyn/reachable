@@ -279,7 +279,7 @@ struct ContentView: View {
                     HStack { Button("View local webcam") { camera.webcam() }; Button("Refresh cameras") { camera.refreshCameras() }; Button("Stop video") { camera.stop() } }
                     Text("Opal, MacBook and Reachy video use the same gesture. Pinch position maps onto a virtual plane 1 m ahead—not measured depth. No recording, uploads or physical motor connection.").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
                     Divider()
-                    Text("ROBOT FPV · LIVE CAMERA").font(.headline)
+                    Text("ROBOT CAMERA · RECEIVE ONLY").font(.headline)
                     if model.selected == "reachy" {
                         if let frame=robotVideo.frame {Image(nsImage:frame).resizable().scaledToFit().frame(height:200)}
                         Text(robotVideo.status).font(.caption)

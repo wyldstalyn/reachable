@@ -45,10 +45,12 @@ struct RobotFrame:Decodable {
             var sequence = -1
             while !Task.isCancelled {
                 do {
+                    let requestStarted=ProcessInfo.processInfo.systemUptime
                     let (data,response)=try await session.data(for:request)
                     guard !Task.isCancelled else{return}
                     guard let http=response as? HTTPURLResponse,http.statusCode==200,data.count<=2_800_000 else {throw URLError(.badServerResponse)}
                     let frame=try JSONDecoder().decode(RobotFrame.self,from:data)
+                    guard frame.ageMs + (ProcessInfo.processInfo.systemUptime-requestStarted)*1000 <= 1500 else {image=nil;status="STALE robot video · not live";try await Task.sleep(nanoseconds:250_000_000);continue}
                     if frame.sequence==sequence && frame.state=="live" && frame.ageMs<=1500 && frame.ageMs>=0 && !frame.motors && !frame.audio && !frame.recording && frame.source==source {
                         try await Task.sleep(nanoseconds:250_000_000);continue
                     }

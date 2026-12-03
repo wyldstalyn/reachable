@@ -21,6 +21,8 @@ struct OperatorView:View {
     @State private var mode="touch"
     @State private var view="fpv"
     @State private var touchInProgress=false
+    private enum RelayField:Hashable {case address,token}
+    @FocusState private var relayFocus:RelayField?
     @Environment(\.scenePhase) private var phase
     #if os(visionOS)
     @EnvironmentObject private var hands:SpatialHands
@@ -98,11 +100,14 @@ struct OperatorView:View {
                     Text("ROBOT CAMERA · RECEIVE ONLY").font(.caption.bold())
                     if model.selected=="reachy" {
                         Text("Live robot footage is independent of the simulation above. Physical movement stays off. Start the FPV relay on your Mac, then enter its local address and session token.").font(.caption)
-                        TextField("Local relay: http://your-mac.local:8766",text:$robotVideo.address).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("relay-address")
-                        SecureField("Relay session token",text:$robotVideo.token).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("relay-token")
+                        HStack {
+                        TextField("Local relay: http://your-mac.local:8766",text:$robotVideo.address).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("relay-address").focused($relayFocus,equals:.address).submitLabel(.next).onSubmit {relayFocus = .token}
+                            Button {robotVideo.stop();robotVideo.address="";relayFocus = .address} label: {Image(systemName:"xmark.circle.fill")}.accessibilityLabel("Clear relay address")
+                        }
+                        SecureField("Relay session token",text:$robotVideo.token).textInputAutocapitalization(.never).autocorrectionDisabled().accessibilityIdentifier("relay-token").focused($relayFocus,equals:.token).submitLabel(.done).onSubmit {relayFocus=nil}
                         if let image=robotVideo.image {Image(uiImage:image).resizable().scaledToFit().frame(maxHeight:260).accessibilityIdentifier("robot-video-image")}
                         Text(robotVideo.status).font(.caption).accessibilityIdentifier("robot-video-status")
-                        HStack {Button("Start robot video") {robotVideo.start()};Button("Stop robot video") {robotVideo.stop()}}.buttonStyle(.bordered)
+                        HStack {Button("Start robot video") {relayFocus=nil;robotVideo.start()};Button("Stop robot video") {robotVideo.stop()}}.buttonStyle(.bordered)
                         Text("Trusted local network only. Token is kept in memory; video is not saved. This is not an internet remote-service connection.").font(.caption).foregroundStyle(.secondary)
                     } else {Text("Lamp camera not verified. The virtual aim view does not claim real lamp footage.").font(.caption)}
                     Text("Local simulation. No recording, uploads, physical motor connection or working remote deployment. Lamp optics and real robot camera calibration are unverified.").font(.caption).foregroundStyle(.secondary)

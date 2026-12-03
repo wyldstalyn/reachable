@@ -1,5 +1,6 @@
 import Foundation
 import AppKit
+import Combine
 
 @main struct OperatorTests {
     static func main() throws {
@@ -17,6 +18,10 @@ import AppKit
             model.acceptHand(hand)
         }
         func pinch(_ x:Double=0.5) { sample(0.01,x);sample(0.01,x);sample(0.01,x) }
+        var publications=0
+        let subscription=model.$state.sink { _ in publications += 1 }
+        advance(100);check(publications==1,"Idle timer must preserve watchdog without republishing identical view state")
+        subscription.cancel()
         pinch(); check(!model.state!.active,"An initial held pinch must not arm")
         sample(0.2)
         // Move slowly through the hysteresis band without losing a valid release.
