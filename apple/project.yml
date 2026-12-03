@@ -1,0 +1,111 @@
+name: Reachable
+options:
+  bundleIdPrefix: ai.obliqueresearch
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    DEVELOPMENT_TEAM: 2RN583G436
+    MARKETING_VERSION: '0.2.0'
+    CURRENT_PROJECT_VERSION: '2'
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_NSLocalNetworkUsageDescription: Receive robot video from your Mac on the same local network. No recording or motor connection.
+    INFOPLIST_KEY_NSCameraUsageDescription: Track one hand or select a LiDAR target locally to control simulation. Nothing is recorded or uploaded.
+    INFOPLIST_KEY_NSHandsTrackingUsageDescription: Pinch and aim the simulation using your hand position. No physical robot movement.
+    INFOPLIST_KEY_NSWorldSensingUsageDescription: Keep hand targets relative to your headset in the simulation.
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+targetTemplates:
+  SharedApp:
+    type: application
+    sources:
+      - Sources
+      - path: ../native/Sources
+        excludes: [Reachable.swift]
+      - path: Resources
+        buildPhase: resources
+    preBuildScripts:
+      - name: Prepare shared intent resources
+        script: python3 "$SRCROOT/scripts/prepare_resources.py"
+        basedOnDependencyAnalysis: false
+targets:
+  ReachablePhone:
+    templates: [SharedApp]
+    platform: iOS
+    deploymentTarget: '17.0'
+    info:
+      path: Config/Phone-Info.plist
+      properties:
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.obliqueresearch.reachable.ios
+        TARGETED_DEVICE_FAMILY: '1,2'
+        INFOPLIST_KEY_CFBundleDisplayName: Reachable
+  ReachableVision:
+    templates: [SharedApp]
+    platform: visionOS
+    deploymentTarget: '2.0'
+    info:
+      path: Config/Vision-Info.plist
+      properties:
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ai.obliqueresearch.reachable.vision
+        INFOPLIST_KEY_CFBundleDisplayName: Reachable
+  ReachableTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: '17.0'
+    sources: [Tests]
+    dependencies:
+      - target: ReachablePhone
+  ReachableVisionTests:
+    type: bundle.unit-test
+    platform: visionOS
+    deploymentTarget: '2.0'
+    sources: [Tests]
+    dependencies:
+      - target: ReachableVision
+  ReachablePhoneUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: '17.0'
+    sources: [UITests]
+    settings:
+      base:
+        TEST_TARGET_NAME: ReachablePhone
+    dependencies:
+      - target: ReachablePhone
+  ReachableVisionUITests:
+    type: bundle.ui-testing
+    platform: visionOS
+    deploymentTarget: '2.0'
+    sources: [UITests]
+    settings:
+      base:
+        TEST_TARGET_NAME: ReachableVision
+    dependencies:
+      - target: ReachableVision
+schemes:
+  ReachablePhone:
+    build:
+      targets:
+        ReachablePhone: all
+        ReachableTests: [test]
+        ReachablePhoneUITests: [test]
+    test:
+      targets: [ReachableTests, ReachablePhoneUITests]
+  ReachableVision:
+    build:
+      targets:
+        ReachableVision: all
+        ReachableVisionTests: [test]
+        ReachableVisionUITests: [test]
+    test:
+      targets: [ReachableVisionTests, ReachableVisionUITests]

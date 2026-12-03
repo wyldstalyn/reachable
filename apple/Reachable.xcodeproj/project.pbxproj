@@ -1,0 +1,921 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F08CDAFA6BC400212230060 /* Simulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C029915D863917F9D8D1939 /* Simulation.swift */; };
+		1CD61D68D48051B3978CB46F /* HandVision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292D4191AE470B96F7CC2A06 /* HandVision.swift */; };
+		27FA0BA727D1B293DF530F60 /* SpatialGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3AA9F413D6037B27FA6CB30 /* SpatialGesture.swift */; };
+		2D096C1DCC3533CBF3AFA260 /* SpatialHands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */; };
+		3347B083BE92756485C7E02E /* ReachableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93FC178A3C26FCF0EC17729 /* ReachableTests.swift */; };
+		3D0D70E509CA5254B3E10511 /* intent-core.js in Resources */ = {isa = PBXBuildFile; fileRef = B8C5C735F14FB2502DF96A08 /* intent-core.js */; };
+		3D6EDE730AF362866D29D950 /* OperatorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF394EC35C837D796E2CEE4F /* OperatorModel.swift */; };
+		3FAE7762890C99E4F7C248FE /* HandVision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292D4191AE470B96F7CC2A06 /* HandVision.swift */; };
+		417283C63F58F889CCB9D1FE /* HandGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041246AC95E032C38B8D37BF /* HandGesture.swift */; };
+		527D59B10D672C423ABC406E /* Simulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C029915D863917F9D8D1939 /* Simulation.swift */; };
+		542C88C7982DAC309C2DBC7E /* PhoneCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB2AD3E9274996E57978EAF /* PhoneCamera.swift */; };
+		623A24D9345DAC707FEC1473 /* ReachableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93FC178A3C26FCF0EC17729 /* ReachableTests.swift */; };
+		6537164E0CD450676EFD9688 /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */; };
+		8E95F03EE78ACE09E79D7B98 /* RobotVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149EEAFCE56540134832C458 /* RobotVideo.swift */; };
+		94B98B3B90CE097196519285 /* ReachableUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */; };
+		A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DC0729EB400C5A5624183 /* DepthProjection.swift */; };
+		A7C05D83BCA5A020E85E3679 /* lamp-kinematics.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9EB358F14A868354052C15 /* lamp-kinematics.json */; };
+		ADA31A83C62150ECF7BB8F8B /* LiDARTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */; };
+		C18666D311C2BA4EEEFC3C55 /* ReachableUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */; };
+		C4C0BA44514D1D10F378EE70 /* lamp-kinematics.json in Resources */ = {isa = PBXBuildFile; fileRef = 0B9EB358F14A868354052C15 /* lamp-kinematics.json */; };
+		C5D56E3318C165D10C1629FE /* DepthProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DC0729EB400C5A5624183 /* DepthProjection.swift */; };
+		D36B8096246802AA07EB6DC7 /* intent-core.js in Resources */ = {isa = PBXBuildFile; fileRef = B8C5C735F14FB2502DF96A08 /* intent-core.js */; };
+		DA27BE0AB9DF2EFE3375B509 /* OperatorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF394EC35C837D796E2CEE4F /* OperatorModel.swift */; };
+		DB89062670FFEB36003F290D /* MobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFDEB0BF704FE60EFB7D57B0 /* MobileApp.swift */; };
+		DC5EF40A3C532EA78863B07A /* MobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFDEB0BF704FE60EFB7D57B0 /* MobileApp.swift */; };
+		E15BD6093A2E72809873997E /* SpatialHands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */; };
+		ED8BE98DC721DE6F230FD5E2 /* SpatialGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3AA9F413D6037B27FA6CB30 /* SpatialGesture.swift */; };
+		ED98902F5D6F8261869C427B /* PhoneCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB2AD3E9274996E57978EAF /* PhoneCamera.swift */; };
+		EDCCED054DCC547FED939941 /* RobotVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149EEAFCE56540134832C458 /* RobotVideo.swift */; };
+		F18C14865CEE263AB2A78334 /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */; };
+		F4D796F15F6E029672DEC2ED /* HandGesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041246AC95E032C38B8D37BF /* HandGesture.swift */; };
+		F705635D78EB199A2FAFDAC3 /* LiDARTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1141688BFECD3CD43D283608 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 196F9875DEEC8208F7213A5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39736FDE5B016193D6B75A4E;
+			remoteInfo = ReachableVision;
+		};
+		1DAD52C634C8A1210484D522 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 196F9875DEEC8208F7213A5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39736FDE5B016193D6B75A4E;
+			remoteInfo = ReachableVision;
+		};
+		3BA78C7590A0EAE3117E789F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 196F9875DEEC8208F7213A5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EB6C64DA74D98146FF155A5;
+			remoteInfo = ReachablePhone;
+		};
+		725D2C6F9E2AC7E48F3EABE8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 196F9875DEEC8208F7213A5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EB6C64DA74D98146FF155A5;
+			remoteInfo = ReachablePhone;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		041246AC95E032C38B8D37BF /* HandGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGesture.swift; sourceTree = "<group>"; };
+		0B9EB358F14A868354052C15 /* lamp-kinematics.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "lamp-kinematics.json"; sourceTree = "<group>"; };
+		149EEAFCE56540134832C458 /* RobotVideo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RobotVideo.swift; sourceTree = "<group>"; };
+		1C029915D863917F9D8D1939 /* Simulation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Simulation.swift; sourceTree = "<group>"; };
+		292D4191AE470B96F7CC2A06 /* HandVision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandVision.swift; sourceTree = "<group>"; };
+		72A3476687D52580DCCB504D /* ReachableVision.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ReachableVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7660F93FFF292412078E8572 /* ReachableTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachableTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialHands.swift; sourceTree = "<group>"; };
+		84F0E2CDB5B5D6EE467B186B /* ReachablePhoneUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachablePhoneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReachableUITests.swift; sourceTree = "<group>"; };
+		AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiDARTarget.swift; sourceTree = "<group>"; };
+		B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandTracker.swift; sourceTree = "<group>"; };
+		B8C5C735F14FB2502DF96A08 /* intent-core.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "intent-core.js"; sourceTree = "<group>"; };
+		BDB2AD3E9274996E57978EAF /* PhoneCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCamera.swift; sourceTree = "<group>"; };
+		BF394EC35C837D796E2CEE4F /* OperatorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperatorModel.swift; sourceTree = "<group>"; };
+		C93FC178A3C26FCF0EC17729 /* ReachableTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReachableTests.swift; sourceTree = "<group>"; };
+		CDB1D51A2436D392CDDBB53D /* ReachableVisionUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachableVisionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF1DC0729EB400C5A5624183 /* DepthProjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthProjection.swift; sourceTree = "<group>"; };
+		CFB1A0524BE97A9B550D6F0B /* ReachablePhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ReachablePhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFDEB0BF704FE60EFB7D57B0 /* MobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileApp.swift; sourceTree = "<group>"; };
+		E3AA9F413D6037B27FA6CB30 /* SpatialGesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialGesture.swift; sourceTree = "<group>"; };
+		F1EF4532C22C2C74491CE54F /* ReachableVisionTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ReachableVisionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A8A46B7D1A1853A42D2C339 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AA3DDF30902EB5D8D3734EC5 /* LiDARTarget.swift */,
+				DFDEB0BF704FE60EFB7D57B0 /* MobileApp.swift */,
+				BDB2AD3E9274996E57978EAF /* PhoneCamera.swift */,
+				149EEAFCE56540134832C458 /* RobotVideo.swift */,
+				7D969CDF670CFB01650A7BF8 /* SpatialHands.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1CB9EED317C948A124D8C910 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CF1DC0729EB400C5A5624183 /* DepthProjection.swift */,
+				041246AC95E032C38B8D37BF /* HandGesture.swift */,
+				B2904BBDA13FA06A69CB3C10 /* HandTracker.swift */,
+				292D4191AE470B96F7CC2A06 /* HandVision.swift */,
+				BF394EC35C837D796E2CEE4F /* OperatorModel.swift */,
+				1C029915D863917F9D8D1939 /* Simulation.swift */,
+				E3AA9F413D6037B27FA6CB30 /* SpatialGesture.swift */,
+			);
+			name = Sources;
+			path = ../native/Sources;
+			sourceTree = "<group>";
+		};
+		541A96A02A6100595B8DA544 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C93FC178A3C26FCF0EC17729 /* ReachableTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		B31118CE25170ECC8450D0B5 = {
+			isa = PBXGroup;
+			children = (
+				BAB2EF7EA60470EB2B29AA86 /* Resources */,
+				1A8A46B7D1A1853A42D2C339 /* Sources */,
+				1CB9EED317C948A124D8C910 /* Sources */,
+				541A96A02A6100595B8DA544 /* Tests */,
+				C29A4C7BCE504A95CB5C2CD3 /* UITests */,
+				CCD1F939EB904E93ECEFA11F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BAB2EF7EA60470EB2B29AA86 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B8C5C735F14FB2502DF96A08 /* intent-core.js */,
+				0B9EB358F14A868354052C15 /* lamp-kinematics.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C29A4C7BCE504A95CB5C2CD3 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				90E8ABDAC8FC7FDBA83049B5 /* ReachableUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		CCD1F939EB904E93ECEFA11F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CFB1A0524BE97A9B550D6F0B /* ReachablePhone.app */,
+				84F0E2CDB5B5D6EE467B186B /* ReachablePhoneUITests.xctest */,
+				7660F93FFF292412078E8572 /* ReachableTests.xctest */,
+				72A3476687D52580DCCB504D /* ReachableVision.app */,
+				F1EF4532C22C2C74491CE54F /* ReachableVisionTests.xctest */,
+				CDB1D51A2436D392CDDBB53D /* ReachableVisionUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0FE4F21CF549CA7E73C98FE5 /* ReachablePhoneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A43A72E93FE2BB488AB5FD6E /* Build configuration list for PBXNativeTarget "ReachablePhoneUITests" */;
+			buildPhases = (
+				5864C189494B49977504263C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCBEE1F801EC520A8AEB8DF1 /* PBXTargetDependency */,
+			);
+			name = ReachablePhoneUITests;
+			packageProductDependencies = (
+			);
+			productName = ReachablePhoneUITests;
+			productReference = 84F0E2CDB5B5D6EE467B186B /* ReachablePhoneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		39736FDE5B016193D6B75A4E /* ReachableVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A44246C0BF5E8CD4ED4C4BE /* Build configuration list for PBXNativeTarget "ReachableVision" */;
+			buildPhases = (
+				66561830DFC41101B7FB6C19 /* Prepare shared intent resources */,
+				AEA98ECB4069D36E009B172A /* Sources */,
+				1261D98C7F84CAC65ED544CE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReachableVision;
+			packageProductDependencies = (
+			);
+			productName = ReachableVision;
+			productReference = 72A3476687D52580DCCB504D /* ReachableVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6EB6C64DA74D98146FF155A5 /* ReachablePhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88B8ECDADA8D5987E5CAB47A /* Build configuration list for PBXNativeTarget "ReachablePhone" */;
+			buildPhases = (
+				5A4EDB1935F08308DD0998A7 /* Prepare shared intent resources */,
+				FAA0E70862B544A396B3C957 /* Sources */,
+				114F613AEB20374B611603DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReachablePhone;
+			packageProductDependencies = (
+			);
+			productName = ReachablePhone;
+			productReference = CFB1A0524BE97A9B550D6F0B /* ReachablePhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E24FDDF673B2D07C091E3C74 /* ReachableTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB29D8E290ED8C1887AF1563 /* Build configuration list for PBXNativeTarget "ReachableTests" */;
+			buildPhases = (
+				EE4382FF6B8459E1CE229A4F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B364907C89615524B58EF7FE /* PBXTargetDependency */,
+			);
+			name = ReachableTests;
+			packageProductDependencies = (
+			);
+			productName = ReachableTests;
+			productReference = 7660F93FFF292412078E8572 /* ReachableTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E7F2D1303C4282B278FDF771 /* ReachableVisionUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 757005116A19E8289B90EF21 /* Build configuration list for PBXNativeTarget "ReachableVisionUITests" */;
+			buildPhases = (
+				82F007C7E2D0EBB9A400B63A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0BE416B0E8797018F2C68DA1 /* PBXTargetDependency */,
+			);
+			name = ReachableVisionUITests;
+			packageProductDependencies = (
+			);
+			productName = ReachableVisionUITests;
+			productReference = CDB1D51A2436D392CDDBB53D /* ReachableVisionUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FFC3C84706C8D21B3D78F740 /* ReachableVisionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 410C016AF3BF6435248E3B44 /* Build configuration list for PBXNativeTarget "ReachableVisionTests" */;
+			buildPhases = (
+				83B043A8099469E634F080EE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E27F884EBA4C2185342F61B7 /* PBXTargetDependency */,
+			);
+			name = ReachableVisionTests;
+			packageProductDependencies = (
+			);
+			productName = ReachableVisionTests;
+			productReference = F1EF4532C22C2C74491CE54F /* ReachableVisionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		196F9875DEEC8208F7213A5C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0FE4F21CF549CA7E73C98FE5 = {
+						DevelopmentTeam = 2RN583G436;
+						TestTargetID = 6EB6C64DA74D98146FF155A5;
+					};
+					39736FDE5B016193D6B75A4E = {
+						DevelopmentTeam = 2RN583G436;
+					};
+					6EB6C64DA74D98146FF155A5 = {
+						DevelopmentTeam = 2RN583G436;
+					};
+					E24FDDF673B2D07C091E3C74 = {
+						DevelopmentTeam = 2RN583G436;
+					};
+					E7F2D1303C4282B278FDF771 = {
+						DevelopmentTeam = 2RN583G436;
+						TestTargetID = 39736FDE5B016193D6B75A4E;
+					};
+					FFC3C84706C8D21B3D78F740 = {
+						DevelopmentTeam = 2RN583G436;
+					};
+				};
+			};
+			buildConfigurationList = AEEC60BCCA314FEFB75DFD72 /* Build configuration list for PBXProject "Reachable" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B31118CE25170ECC8450D0B5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CCD1F939EB904E93ECEFA11F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6EB6C64DA74D98146FF155A5 /* ReachablePhone */,
+				39736FDE5B016193D6B75A4E /* ReachableVision */,
+				E24FDDF673B2D07C091E3C74 /* ReachableTests */,
+				FFC3C84706C8D21B3D78F740 /* ReachableVisionTests */,
+				0FE4F21CF549CA7E73C98FE5 /* ReachablePhoneUITests */,
+				E7F2D1303C4282B278FDF771 /* ReachableVisionUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		114F613AEB20374B611603DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D36B8096246802AA07EB6DC7 /* intent-core.js in Resources */,
+				C4C0BA44514D1D10F378EE70 /* lamp-kinematics.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1261D98C7F84CAC65ED544CE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D0D70E509CA5254B3E10511 /* intent-core.js in Resources */,
+				A7C05D83BCA5A020E85E3679 /* lamp-kinematics.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5A4EDB1935F08308DD0998A7 /* Prepare shared intent resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Prepare shared intent resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "python3 \"$SRCROOT/scripts/prepare_resources.py\"";
+		};
+		66561830DFC41101B7FB6C19 /* Prepare shared intent resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Prepare shared intent resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "python3 \"$SRCROOT/scripts/prepare_resources.py\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5864C189494B49977504263C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C18666D311C2BA4EEEFC3C55 /* ReachableUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82F007C7E2D0EBB9A400B63A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94B98B3B90CE097196519285 /* ReachableUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B043A8099469E634F080EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3347B083BE92756485C7E02E /* ReachableTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEA98ECB4069D36E009B172A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5C81805D56D73E5AABF64C2 /* DepthProjection.swift in Sources */,
+				417283C63F58F889CCB9D1FE /* HandGesture.swift in Sources */,
+				6537164E0CD450676EFD9688 /* HandTracker.swift in Sources */,
+				1CD61D68D48051B3978CB46F /* HandVision.swift in Sources */,
+				ADA31A83C62150ECF7BB8F8B /* LiDARTarget.swift in Sources */,
+				DB89062670FFEB36003F290D /* MobileApp.swift in Sources */,
+				DA27BE0AB9DF2EFE3375B509 /* OperatorModel.swift in Sources */,
+				542C88C7982DAC309C2DBC7E /* PhoneCamera.swift in Sources */,
+				EDCCED054DCC547FED939941 /* RobotVideo.swift in Sources */,
+				527D59B10D672C423ABC406E /* Simulation.swift in Sources */,
+				ED8BE98DC721DE6F230FD5E2 /* SpatialGesture.swift in Sources */,
+				E15BD6093A2E72809873997E /* SpatialHands.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE4382FF6B8459E1CE229A4F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				623A24D9345DAC707FEC1473 /* ReachableTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAA0E70862B544A396B3C957 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5D56E3318C165D10C1629FE /* DepthProjection.swift in Sources */,
+				F4D796F15F6E029672DEC2ED /* HandGesture.swift in Sources */,
+				F18C14865CEE263AB2A78334 /* HandTracker.swift in Sources */,
+				3FAE7762890C99E4F7C248FE /* HandVision.swift in Sources */,
+				F705635D78EB199A2FAFDAC3 /* LiDARTarget.swift in Sources */,
+				DC5EF40A3C532EA78863B07A /* MobileApp.swift in Sources */,
+				3D6EDE730AF362866D29D950 /* OperatorModel.swift in Sources */,
+				ED98902F5D6F8261869C427B /* PhoneCamera.swift in Sources */,
+				8E95F03EE78ACE09E79D7B98 /* RobotVideo.swift in Sources */,
+				0F08CDAFA6BC400212230060 /* Simulation.swift in Sources */,
+				27FA0BA727D1B293DF530F60 /* SpatialGesture.swift in Sources */,
+				2D096C1DCC3533CBF3AFA260 /* SpatialHands.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0BE416B0E8797018F2C68DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39736FDE5B016193D6B75A4E /* ReachableVision */;
+			targetProxy = 1141688BFECD3CD43D283608 /* PBXContainerItemProxy */;
+		};
+		B364907C89615524B58EF7FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EB6C64DA74D98146FF155A5 /* ReachablePhone */;
+			targetProxy = 725D2C6F9E2AC7E48F3EABE8 /* PBXContainerItemProxy */;
+		};
+		DCBEE1F801EC520A8AEB8DF1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EB6C64DA74D98146FF155A5 /* ReachablePhone */;
+			targetProxy = 3BA78C7590A0EAE3117E789F /* PBXContainerItemProxy */;
+		};
+		E27F884EBA4C2185342F61B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39736FDE5B016193D6B75A4E /* ReachableVision */;
+			targetProxy = 1DAD52C634C8A1210484D522 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		056D816DF85C9600FE9B9F6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableVisionTests;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReachableVision.app/ReachableVision";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		1012D1CF4B311B0871B321C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Phone-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reachable;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.reachable.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		14A80AB506957417C61A9ED6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2RN583G436;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Track one hand or select a LiDAR target locally to control simulation. Nothing is recorded or uploaded.";
+				INFOPLIST_KEY_NSHandsTrackingUsageDescription = "Pinch and aim the simulation using your hand position. No physical robot movement.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Receive robot video from your Mac on the same local network. No recording or motor connection.";
+				INFOPLIST_KEY_NSWorldSensingUsageDescription = "Keep hand targets relative to your headset in the simulation.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.2.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2523147D47854EF8B1A5BC9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachablePhoneUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReachablePhone;
+			};
+			name = Release;
+		};
+		28F8CE4E613039E27B7DA1E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Config/Vision-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reachable;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.reachable.vision;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		2F1418C5F5B374EAF14593AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Config/Vision-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reachable;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.reachable.vision;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		3DB68F853ECB3CB08EFE5D33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReachablePhone.app/ReachablePhone";
+			};
+			name = Debug;
+		};
+		4070C7EA0EE8AB960EDF466F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachablePhoneUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReachablePhone;
+			};
+			name = Debug;
+		};
+		678A87B408E0B7841396C7CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Phone-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reachable;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.reachable.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7C439BF6319EA8EC6E14C6B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableVisionTests;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReachableVision.app/ReachableVision";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		9FA2F051FB9F7982A1A299B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReachablePhone.app/ReachablePhone";
+			};
+			name = Release;
+		};
+		B4F8A6B1C9C9038C6FD7A15A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2RN583G436;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Track one hand or select a LiDAR target locally to control simulation. Nothing is recorded or uploaded.";
+				INFOPLIST_KEY_NSHandsTrackingUsageDescription = "Pinch and aim the simulation using your hand position. No physical robot movement.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Receive robot video from your Mac on the same local network. No recording or motor connection.";
+				INFOPLIST_KEY_NSWorldSensingUsageDescription = "Keep hand targets relative to your headset in the simulation.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C16DF9597C0B65574AD34A6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableVisionUITests;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_TARGET_NAME = ReachableVision;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		F9259542CC12BFC5B9F3BA8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = ai.obliqueresearch.ReachableVisionUITests;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_TARGET_NAME = ReachableVision;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A44246C0BF5E8CD4ED4C4BE /* Build configuration list for PBXNativeTarget "ReachableVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28F8CE4E613039E27B7DA1E9 /* Debug */,
+				2F1418C5F5B374EAF14593AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		410C016AF3BF6435248E3B44 /* Build configuration list for PBXNativeTarget "ReachableVisionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C439BF6319EA8EC6E14C6B6 /* Debug */,
+				056D816DF85C9600FE9B9F6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		757005116A19E8289B90EF21 /* Build configuration list for PBXNativeTarget "ReachableVisionUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C16DF9597C0B65574AD34A6A /* Debug */,
+				F9259542CC12BFC5B9F3BA8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88B8ECDADA8D5987E5CAB47A /* Build configuration list for PBXNativeTarget "ReachablePhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1012D1CF4B311B0871B321C2 /* Debug */,
+				678A87B408E0B7841396C7CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A43A72E93FE2BB488AB5FD6E /* Build configuration list for PBXNativeTarget "ReachablePhoneUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4070C7EA0EE8AB960EDF466F /* Debug */,
+				2523147D47854EF8B1A5BC9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AEEC60BCCA314FEFB75DFD72 /* Build configuration list for PBXProject "Reachable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				14A80AB506957417C61A9ED6 /* Debug */,
+				B4F8A6B1C9C9038C6FD7A15A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DB29D8E290ED8C1887AF1563 /* Build configuration list for PBXNativeTarget "ReachableTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DB68F853ECB3CB08EFE5D33 /* Debug */,
+				9FA2F051FB9F7982A1A299B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 196F9875DEEC8208F7213A5C /* Project object */;
+}

@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+SUITE="$HOME/Library/Application Support/com.pollen-robotics.reachy-mini"
+case "${1:-help}" in
+  build) exec bash "$ROOT/scripts/build.sh" ;;
+  camera-probe) shift; exec "$SUITE/apps_venv/bin/python" "$ROOT/scripts/reachy_camera.py" --probe --seconds 15 "$@" ;;
+  lamp) shift; case "${1:-}" in find|doctor|ls|echo|hz|--help) exec "$ROOT/.venv/bin/lm" "$@" ;; *) echo 'This spike exposes read-only lamp commands: find, doctor, ls, echo, hz.' >&2; exit 2 ;; esac ;;
+  *) echo 'Reachable local tools: build | camera-probe [--host HOST] | lamp {find,doctor,ls,echo,hz} [--lamp HOST]' ;;
+esac

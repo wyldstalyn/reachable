@@ -1,0 +1,19 @@
+Reachable — Oblique Research, 2026.
+Human-operated attention control across simulated embodiments.
+
+public/assets/lamp-kinematics.json is a modified representation of the joint
+hierarchy, origins and axes in Autonomous lampOS robots/lamp/urdf/lamp.urdf,
+commit 40fce18cd95f104829c994a0bb9032d30e07a873 (Apache License 2.0).
+Modification: extracted named joints into JSON; omitted mesh/dynamics properties.
+The prototype uses conservative semantic aim limits, not calibrated physical
+servo travel or a verified optical model. See licenses/lampOS-Apache-2.0.txt.
+https://github.com/autonomous-ai/lampOS
+
+The Reachy SceneKit model is a primitive kinematic proxy adapted from Oblique
+Research's existing Robot Playground preview. It is not Pollen's full Stewart
+neck, a calibrated camera model, or a physical dynamics simulation.
+https://github.com/pollen-robotics/reachy_mini
+
+The optional receive-only camera helper interoperates with the official Pollen
+SDK installed by Reachy Mini Control. No SDK or vendor robot runtime is bundled.
+Native fixtures are explicitly AI-generated images, not recorded people.
