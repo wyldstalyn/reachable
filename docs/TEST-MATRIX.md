@@ -5,14 +5,14 @@ This is a development prototype, not a completed physical-device validation.
 | Surface | Observed evidence | Still required |
 |---|---|---|
 | Shared control core | 25 Node tests pass; bounded targets, release, stale input, pending switch and unsupported capabilities | No hardware transport exists |
-| Native Mac | Fresh exported source builds; 36 model checks (including idle publication), 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera; smooth continuous control |
+| Native Mac | Fresh exported source builds; 36 model checks (including idle publication), 11 FPV and 11 generated-image Vision checks pass | Public arm64 ZIP downloaded again; checksum and extracted signature verified. Current human trials on each camera and smooth continuous control remain required |
 | Generated-hand streaming | Pixel-buffer movement/safety checks pass with one hold interruption; JPEG run failed fresh recovery under concurrent host load | Repeat at settled load; investigate further if reproduced. The 200 ms watchdog is unchanged |
 | iPhone simulator | 7 hosted unit tests and 2 UI workflows pass on the earlier UI revision; before/after screenshots show 24.2° commanded aim, release and lamp limits | Final receiver/keyboard revision UI rerun; end-to-end robot-video receipt |
 | iPad simulator | 7 hosted unit tests pass | UI run hit prolonged animation waits; subsequent attempt timed out booting. Idle redraws removed. Final UI rerun pending |
 | Vision Pro simulator | Earlier 6 hosted unit tests pass; current app + unit/UI test targets compile for arm64 simulator | Final runtime/UI pass, including receive-only video panel |
-| Physical iPhone/LiDAR | Paired phone found; Developer Mode disabled; earlier lock probe was locked | Install, camera permission, live hand/depth projection, interruption and orientation checks |
+| Physical iPhone/LiDAR | Current arm64 iOS device build succeeds without signing. Paired phone found; Developer Mode disabled; earlier lock probe was locked | Install, camera permission, live hand/depth projection, interruption and orientation checks |
 | Physical iPad | Paired device unavailable | Install, live camera workflow; capability-gate LiDAR on actual device |
-| Physical Vision Pro | Paired headset unavailable | Install, hand/world authorization, immersive tracking and interruption checks |
+| Physical Vision Pro | Current arm64 visionOS device build succeeds without signing; paired headset unavailable | Install, hand/world authorization, immersive tracking and interruption checks |
 | MacBook webcam | Downloadable native source; local webcam uses standard AVFoundation | Fresh build and human gesture test on the MacBook |
 | Mac mini Opal | Prior live frame receipt on Opal C1/Composer; generated images exercise the real detector | Fresh human hand trial for each camera |
 | Robot FPV | Native Mac UI received live video alongside simulated aim; lamp switch stopped the viewer. Receive-only Reachy probe: 11 frames in 15.08 seconds; no audio, recording or motor output | Smooth FPV and end-to-end receipt on physical Apple clients |
