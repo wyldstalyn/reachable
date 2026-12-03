@@ -10,10 +10,12 @@ The Mac permission stall was investigated beyond the initial UI check. System
 Settings showed camera access enabled, but macOS TCC logs rejected the rebuilt
 app against the stored ad-hoc code hash and delayed a new prompt. A standard
 `tccutil reset Camera ai.obliqueresearch.reachable.local` cleared only Reachable's
-stale grant. The new prompt remains delayed in this remote session; capture was
-stopped. Fresh Opal receipt on build 4 is **not verified**. Complete the normal
-macOS camera consent prompt on the Mac before retrying; no camera grant was
-written directly to a system database or bypassed.
+stale grant. The new prompt was initially delayed and capture was stopped.
+On the resumed 06:25 PST check, the same installed build successfully started
+Opal C1 and its live counter advanced through 66, 270, 472 and 1,127 frames.
+The permission blocker is therefore cleared for this installed app. No hand was
+detected; this proves fresh camera receipt, not a human pinch/aim test. No camera
+grant was written directly to a system database or bypassed.
 
 The launcher previously rebuilt the ad-hoc executable on every invocation. It
 now reuses the exact executable only when source/toolchain fingerprints match
@@ -32,16 +34,16 @@ It only creates temporary build artifacts and never opens a camera or app.
 | Surface | Observed evidence | Still required |
 |---|---|---|
 | Shared control core | 25 Node tests pass; bounded targets, release, stale input, pending switch and unsupported capabilities | No hardware transport exists |
-| Native Mac | Fresh GitHub clone builds; public alpha.2 ZIP downloaded, SHA-256 and extracted signature verified; build 3 reopened through `native/start.command`. 36 model checks, 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera and sustained continuous control |
+| Native Mac | Fresh GitHub clone builds; public alpha.3 ZIP downloaded, SHA-256 and extracted signature verified; build 4 reopened through `native/start.command` with verified unchanged-build reuse. 36 model checks, 11 FPV and 11 generated-image Vision checks pass | Current human trials on each camera and sustained continuous control |
 | Generated-hand streaming | Latest short asynchronous run passes both pixel-buffer and JPEG paths: zero unintended held interruptions, all three held checkpoints active, one required held-switch stop per source. Maximum accepted delivery: 17.15 ms / 24.95 ms | Longer runs and real human camera trials; earlier timing failures remain relevant |
 | iPhone simulator | 9 hosted tests pass. Four UI workflows covered: portrait aim/switch/limits/release, landscape drive, unavailable sensors, synthetic robot-video receipt/stop | Physical camera and LiDAR tests; simulator receipt is not real robot footage |
 | iPad simulator | 9 hosted tests pass. Four UI workflows covered, including landscape and synthetic video start/stop | Physical camera, USB camera and supported-device LiDAR tests |
 | Vision Pro simulator | 9 hosted tests pass. Three UI workflows covered: aim/switch/limits/release, explicit unavailable spatial tracking, synthetic video start/stop | Physical headset authorization, gaze/pinch and immersive hand/world tracking |
-| Physical iPhone/LiDAR | Paired phone reached over LAN at 01:55 PST; Developer Mode still disabled. Final unsigned arm64 device-SDK build passes | Enable Developer Mode on the phone, then install and test camera/depth, permissions, interruptions and rotation |
-| Physical iPad | Paired device unavailable at 01:55 PST | Install and live camera workflow; capability-gate LiDAR on the actual device |
-| Physical Vision Pro | Paired headset unavailable at 01:55 PST. Final unsigned arm64 device-SDK build passes | Install, hand/world authorization, immersive tracking and interruption checks |
+| Physical iPhone/LiDAR | Paired phone reached over LAN again at 06:25 PST; Developer Mode still disabled. Final unsigned arm64 device-SDK build passes | Enable Developer Mode on the phone, then install and test camera/depth, permissions, interruptions and rotation |
+| Physical iPad | Paired device unavailable again at 06:25 PST | Install and live camera workflow; capability-gate LiDAR on the actual device |
+| Physical Vision Pro | Paired headset unavailable again at 06:25 PST. Final unsigned arm64 device-SDK build passes | Install, hand/world authorization, immersive tracking and interruption checks |
 | MacBook webcam | Downloadable native source; local webcam uses standard AVFoundation | Build and human gesture test on the MacBook; no executable remote MacBook connection was available in this session |
-| Mac mini Opal | Prior actual frame receipt on Opal C1/Composer. Current build 3 stayed at Requesting camera permission; request was stopped and no fresh frame receipt is claimed | Complete the normal camera permission flow, then fresh human hand trials on each camera |
+| Mac mini Opal | Build 4 fresh Opal C1 receipt verified at 06:25 PST, with counter increasing beyond 1,100 frames. No hand detected; simulation stayed stopped. Composer is listed but its fresh start was not completed because the UI changed during testing | Human hand trials on C1 and Composer; fresh Composer receipt |
 | Robot FPV | Native Mac UI received actual Reachy video alongside simulated aim; lamp switch stopped the viewer. Receive-only probe: 11 frames in 15.08 seconds; no audio, recording or motor output | Smooth real FPV and end-to-end receipt on physical Apple clients |
 | LAN video relay | Python tests pass for authentication/read-only routing, frame-size validation and stale frame removal. Apple image/endpoint checks and synthetic loopback UI receipt pass on all three simulator types | Physical LAN-client receipt; no remote internet deployment claimed |
 

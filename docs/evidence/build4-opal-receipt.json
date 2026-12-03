@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-03T06:25:00-08:00",
+  "app_build": 4,
+  "source_commit": "e2b56acf52e8b6770843040d8795927ae3d3eec8",
+  "surface": "native Mac app accessibility status; no screenshot or video saved",
+  "camera": "Opal C1",
+  "observed_frame_counters": [
+    66,
+    270,
+    472,
+    1127
+  ],
+  "camera_receipt_verified": true,
+  "human_hand_detected": false,
+  "human_pinch_aim_verified": false,
+  "physical_motor_output": false,
+  "composer_receipt_verified": false,
+  "phone_developer_mode": "disabled",
+  "ipad_available": false,
+  "vision_pro_available": false,
+  "macbook_tested": false
+}
