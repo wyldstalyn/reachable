@@ -1,0 +1,42 @@
+{
+  "scope": "Offline procedural visual proxies only; no editor verification, hardware CAD, optics calibration or redistribution license grant implied.",
+  "sources": {
+    "reachy": {
+      "repositoryRelativeReference": "private-teleop/public/party-companions.js",
+      "sha256": "60502dc78b1a9d444cfe150a272f25c438d61771c0c16663ec26e0fc604c8751"
+    },
+    "native": {
+      "repositoryRelativeReference": "Reachable/native/Sources/Simulation.swift",
+      "sha256": "748299d190fe8dbd842bd9586420f57aee36a9d51fad3562d62cfdc6edc0ac9c"
+    },
+    "lamp": {
+      "repositoryRelativeReference": "Reachable/public/assets/lamp-kinematics.json",
+      "sha256": "2e513224293e8180592d9c7da8414d4305743adda3536becbee6104c5326f1d9"
+    },
+    "plan": {
+      "repositoryRelativeReference": "hello-world/.clad/steps/plan.json",
+      "sha256": "df5502261cf5ac5e653d781cb4195c99648d1049dd5a6ece5e1a6788963f76a7"
+    },
+    "assets": {
+      "repositoryRelativeReference": "hello-world/.clad/steps/plan-assets.json",
+      "sha256": "7b2e43c35fdb442533d37358b3555449567ebcb0240cb6192e14d99d4c4f9471"
+    }
+  },
+  "reachyExtraction": {
+    "symbol": "createReachyMiniPreview",
+    "originalFunctionSha256": "8c0ac286d4fecb275c0205dba25ebcba6ced1c3230275ee218c2314d26ded462",
+    "changes": "Original constructor body and release/add helpers unchanged; export keyword removed only to scope factory. Metadata and Three injected. Exporter resets four dynamic joints after constructor tick(0).",
+    "credit": "Original Oblique Research primitive visualization, inspired by Pollen Reachy Mini product appearance. No official Reachy CAD redistributed."
+  },
+  "lampReference": {
+    "nativeSymbol": "Simulation.init lamp fixture and target marker primitives",
+    "implementation": "Exporter ports native primitive dimensions and exact JSON origin/axis chain; head flattening preserved. Orange uses fixed #ff9500 rather than platform adaptive color.",
+    "kinematicsCopy": "fixtures/lamp-kinematics.json",
+    "licenseNotice": "Preserved pre-existing project kinematics data; confirm repository notices before public distribution. No publication performed."
+  },
+  "fixtures": {
+    "fixtures/asset-envelopes.json": "f1e15067803706db662da26514364d6cdf95cc5c918abf8c99625f058a4bb236",
+    "fixtures/lamp-kinematics.json": "2e513224293e8180592d9c7da8414d4305743adda3536becbee6104c5326f1d9",
+    "fixtures/reachy-mini-constructor.mjs": "a8c79d50280dcf45cef9079d91a3a4b5a736e7641d9a32fd8ef63172786f5cbe"
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "source": "offline deterministic synthetic fixture",
+  "hardware": false,
+  "rows": [
+    {
+      "label": "Reachy visitor before device switch",
+      "device": "reachy",
+      "epoch": 0,
+      "seq": 1,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        -0.06,
+        -0.06,
+        0.06,
+        -0.06
+      ],
+      "goal": [
+        -0.2730087030867106,
+        -0.09600039507368643,
+        0.09456388572873858,
+        -0.09456388572873858
+      ],
+      "intent": {
+        "targetId": "visitor-01",
+        "target": [
+          -0.28,
+          0.1,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": -0.2730087030867106,
+          "tilt": 0.09600039507368643
+        },
+        "observed": {
+          "yaw": -0.06,
+          "tilt": 0.06
+        },
+        "errorRad": 0.2160294795534719,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Lamp same visitor after fresh release and clutch",
+      "device": "lamp",
+      "epoch": 1,
+      "seq": 2,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        -0.0024,
+        0.20240000000000002,
+        -0.0024,
+        0.0024,
+        0
+      ],
+      "goal": [
+        -0.2730087030867106,
+        0.21920007901473731,
+        -0.057600237044211855,
+        0.01920007901473729,
+        0
+      ],
+      "intent": {
+        "targetId": "visitor-01",
+        "target": [
+          -0.28,
+          0.1,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": -0.2730087030867106,
+          "tilt": 0.09600039507368643
+        },
+        "observed": {
+          "yaw": -0.0024,
+          "tilt": 0.00545454545454546
+        },
+        "errorRad": 0.28535525414739354,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [
+        "antennae acknowledgement: unsupported; aim only"
+      ],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Lamp second target",
+      "device": "lamp",
+      "epoch": 1,
+      "seq": 5,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        0.0072,
+        0.21200000000000002,
+        -0.011999999999999999,
+        0.011999999999999999,
+        0
+      ],
+      "goal": [
+        0.4228539261329407,
+        0.22179937604722982,
+        -0.06539812814168942,
+        0.02179937604722981,
+        0
+      ],
+      "intent": {
+        "targetId": "exhibit-02",
+        "target": [
+          0.45,
+          0.12,
+          1
+        ],
+        "action": "direct"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": 0.4228539261329407,
+          "tilt": 0.10899688023614904
+        },
+        "observed": {
+          "yaw": 0.0072,
+          "tilt": 0.027272727272727275
+        },
+        "errorRad": 0.4236118783595626,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Release freezes acknowledgement",
+      "device": "reachy",
+      "epoch": 0,
+      "seq": 3,
+      "active": false,
+      "ready": false,
+      "reason": "stale input · release to arm",
+      "pose": [
+        -0.06,
+        -0.06,
+        0.06,
+        -0.06
+      ],
+      "goal": [
+        -0.06,
+        -0.06,
+        0.06,
+        -0.06
+      ],
+      "intent": {
+        "targetId": "visitor-01",
+        "target": [
+          -0.28,
+          0.1,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": -0.2730087030867106,
+          "tilt": 0.09600039507368643
+        },
+        "observed": {
+          "yaw": -0.06,
+          "tilt": 0.06
+        },
+        "errorRad": 0.2160294795534719,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Fresh release and clutch after watchdog",
+      "device": "reachy",
+      "epoch": 0,
+      "seq": 4,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        -0.1206,
+        -0.09600039507368643,
+        0.1206,
+        -0.1206
+      ],
+      "goal": [
+        -0.1206,
+        -0.09600039507368643,
+        0.1206,
+        -0.1206
+      ],
+      "intent": {
+        "targetId": "visitor-01",
+        "target": [
+          -0.28,
+          0.1,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": -0.2730087030867106,
+          "tilt": 0.09600039507368643
+        },
+        "observed": {
+          "yaw": -0.1206,
+          "tilt": 0.09600039507368643
+        },
+        "errorRad": 0.15240870308671062,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "outsideLampRange target is within Reachy range",
+      "device": "reachy",
+      "epoch": 0,
+      "seq": -1,
+      "active": false,
+      "ready": false,
+      "reason": "target selected · release to arm",
+      "pose": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "goal": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "intent": {
+        "targetId": "exhibit-edge-03",
+        "target": [
+          0.7,
+          0.05,
+          1
+        ],
+        "action": "direct"
+      },
+      "source": null,
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": 0.6107259643892086,
+          "tilt": 0.04093870989123389
+        },
+        "observed": {
+          "yaw": 0,
+          "tilt": 0
+        },
+        "errorRad": 0.612096545935923,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "outsideLampRange request remains unreachable at bounded Lamp pose",
+      "device": "lamp",
+      "epoch": 1,
+      "seq": 75,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        0.523599,
+        0.2081877419782468,
+        -0.02456322593474033,
+        0.008187741978246779,
+        0
+      ],
+      "goal": [
+        0.523599,
+        0.2081877419782468,
+        -0.02456322593474033,
+        0.008187741978246779,
+        0
+      ],
+      "intent": {
+        "targetId": "exhibit-edge-03",
+        "target": [
+          0.7,
+          0.05,
+          1
+        ],
+        "action": "direct"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": true,
+      "aim": {
+        "requested": {
+          "yaw": 0.6107259643892086,
+          "tilt": 0.04093870989123389
+        },
+        "observed": {
+          "yaw": 0.523599,
+          "tilt": 0.04093870989123389
+        },
+        "errorRad": 0.08712696438920853,
+        "reachable": false,
+        "status": "unreachable",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Hand tracking/displacement failure remains stopped",
+      "device": "lamp",
+      "epoch": 1,
+      "seq": 6,
+      "active": false,
+      "ready": false,
+      "reason": "invalid hand displacement",
+      "pose": [
+        0.0012,
+        0.20360000000000003,
+        -0.0036,
+        0.0036,
+        0
+      ],
+      "goal": [
+        0.0012,
+        0.20360000000000003,
+        -0.0036,
+        0.0036,
+        0
+      ],
+      "intent": {
+        "targetId": "exhibit-02",
+        "target": [
+          0.45,
+          0.12,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": 0.4228539261329407,
+          "tilt": 0.10899688023614904
+        },
+        "observed": {
+          "yaw": 0.0012,
+          "tilt": 0.008181818181818191
+        },
+        "errorRad": 0.4335385913160927,
+        "reachable": true,
+        "status": "not aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [
+        "antennae acknowledgement: unsupported; aim only"
+      ],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    },
+    {
+      "label": "Hand resumes only after fresh release and pinch event",
+      "device": "reachy",
+      "epoch": 0,
+      "seq": 5,
+      "active": true,
+      "ready": true,
+      "reason": "operator driving",
+      "pose": [
+        -0.07982998571223733,
+        -0.09935332360187604,
+        0.11879999999999999,
+        -0.11879999999999999
+      ],
+      "goal": [
+        -0.07982998571223733,
+        -0.09935332360187604,
+        0,
+        0
+      ],
+      "intent": {
+        "targetId": "visitor-01",
+        "target": [
+          -0.08000000000000002,
+          0.1,
+          1
+        ],
+        "action": "acknowledge"
+      },
+      "source": "lens_preview_synthetic_hand",
+      "limited": false,
+      "aim": {
+        "requested": {
+          "yaw": -0.07982998571223733,
+          "tilt": 0.09935332360187604
+        },
+        "observed": {
+          "yaw": -0.07982998571223733,
+          "tilt": 0.09935332360187604
+        },
+        "errorRad": 0,
+        "reachable": true,
+        "status": "command aligned",
+        "observation": "commanded semantic estimate; no optical or hardware measurement",
+        "beamSupported": false
+      },
+      "ignored": [],
+      "hardware": false,
+      "remoteNetworking": false,
+      "base": {
+        "forward": 0,
+        "yaw": 0,
+        "reason": "optional hoverboard not enabled; never a lamp capability"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "reachable-offline-geometry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable articulated visual proxy assets and offline exporter; no motor transport",
+  "scripts": {
+    "export": "node export-geometry.mjs",
+    "test:clean-copy": "node test-clean-copy.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "three": "0.187.0" }
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "First-party canonical behavioral fixtures copied byte-for-byte for offline differential testing; not hardware SDKs or Lens runtime evidence.",
+  "files": [
+    {
+      "path": "intent.js",
+      "origin": "Reachable/src/intent.js",
+      "sha256": "9f60dbd0567f5bd94c7973913eff16a517e3ce9ee5b48303d3d073118fdddcf1",
+      "copiedAt": "2026-12-04"
+    },
+    {
+      "path": "hand-intent-session.js",
+      "origin": "SPECS/private-teleop/src/hand-intent-session.js",
+      "sha256": "e0aab1e217bed7370e187e2c1e1a64eca4f91f3e1f78829c8d2905f71555654f",
+      "copiedAt": "2026-12-04"
+    }
+  ]
+}

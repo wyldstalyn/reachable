@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "scope": "Offline clean-copy export; no Lens import, render or input verification",
+  "dependency": {
+    "package": "three",
+    "version": "0.187.0",
+    "source": "explicit existing local package; not copied or installed"
+  },
+  "copyLocation": "OS temporary directory outside source workspace",
+  "checks": [
+    "Copied bundle outside workspace, removed six generated asset files and validation report, then regenerated using only bundled fixtures and explicit existing Three",
+    "All six clean-copy asset outputs match distributed asset SHA-256 exactly",
+    "ReachableReachyMini: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "ReachableAutonomousLamp: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "ReachableTargetMarker: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "All three rest scene targets are in front of eyes: +Z dot 0.4, 0.4, 0.4m; FPV camera local -Z maps to robot +Z",
+    "Posed Reachy yaw +0.3 and head_pitch -0.1: FPV actual forward equals [sin(yaw)*cos(tilt),sin(tilt),cos(yaw)*cos(tilt)]; positive head_pitch tilts downward",
+    "All five original URDF translations, Rz*Ry*Rx origins, normalized dynamic axes preserved; base_pitch home 0.2rad is dynamic only",
+    "Distributable source, JSON and Markdown contain no machine-specific user-home paths"
+  ],
+  "artifactHashes": {
+    "ReachableReachyMini.glb": "6a2401dca7f02327792ff51449710d12e4137264f7456772dec00ed98a8d4cfd",
+    "ReachableReachyMini.lens-cm.json": "970fc186ed2fcd4c50657110ce59525dfa2c4db4c0185b0ecb0456abb6891874",
+    "ReachableAutonomousLamp.glb": "83ccdee40f38f16aec7d61450464648c7fbb75434ff3b3b29a9dcc25a9c5906b",
+    "ReachableAutonomousLamp.lens-cm.json": "14dc3bd9548d055594300397de3af3a5635bc856b84d1097a21f64a0bdd8d785",
+    "ReachableTargetMarker.glb": "d75e6abef57714aabdbe320c23e4287d4c96745af543bb08b8699b2c1532438b",
+    "ReachableTargetMarker.lens-cm.json": "c96935e68ab563991b90a0cbfa86c6c04b9bc9516e2d7a5f39fc82b15225ae34"
+  },
+  "temporaryCopyRemoved": true
+}

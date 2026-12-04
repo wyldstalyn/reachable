@@ -1,0 +1,9 @@
+{
+  "name": "reachable-offline-core-draft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test-differential.mjs",
+    "test:portability": "node test-portability.mjs"
+  }
+}

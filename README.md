@@ -98,6 +98,10 @@ The [48-second generated-hand walkthrough](https://github.com/wyldstalyn/reachab
 
 Current validation details are in [the test matrix](docs/TEST-MATRIX.md).
 
+## SPECS development
+
+The [SPECS foundation](specs/README.md) contains the portable typed controller, articulated robot assets and offline regression tests. It is explicitly **not yet a runnable or verified Lens Studio Preview integration**. The native Mac and Apple clients above remain the runnable prototype.
+
 ## Boundaries
 
 The same intent drives separate, limited adapters; this is not universal learned

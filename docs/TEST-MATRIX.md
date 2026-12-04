@@ -4,6 +4,12 @@ This is a development prototype, not a completed physical-device validation.
 The source contains the iPhone/iPad and Vision Pro clients and the native Mac app.
 All commanded motion remains simulated; there is no physical motor transport.
 
+## December 4 offline regression and SPECS preparation
+
+A fresh isolated Mac build passes the shared core, native model, FPV, generated-image hand detector and both asynchronous generated-hand streaming paths. [Commands, timing and rendered evidence](evidence/2026-12-04/README.md) preserve the distinction from human camera and physical-device testing.
+
+The `specs/` development folder adds a typed controller port and articulated exports of the existing robot fixtures. It is not yet a runnable Lens project. The editor liveness gate worked before loading the existing project, but native Reachable Preview did not become available during this pass. No Lens closed-loop pass is claimed.
+
 ## Build 4 camera follow-up
 
 The Mac permission stall was investigated beyond the initial UI check. System

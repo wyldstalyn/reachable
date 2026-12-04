@@ -1,0 +1,167 @@
+[
+  {
+    "expected" : "open",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 4.7242916625691578,
+    "message" : "Hand open · ready to pinch",
+    "passed" : true,
+    "phase" : "open",
+    "pose" : "open",
+    "target" : [
+      -0.00087051391601562496,
+      0.090187311172485352,
+      1
+    ],
+    "variant" : "center"
+  },
+  {
+    "expected" : "open",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.6558749998221174,
+    "message" : "Hand open · ready to pinch",
+    "passed" : true,
+    "phase" : "open",
+    "pose" : "open",
+    "target" : [
+      -0.35224217623472209,
+      0.088591432571411124,
+      1
+    ],
+    "variant" : "left"
+  },
+  {
+    "expected" : "open",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.5556666553020477,
+    "message" : "Hand open · ready to pinch",
+    "passed" : true,
+    "phase" : "open",
+    "pose" : "open",
+    "target" : [
+      0.61517233252525327,
+      0.089839500188827512,
+      1
+    ],
+    "variant" : "right-limit"
+  },
+  {
+    "expected" : "open",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.9543333405163139,
+    "message" : "Hand open · ready to pinch",
+    "passed" : true,
+    "phase" : "open",
+    "pose" : "open",
+    "target" : [
+      -0.00062849819660186761,
+      0.08984336256980896,
+      1
+    ],
+    "variant" : "small"
+  },
+  {
+    "expected" : "open",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.7767500034533441,
+    "message" : "Hand open · ready to pinch",
+    "passed" : true,
+    "phase" : "open",
+    "pose" : "open",
+    "target" : [
+      0.018149968981742856,
+      0.089470696449279782,
+      1
+    ],
+    "variant" : "mirrored"
+  },
+  {
+    "expected" : "pinched",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.5436666803434491,
+    "message" : "PINCH · aim simulation",
+    "passed" : true,
+    "phase" : "pinched",
+    "pose" : "pinch",
+    "target" : [
+      0.0009945571422576903,
+      0.090107667446136477,
+      1
+    ],
+    "variant" : "center"
+  },
+  {
+    "expected" : "pinched",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 4.9301250110147521,
+    "message" : "PINCH · aim simulation",
+    "passed" : true,
+    "phase" : "pinched",
+    "pose" : "pinch",
+    "target" : [
+      -0.35061672180891035,
+      0.090187060832977298,
+      1
+    ],
+    "variant" : "left"
+  },
+  {
+    "expected" : "pinched",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.6932916700607166,
+    "message" : "PINCH · aim simulation",
+    "passed" : true,
+    "phase" : "pinched",
+    "pose" : "pinch",
+    "target" : [
+      0.61970059871673577,
+      0.089606094360351565,
+      1
+    ],
+    "variant" : "right-limit"
+  },
+  {
+    "expected" : "pinched",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 6.2109999998938292,
+    "message" : "PINCH · aim simulation",
+    "passed" : true,
+    "phase" : "pinched",
+    "pose" : "pinch",
+    "target" : [
+      -0.00049744546413421631,
+      0.089897614717483518,
+      1
+    ],
+    "variant" : "small"
+  },
+  {
+    "expected" : "pinched",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 3.9369166624965146,
+    "message" : "PINCH · aim simulation",
+    "passed" : true,
+    "phase" : "pinched",
+    "pose" : "pinch",
+    "target" : [
+      0.014486354589462279,
+      0.088087338209152224,
+      1
+    ],
+    "variant" : "mirrored"
+  },
+  {
+    "expected" : "lost",
+    "input" : "AI-generated synthetic hand image",
+    "lastInferenceMs" : 2.1472083317348734,
+    "message" : "No hand · show one whole hand to the active camera",
+    "passed" : true,
+    "phase" : "lost",
+    "pose" : "blank",
+    "target" : [
+      0,
+      0,
+      1
+    ],
+    "variant" : "center"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-04T22:36:10.219Z",
+  "status": "PASS",
+  "scope": "Offline typed behavioral drafts only",
+  "node": "v26.8.1",
+  "typescript": "Version 5.9.3",
+  "typecheck": "PASS: strict ES2021 TypeScript check",
+  "runtimeLoader": "Node built-in stripTypeScriptTypes (no type validation)",
+  "compilerSource": "caller supplied REACHABLE_TSC",
+  "command": "node test-differential.mjs",
+  "sources": [
+    {
+      "path": "../../src/intent.js",
+      "sha256": "9f60dbd0567f5bd94c7973913eff16a517e3ce9ee5b48303d3d073118fdddcf1"
+    },
+    {
+      "path": "canonical hand dependency redirected to selected core",
+      "sha256": "9f60dbd0567f5bd94c7973913eff16a517e3ce9ee5b48303d3d073118fdddcf1"
+    },
+    {
+      "path": "fixtures/canonical/hand-intent-session.js",
+      "sha256": "e0aab1e217bed7370e187e2c1e1a64eca4f91f3e1f78829c8d2905f71555654f"
+    }
+  ],
+  "drafts": [
+    {
+      "path": "ReachableIntentCore.ts",
+      "sha256": "5436168b6cb3ad0b3a517c61c1d400ff2807abc1e612ccac9870bee33c53dd37"
+    },
+    {
+      "path": "ReachableHandSession.ts",
+      "sha256": "4628fd2ba0b8b624933dd6220bcf402df015d2d29174c9d97ab167223871f36e"
+    }
+  ],
+  "comparisons": 55971,
+  "counts": {
+    "mapping": 2007,
+    "controllerTransitions": 10240,
+    "handTransitions": 6038
+  },
+  "seed": "0x52454143",
+  "scenarios": [
+    "two targets, held switch, pending epoch, per-device pose restoration",
+    "release freezes antenna acknowledgement and all joints",
+    "watchdog exact 200ms inclusive, 201ms freeze, held cannot revive",
+    "outsideLampRange identity preserved and explicitly unreachable",
+    "fresh pinch event, duplicate pinch, target/action/switch changes, tracking loss",
+    "hand watchdog restore needs open observation and a new pinch event",
+    "deterministic mapping differential: 2000 poses/targets and invalid values",
+    "deterministic controller differential: 10000 transitions including replays and malformed input",
+    "deterministic hand differential: 6000 frames/events with stale input and identity changes"
+  ],
+  "limitations": [
+    "No Lens Studio script compile or runtime test yet",
+    "No actual InteractionKit hand or Preview input tested",
+    "No rendered joints, FPV camera or closed-loop scene observation tested",
+    "Synthetic metadata only; no physical movement, networking or camera access"
+  ],
+  "additiveAPI": "HandIntentSession.selectAction(action) composes canonical stop and selectTarget while preserving target identity"
+}

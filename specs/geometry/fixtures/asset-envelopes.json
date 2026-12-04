@@ -1,0 +1,26 @@
+[
+  {
+    "name": "ReachableReachyMini",
+    "target_size_cm": {
+      "x": 18,
+      "y": 30,
+      "z": 16
+    }
+  },
+  {
+    "name": "ReachableAutonomousLamp",
+    "target_size_cm": {
+      "x": 22,
+      "y": 36,
+      "z": 18
+    }
+  },
+  {
+    "name": "ReachableTargetMarker",
+    "target_size_cm": {
+      "x": 3.6,
+      "y": 3.6,
+      "z": 3.6
+    }
+  }
+]

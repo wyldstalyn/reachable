@@ -17,3 +17,9 @@ https://github.com/pollen-robotics/reachy_mini
 The optional receive-only camera helper interoperates with the official Pollen
 SDK installed by Reachy Mini Control. No SDK or vendor robot runtime is bundled.
 Native fixtures are explicitly AI-generated images, not recorded people.
+
+The specs/geometry Lamp kinematics fixture is the same extracted lampOS data
+described above. Its GLB and centimetre descriptor preserve the five-joint chain
+using original primitive geometry. The Reachy GLB reuses the original Oblique
+Robot Playground proxy constructor, with provenance hashes in that directory.
+These exported fixtures are not vendor CAD, calibrated optics or hardware proof.

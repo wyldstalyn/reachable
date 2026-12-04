@@ -1,0 +1,524 @@
+{
+  "status": "offline geometry export verified; not imported or rendered in Lens Studio",
+  "sourceHashes": {
+    "reachy": {
+      "path": "fixtures/reachy-mini-constructor.mjs",
+      "sha256": "a8c79d50280dcf45cef9079d91a3a4b5a736e7641d9a32fd8ef63172786f5cbe"
+    },
+    "lamp": {
+      "path": "fixtures/lamp-kinematics.json",
+      "sha256": "2e513224293e8180592d9c7da8414d4305743adda3536becbee6104c5326f1d9"
+    },
+    "assets": {
+      "path": "fixtures/asset-envelopes.json",
+      "sha256": "f1e15067803706db662da26514364d6cdf95cc5c918abf8c99625f058a4bb236"
+    },
+    "provenance": {
+      "path": "source-provenance.json",
+      "sha256": "6589f8b17a53642e4ea1af8ab3ee889f4a60f44a6048b400e1296daa9da7125c"
+    }
+  },
+  "threeRevision": "187",
+  "artifacts": [
+    {
+      "name": "ReachableReachyMini",
+      "glbUnits": "metres",
+      "descriptorUnits": "centimetres",
+      "bytes": 318544,
+      "meshes": 40,
+      "vertices": 7433,
+      "triangles": 7088,
+      "boundsMetres": {
+        "min": [
+          -0.0989999994635582,
+          -0.001000000026077032,
+          -0.08100000023841858
+        ],
+        "max": [
+          0.0989999994635582,
+          0.29509999992512165,
+          0.08100000023841858
+        ],
+        "size": [
+          0.1979999989271164,
+          0.2960999999511987,
+          0.16200000047683716
+        ]
+      },
+      "boundsCm": {
+        "min": [
+          -9.899999618530273,
+          -0.10000001192092894,
+          -8.100000381469727
+        ],
+        "max": [
+          9.899999618530273,
+          29.50999999344349,
+          8.100000381469727
+        ],
+        "size": [
+          19.799999237060547,
+          29.61000000536442,
+          16.200000762939453
+        ]
+      },
+      "planEnvelopeCm": {
+        "x": 18,
+        "y": 30,
+        "z": 16
+      },
+      "exceedsPlanAxes": [
+        "x",
+        "z"
+      ],
+      "jointNames": [
+        "body_yaw",
+        "head_pitch",
+        "left_antenna",
+        "right_antenna"
+      ],
+      "joints": [
+        {
+          "name": "body_yaw",
+          "parent": "ReachableReachyMini",
+          "positionCm": [
+            0,
+            9.5,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "semanticAxis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "head_pitch",
+          "parent": "body_yaw",
+          "positionCm": [
+            0,
+            7.8,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "semanticAxis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "left_antenna",
+          "parent": "head_pitch",
+          "positionCm": [
+            -6.2,
+            3.5000000000000004,
+            -0.6
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "semanticAxis": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "right_antenna",
+          "parent": "head_pitch",
+          "positionCm": [
+            6.2,
+            3.5000000000000004,
+            -0.6
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "semanticAxis": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "attachments": [
+        {
+          "name": "ReachyFPVMount",
+          "parentIndex": 8,
+          "positionCm": [
+            0,
+            0,
+            6.4
+          ],
+          "quaternion": [
+            0,
+            1,
+            0,
+            6.123233995736766e-17
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "extras": {
+            "lensCameraLocalForward": [
+              0,
+              0,
+              -1
+            ],
+            "simulated": true
+          }
+        },
+        {
+          "name": "ReachyEyeReference",
+          "parentIndex": 8,
+          "positionCm": [
+            0,
+            0,
+            5.6000000000000005
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "extras": {
+            "robotForward": [
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "ReachableAutonomousLamp",
+      "glbUnits": "metres",
+      "descriptorUnits": "centimetres",
+      "bytes": 174028,
+      "meshes": 12,
+      "vertices": 3886,
+      "triangles": 5680,
+      "boundsMetres": {
+        "min": [
+          -0.1339336251652717,
+          -0.0025000000745058065,
+          -0.09000000357627869
+        ],
+        "max": [
+          0.09000000357627869,
+          0.28411319078356434,
+          0.09000000357627869
+        ],
+        "size": [
+          0.2239336287415504,
+          0.28661319085807013,
+          0.18000000715255737
+        ]
+      },
+      "boundsCm": {
+        "min": [
+          -13.393362555189299,
+          -0.25,
+          -9
+        ],
+        "max": [
+          9,
+          28.41131899035636,
+          9
+        ],
+        "size": [
+          22.3933625551893,
+          28.66131899035636,
+          18
+        ]
+      },
+      "planEnvelopeCm": {
+        "x": 22,
+        "y": 36,
+        "z": 18
+      },
+      "exceedsPlanAxes": [
+        "x"
+      ],
+      "jointNames": [
+        "base_yaw",
+        "base_pitch",
+        "elbow_pitch",
+        "wrist_pitch",
+        "wrist_roll"
+      ],
+      "joints": [
+        {
+          "name": "base_yaw",
+          "parent": "base_yaw_origin",
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "urdfAxis": [
+            0,
+            0,
+            -1
+          ],
+          "normalizedAxis": [
+            0,
+            0,
+            -1
+          ],
+          "limitsRadians": [
+            -1.570796,
+            1.570796
+          ],
+          "parentLink": "base",
+          "childLink": "swivel"
+        },
+        {
+          "name": "base_pitch",
+          "parent": "base_pitch_origin",
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0.09983341664682815,
+            0,
+            0.9950041652780257
+          ],
+          "urdfAxis": [
+            0,
+            1,
+            0
+          ],
+          "normalizedAxis": [
+            0,
+            1,
+            0
+          ],
+          "limitsRadians": [
+            -1.570796,
+            1.570796
+          ],
+          "parentLink": "swivel",
+          "childLink": "lower_arm"
+        },
+        {
+          "name": "elbow_pitch",
+          "parent": "elbow_pitch_origin",
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "urdfAxis": [
+            0,
+            -1,
+            0
+          ],
+          "normalizedAxis": [
+            0,
+            -1,
+            0
+          ],
+          "limitsRadians": [
+            -1.570796,
+            1.570796
+          ],
+          "parentLink": "lower_arm",
+          "childLink": "upper_arm"
+        },
+        {
+          "name": "wrist_pitch",
+          "parent": "wrist_pitch_origin",
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "urdfAxis": [
+            0,
+            1,
+            0
+          ],
+          "normalizedAxis": [
+            0,
+            1,
+            0
+          ],
+          "limitsRadians": [
+            -1.570796,
+            1.570796
+          ],
+          "parentLink": "upper_arm",
+          "childLink": "neck"
+        },
+        {
+          "name": "wrist_roll",
+          "parent": "wrist_roll_origin",
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "urdfAxis": [
+            -0.672406,
+            0,
+            -0.740182
+          ],
+          "normalizedAxis": [
+            -0.6724062615795348,
+            0,
+            -0.7401822879457698
+          ],
+          "limitsRadians": [
+            -1.570796,
+            1.570796
+          ],
+          "parentLink": "neck",
+          "childLink": "head"
+        }
+      ],
+      "attachments": [
+        {
+          "name": "LampURDFFrame",
+          "parentIndex": 0,
+          "positionCm": [
+            0,
+            0,
+            0
+          ],
+          "quaternion": [
+            -0.7071067811865475,
+            0,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "extras": {}
+        }
+      ]
+    },
+    {
+      "name": "ReachableTargetMarker",
+      "glbUnits": "metres",
+      "descriptorUnits": "centimetres",
+      "bytes": 36776,
+      "meshes": 1,
+      "vertices": 825,
+      "triangles": 1472,
+      "boundsMetres": {
+        "min": [
+          -0.017999999225139618,
+          -0.017999999225139618,
+          -0.017999999225139618
+        ],
+        "max": [
+          0.017999999225139618,
+          0.017999999225139618,
+          0.017999999225139618
+        ],
+        "size": [
+          0.035999998450279236,
+          0.035999998450279236,
+          0.035999998450279236
+        ]
+      },
+      "boundsCm": {
+        "min": [
+          -1.7999999523162842,
+          -1.7999999523162842,
+          -1.7999999523162842
+        ],
+        "max": [
+          1.7999999523162842,
+          1.7999999523162842,
+          1.7999999523162842
+        ],
+        "size": [
+          3.5999999046325684,
+          3.5999999046325684,
+          3.5999999046325684
+        ]
+      },
+      "planEnvelopeCm": {
+        "x": 3.6,
+        "y": 3.6,
+        "z": 3.6
+      },
+      "exceedsPlanAxes": [],
+      "jointNames": [],
+      "joints": [],
+      "attachments": []
+    }
+  ],
+  "checks": [
+    "ReachableReachyMini: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "ReachableAutonomousLamp: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "ReachableTargetMarker: nonempty geometry, named joints unique and preserved, GLB decode bounds within 2e-6m, cm descriptor reconstruction within 1e-4cm",
+    "All three rest scene targets are in front of eyes: +Z dot 0.4, 0.4, 0.4m; FPV camera local -Z maps to robot +Z",
+    "Posed Reachy yaw +0.3 and head_pitch -0.1: FPV actual forward equals [sin(yaw)*cos(tilt),sin(tilt),cos(yaw)*cos(tilt)]; positive head_pitch tilts downward",
+    "All five original URDF translations, Rz*Ry*Rx origins, normalized dynamic axes preserved; base_pitch home 0.2rad is dynamic only"
+  ],
+  "posedReachyForward": [
+    0.2940438365518558,
+    0.09983341664682818,
+    0.9505637859220636
+  ]
+}
