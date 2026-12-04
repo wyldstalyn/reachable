@@ -1,0 +1,62 @@
+{
+  "status": "All three complete simulator suites passed; physical sensors unverified",
+  "results": [
+    {
+      "surface": "iphone",
+      "sourceCommit": "5ffaf2d",
+      "result": "Passed",
+      "passed": 14,
+      "failed": 0,
+      "skipped": 0,
+      "startedAtUnix": 1796424341.892,
+      "finishedAtUnix": 1796424453.246,
+      "runtime": "iOS 27.2 simulator",
+      "scope": "10 hosted checks and 4 UI workflows; no physical camera/depth",
+      "resultBundle": "apple/evidence/iPhone-final-20261204.xcresult"
+    },
+    {
+      "surface": "ipad",
+      "sourceCommit": "5ffaf2d",
+      "result": "Passed",
+      "passed": 14,
+      "failed": 0,
+      "skipped": 0,
+      "startedAtUnix": 1796424489.64,
+      "finishedAtUnix": 1796424961.941,
+      "runtime": "iOS 27.2 simulator",
+      "scope": "10 hosted checks and 4 UI workflows; no physical camera/depth",
+      "resultBundle": "apple/evidence/iPad-final-20261204.xcresult"
+    },
+    {
+      "surface": "visionOS",
+      "sourceCommit": "5ffaf2d",
+      "result": "Passed",
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "startedAtUnix": 1796425015.644,
+      "finishedAtUnix": 1796425148.08,
+      "runtime": "visionOS 27.0 simulator",
+      "scope": "10 hosted checks and 3 UI workflows; spatial tracking unavailable by design in simulator",
+      "resultBundle": "apple/evidence/Vision-final-20261204.xcresult"
+    }
+  ],
+  "caveats": [
+    "iPad video test passed after repeated 60-second XCTest animation-complete waits; not a latency or smoothness pass",
+    "No physical sensors, MacBook webcam, or native SPECS Lens verified"
+  ],
+  "deviceSDKBuilds": [
+    {
+      "platform": "iOS/iPadOS",
+      "result": "BUILD SUCCEEDED",
+      "signed": false,
+      "installedOnDevice": false
+    },
+    {
+      "platform": "visionOS",
+      "result": "BUILD SUCCEEDED",
+      "signed": false,
+      "installedOnDevice": false
+    }
+  ]
+}

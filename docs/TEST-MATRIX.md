@@ -1,4 +1,4 @@
-# Validation matrix — December 3, 2026
+# Validation matrix — December 4, 2026
 
 This is a development prototype, not a completed physical-device validation.
 The source contains the iPhone/iPad and Vision Pro clients and the native Mac app.
@@ -10,7 +10,13 @@ A fresh isolated Mac build passes the shared core, native model, FPV, generated-
 
 The `specs/` development folder adds a typed controller port and articulated exports of the existing robot fixtures. It is not yet a runnable Lens project. The editor liveness gate worked before loading the existing project, but native Reachable Preview did not become available during this pass. No Lens closed-loop pass is claimed.
 
-## Build 4 camera follow-up
+## Fresh Apple simulator pass — December 4
+
+The final source passes all **41 tests** across iPhone (14), iPad (14), and Vision Pro (13), with zero skipped checks. A reproduced iPhone connection-form overlap is fixed: editing hides the clutch, stops simulation and suspends tracked input. Tests verify Next/Done navigation and unchanged pose while typing. Depth math now covers four display rotations and nonidentity camera pose.
+
+[Full evidence and screenshots](evidence/2026-12-04/apple-followup.md) retain the initial failure and the iPad animation-wait caveat. The iPad functionally passed but its video workflow took 317 seconds due to repeated XCTest animation-complete waits; no latency/smoothness pass is claimed. Physical iPhone remains locked with Developer Mode disabled; iPad/headset are unavailable, and MacBook execution and native SPECS Preview remain unverified.
+
+## Build 4 camera follow-up — December 3
 
 The Mac permission stall was investigated beyond the initial UI check. System
 Settings showed camera access enabled, but macOS TCC logs rejected the rebuilt
@@ -36,6 +42,8 @@ replace the physical-device or human-camera tests still required below.
 
 Run the cache regression check with `python3 native/scripts/test-build-cache.py`.
 It only creates temporary build artifacts and never opens a camera or app.
+
+The following table preserves the December 3 camera/device evidence; the complete December 4 simulator pass above supersedes its split simulator runs.
 
 | Surface | Observed evidence | Still required |
 |---|---|---|

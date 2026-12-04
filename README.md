@@ -96,7 +96,7 @@ from the simulated head because physical movement is disabled.
 
 The [48-second generated-hand walkthrough](https://github.com/wyldstalyn/reachable/releases/download/v0.2.0-alpha.2/Reachable-synthetic-hand-walkthrough.mp4) shows open → pinch → aim → release, switching embodiments, and stale-input recovery. It is an offline instructional replay using the real detector, not live webcam or hardware evidence.
 
-Current validation details are in [the test matrix](docs/TEST-MATRIX.md).
+The December 4 pass completed all 41 iPhone/iPad/Vision Pro simulator tests with zero skips and fixed connection editing so it cannot engage the clutch. The iPad retained long XCTest animation waits; physical sensors and native SPECS remain unverified. [Screenshots and exact evidence](docs/evidence/2026-12-04/apple-followup.md) and [the test matrix](docs/TEST-MATRIX.md) distinguish those results.
 
 ## SPECS development
 
