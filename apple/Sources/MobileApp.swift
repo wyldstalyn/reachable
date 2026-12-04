@@ -122,19 +122,24 @@ struct OperatorView:View {
                 }.padding().frame(maxWidth:1050).frame(maxWidth:.infinity)
             }
             .safeAreaInset(edge:.bottom) {
-                if mode=="touch" || mode=="depth" {clutch.padding(.horizontal).padding(.vertical,8).background(.regularMaterial)}
+                if relayFocus == nil && (mode=="touch" || mode=="depth") {clutch.padding(.horizontal).padding(.vertical,8).background(.regularMaterial)}
             }
         }.onAppear {
             model.handControl=false;model.manualAction=model.handAction
             #if os(iOS)
-            camera.onHand={ sample in if mode=="hand" { model.acceptHand(sample) } }
-            lidar.onTarget={ time,target in guard mode=="depth" else{return};guard let target=target else {model.stop("depth unavailable");return};model.acceptTarget(time:time,target:target,targetId:"depth-target-01",held:model.held,source:"ios_lidar_target") }
+            camera.onHand={ sample in if mode=="hand" && relayFocus == nil { model.acceptHand(sample) } }
+            lidar.onTarget={ time,target in guard mode=="depth" && relayFocus == nil else{return};guard let target=target else {model.stop("depth unavailable");return};model.acceptTarget(time:time,target:target,targetId:"depth-target-01",held:model.held,source:"ios_lidar_target") }
             #endif
         }
         #if os(visionOS)
-        .onReceive(hands.$hand) {sample in if mode=="spatial" {model.acceptHand(sample)} }
+        .onReceive(hands.$hand) {sample in if mode=="spatial" && relayFocus == nil {model.acceptHand(sample)} }
         #endif
-        .onChange(of:phase) { _,value in
+        .onChange(of:relayFocus) { _,field in
+            if field != nil {
+                touchInProgress=false
+                model.stop("editing video connection")
+            }
+        }.onChange(of:phase) { _,value in
             if value != .active {model.stop("inactive")}
             // System camera/AR permission prompts briefly make a scene inactive.
             // Keep their pending request alive, but never allow inactive input.

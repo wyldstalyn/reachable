@@ -54,6 +54,24 @@ final class ReachableTests:XCTestCase {
         XCTAssertEqual(filter.update(time:1600,points:points(0.005)).phase,"closing")
         XCTAssertEqual(filter.update(time:1700,points:[]).phase,"lost")
     }
+    func testDepthProjectionCancelsWorldPoseAndTracksDisplayRotation() {
+        let k=simd_float3x3(SIMD3(500,0,0),SIMD3(0,500,0),SIMD3(500,500,1))
+        var camera=simd_float4x4(simd_quatf(angle:0.7,axis:SIMD3(0,1,0)))
+        camera.columns.3=SIMD4(3,-2,5,1)
+        let expected:[[Double]]=[[1,1,2],[-1,1,2],[-1,-1,2],[1,-1,2]]
+        for quarter in 0..<4 {
+            let display=simd_float4x4(simd_quatf(angle:Float(quarter)*Float.pi/2,axis:SIMD3(0,0,1)))
+            let result=DepthProjection.target(uv:SIMD2(0.75,0.25),depth:2,confidence:2,
+                intrinsics:k,imageSize:SIMD2(1000,1000),camera:camera,view:display*simd_inverse(camera))
+            XCTAssertNotNil(result)
+            guard let result=result else {continue}
+            for axis in 0..<3 {XCTAssertEqual(result[axis],expected[quarter][axis],accuracy:0.00001)}
+        }
+        // A point behind the displayed camera must not become a drive target.
+        let reversed=simd_float4x4(simd_quatf(angle:Float.pi,axis:SIMD3(0,1,0)))
+        XCTAssertNil(DepthProjection.target(uv:SIMD2(0.5,0.5),depth:2,confidence:2,
+            intrinsics:k,imageSize:SIMD2(1000,1000),camera:camera,view:reversed*simd_inverse(camera)))
+    }
     func testSharedControllerSwitchBoundsAndStop() {
         var now=1000.0
         let model=OperatorModel(autoTick:false,clock:{now},isActive:{true})

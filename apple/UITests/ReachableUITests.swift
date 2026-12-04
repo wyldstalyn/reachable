@@ -72,9 +72,17 @@ final class ReachableUITests:XCTestCase {
         URLSession.shared.dataTask(with:request) {data,response,_ in available=(response as? HTTPURLResponse)?.statusCode==200;ready.fulfill()}.resume()
         wait(for:[ready],timeout:4)
         try XCTSkipUnless(available,"Start the synthetic loopback relay to exercise video receipt")
+        let poseBeforeEditing=find("pose-readout").label
         let address=find("relay-address");show(address);address.tap()
+        XCTAssertFalse(find("clutch").exists,"Drive control must not overlap connection editing")
         app.buttons["Clear relay address"].tap();address.typeText("http://127.0.0.1:18766")
-        let token=find("relay-token");show(token);token.tap();token.typeText("synthetic-test-token")
+        address.typeText("\n") // Next focuses the token and scrolls it above the keyboard.
+        let token=find("relay-token");XCTAssertTrue(token.isHittable);token.typeText("synthetic-test-token")
+        capture("06a-connection-editing")
+        XCTAssertFalse(find("clutch").exists)
+        XCTAssertEqual(find("pose-readout").label,poseBeforeEditing,"Typing must never drive the simulation")
+        token.typeText("\n") // Done restores the drive control after editing.
+        XCTAssertTrue(find("clutch").waitForExistence(timeout:5))
         let start=app.buttons["Start robot video"];show(start);start.tap()
         XCTAssertTrue(app.staticTexts["SYNTHETIC video fixture · not robot footage"].waitForExistence(timeout:12))
         XCTAssertTrue(find("robot-video-image").exists);capture("06-synthetic-robot-video")
