@@ -1,6 +1,6 @@
 {
   "status": "incomplete",
-  "scope": "Nine action buttons measured; four fixed Frames explicitly incomplete. Gesture functional evidence is in closed-loop-summary.json.",
+  "scope": "Nine action buttons measured and visually checked. Four fixed Frame pinches completed with unchanged transforms, but their aggregate size gate remains incomplete.",
   "interactions": [
     {
       "interaction": "DeviceReachy",
@@ -757,31 +757,319 @@
     },
     {
       "interaction": "ReachableServiceHeader fixed Frame",
-      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "limitation": "Pinch completed and full transform stayed unchanged. Aggregate bounds include package interaction affordances and changed after input. No independent mesh-size expectation supplied for these fixed UI containers; geometry gate remains incomplete.",
       "visible": null,
       "verdict": "fail",
-      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed",
+      "measured_cm": [
+        53.75,
+        10,
+        42
+      ],
+      "worldPosition": [
+        0,
+        31,
+        -110
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 28.75,
+            "y": 36,
+            "z": -89
+          },
+          "min": {
+            "x": -25,
+            "y": 26,
+            "z": -131
+          }
+        },
+        "summary": {
+          "childCount": 3,
+          "componentTypes": [
+            "RenderMeshVisual",
+            "ScriptComponent",
+            "Frame",
+            "Interactable",
+            "InteractableManipulation",
+            "RoundedRectangle",
+            "Billboard",
+            "InteractionPlane"
+          ],
+          "enabled": true,
+          "name": "ReachableServiceHeader",
+          "parentName": "ReachableOperatorUIRoot",
+          "parentUniqueId": "122700154056953227:-5455101142075157372",
+          "uniqueId": "7699162287935670228:-7161751907771113102"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 0,
+            "y": 31,
+            "z": -110
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "expected_aabb_cm": null
     },
     {
       "interaction": "ReachableControlPanel fixed Frame",
-      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "limitation": "Pinch completed and full transform stayed unchanged. Aggregate bounds include package interaction affordances and changed after input. No independent mesh-size expectation supplied for these fixed UI containers; geometry gate remains incomplete.",
       "visible": null,
       "verdict": "fail",
-      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed",
+      "measured_cm": [
+        29.75,
+        32,
+        42
+      ],
+      "worldPosition": [
+        -12,
+        -22,
+        -110
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 4.75,
+            "y": -6,
+            "z": -89
+          },
+          "min": {
+            "x": -25,
+            "y": -38,
+            "z": -131
+          }
+        },
+        "summary": {
+          "childCount": 3,
+          "componentTypes": [
+            "RenderMeshVisual",
+            "ScriptComponent",
+            "Frame",
+            "Interactable",
+            "InteractableManipulation",
+            "RoundedRectangle",
+            "Billboard",
+            "InteractionPlane"
+          ],
+          "enabled": true,
+          "name": "ReachableControlPanel",
+          "parentName": "ReachableOperatorUIRoot",
+          "parentUniqueId": "122700154056953227:-5455101142075157372",
+          "uniqueId": "-7913987461377339740:-5849896042291184158"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": -12,
+            "y": -22,
+            "z": -110
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "expected_aabb_cm": null
     },
     {
       "interaction": "ReachableFPVPanel fixed Frame",
-      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "limitation": "Pinch completed and full transform stayed unchanged. Aggregate bounds include package interaction affordances and changed after input. No independent mesh-size expectation supplied for these fixed UI containers; geometry gate remains incomplete.",
       "visible": null,
       "verdict": "fail",
-      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed",
+      "measured_cm": [
+        27.748682022094727,
+        22,
+        42
+      ],
+      "worldPosition": [
+        14,
+        -13,
+        -112
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 29.748682022094727,
+            "y": -2,
+            "z": -91
+          },
+          "min": {
+            "x": 2,
+            "y": -24,
+            "z": -133
+          }
+        },
+        "summary": {
+          "childCount": 3,
+          "componentTypes": [
+            "RenderMeshVisual",
+            "ScriptComponent",
+            "Frame",
+            "Interactable",
+            "InteractableManipulation",
+            "RoundedRectangle",
+            "Billboard",
+            "InteractionPlane"
+          ],
+          "enabled": true,
+          "name": "ReachableFPVPanel",
+          "parentName": "ReachableOperatorUIRoot",
+          "parentUniqueId": "122700154056953227:-5455101142075157372",
+          "uniqueId": "1769302797399838106:-8727242899632309896"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 14,
+            "y": -13,
+            "z": -112
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "expected_aabb_cm": null
     },
     {
       "interaction": "ReachableAimStatus fixed Frame",
-      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "limitation": "Pinch completed and full transform stayed unchanged. Aggregate bounds include package interaction affordances and changed after input. No independent mesh-size expectation supplied for these fixed UI containers; geometry gate remains incomplete.",
       "visible": null,
       "verdict": "fail",
-      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed",
+      "measured_cm": [
+        27.75,
+        12,
+        42
+      ],
+      "worldPosition": [
+        14,
+        -31,
+        -114
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 29.75,
+            "y": -25,
+            "z": -93
+          },
+          "min": {
+            "x": 2,
+            "y": -37,
+            "z": -135
+          }
+        },
+        "summary": {
+          "childCount": 3,
+          "componentTypes": [
+            "RenderMeshVisual",
+            "ScriptComponent",
+            "Frame",
+            "Interactable",
+            "InteractableManipulation",
+            "RoundedRectangle",
+            "Billboard",
+            "InteractionPlane"
+          ],
+          "enabled": true,
+          "name": "ReachableAimStatus",
+          "parentName": "ReachableOperatorUIRoot",
+          "parentUniqueId": "122700154056953227:-5455101142075157372",
+          "uniqueId": "1887825375064638263:-5020629791110970328"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 14,
+            "y": -31,
+            "z": -114
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "expected_aabb_cm": null
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "name": "ReachableServiceHeader",
+      "pinch_completed": true,
+      "transform_unchanged": true,
+      "bounds_changed": true
+    },
+    {
+      "name": "ReachableControlPanel",
+      "pinch_completed": true,
+      "transform_unchanged": true,
+      "bounds_changed": true
+    },
+    {
+      "name": "ReachableFPVPanel",
+      "pinch_completed": true,
+      "transform_unchanged": true,
+      "bounds_changed": true
+    },
+    {
+      "name": "ReachableAimStatus",
+      "pinch_completed": true,
+      "transform_unchanged": true,
+      "bounds_changed": true
+    }
+  ],
+  "status": "fixed-transform checks passed; aggregate bounds gate incomplete"
+}

@@ -4,7 +4,7 @@
 
 The meshes reuse the existing Reachy Mini procedural proxy, Autonomous Lamp fixture and target marker. They are not scans, official robot dynamics or newly generated production assets. Import units and world bounds were measured. No SFX or icons were requested; controls use text and package UI.
 
-Self-caused limitations: clipped instructions/limitations in multiline UI, four fixed Frame interactables without independent interaction verification, and no portable standalone Lens export in this source bundle. Later held sequences experienced frame gaps and safe stale stops; the cause and smoothness remain unresolved. Tracking-loss and old-packet injection were covered offline but not in native Preview. Physical device availability is a separate external limitation.
+Self-caused limitations: clipped instructions/limitations in multiline UI, four fixed Frame containers without independent aggregate size expectations, and no portable standalone Lens export in this source bundle. Later held sequences experienced frame gaps and safe stale stops; the cause and smoothness remain unresolved. Tracking-loss and old-packet injection were covered offline but not in native Preview. Physical device availability is a separate external limitation.
 
 ### Machine-readable summary (for router/verifier)
 

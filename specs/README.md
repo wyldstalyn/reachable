@@ -28,6 +28,6 @@ Geometry can be imported from the checked-in GLBs without Node or Three. To rege
 
 The [native Lens source bundle](lens/README.md) has now run in actual Lens Studio Preview with synthetic InteractionKit hands. Thirteen recorded control assertions passed, including release, held device switch with target identity preserved, fresh clutch, stale delivery, STOP, unsupported acknowledgement and bounded unreachable Lamp aim.
 
-[The evidence report](../docs/evidence/2026-12-04/lens-preview/README.md) records remaining UI clipping, timing interruptions, four untested fixed Frame interactables, and native tracking-loss/pending-packet coverage gaps. This is partial verification, not a finished or published Lens. The bundle requires scene assembly and is not a standalone `.esproj`.
+[The evidence report](../docs/evidence/2026-12-04/lens-preview/README.md) records remaining UI clipping, timing interruptions, four incomplete fixed Frame geometry checks, and native tracking-loss/pending-packet coverage gaps. This is partial verification, not a finished or published Lens. The bundle requires scene assembly and is not a standalone `.esproj`.
 
 Physical SPECS, Apple-device sensors and MacBook webcam trials remain separate. Lamp optical aim is uncalibrated; acknowledgement and beam are unsupported. Motors, locomotion, hoverboard and remote networking remain off. No raw camera/audio collection was added.

@@ -8,7 +8,7 @@ All commanded motion remains simulated; there is no physical motor transport.
 
 A fresh isolated Mac build passes the shared core, native model, FPV, generated-image hand detector and both asynchronous generated-hand streaming paths. [Commands, timing and rendered evidence](evidence/2026-12-04/README.md) preserve the distinction from human camera and physical-device testing.
 
-The `specs/` folder now includes the native Lens source and a real Preview closed-loop pass with synthetic IK hands: 13 control assertions passed. Verification remains partial: UI clipping, later timing interruptions and four untested Frame interactables remain. The public source bundle requires scene assembly. [Native Lens evidence](evidence/2026-12-04/lens-preview/README.md) supersedes the earlier editor-startup blocker.
+The `specs/` folder now includes the native Lens source and a real Preview closed-loop pass with synthetic IK hands: 13 control assertions passed. Verification remains partial: UI clipping, later timing interruptions and four incomplete Frame geometry checks remain. The public source bundle requires scene assembly. [Native Lens evidence](evidence/2026-12-04/lens-preview/README.md) supersedes the earlier editor-startup blocker.
 
 ## Fresh Apple simulator pass — December 4
 
