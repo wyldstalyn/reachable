@@ -157,7 +157,7 @@ acquire/release or motor endpoint is called. Existing robot torque state is not
 changed: **motor output off** means this app sends no motor commands, not that it
 has disabled motors enabled by other software.
 
-The [native SPECS integration](../specs/lens/README.md) now uses tracked-hand displacement and deliberate pinch through this same intent boundary. Native Preview has a partial synthetic-hand pass; physical glasses and gaze targeting remain unverified. Real network control will need receiver-owned leases/timeouts and a separately reviewed hardware adapter. Voice/Muse can later propose context or target corrections for operator confirmation; no voice-to-motor path exists.
+The [native SPECS integration](../specs/lens/README.md) now uses tracked-hand displacement and deliberate pinch through this same intent boundary. Native Preview now passes the targeted December 5 synthetic-hand/UI checks; physical glasses and gaze targeting remain unverified. Real network control will need receiver-owned leases/timeouts and a separately reviewed hardware adapter. Voice/Muse can later propose context or target corrections for operator confirmation; no voice-to-motor path exists.
 
 ## Synthetic-hand video and repeatable tests
 

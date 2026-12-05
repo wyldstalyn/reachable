@@ -21,16 +21,16 @@ export class ReachableOperatorUI extends BaseScriptComponent {
   @input headerHeight: number = 8
   @ui.group_end
   @ui.group_start("Operator controls")
-  @input controlWidth: number = 24
-  @input controlHeight: number = 30
+  @input controlWidth: number = 30
+  @input controlHeight: number = 40
   @input controlGap: number = 0.7
   @input buttonTextSize: number = 64
   @ui.group_end
   @ui.group_start("FPV and feedback")
-  @input fpvWidth: number = 22
-  @input fpvHeight: number = 20
-  @input statusWidth: number = 22
-  @input statusHeight: number = 10
+  @input fpvWidth: number = 26
+  @input fpvHeight: number = 25
+  @input statusWidth: number = 26
+  @input statusHeight: number = 20
   @input bodyTextSize: number = 64
   @input titleTextSize: number = 96
   @input taglineTextSize: number = 64
@@ -82,9 +82,9 @@ export class ReachableOperatorUI extends BaseScriptComponent {
       this.hosts[name] = host
     }
     const hw = this.positive(this.headerWidth, 48), hh = this.positive(this.headerHeight, 8)
-    const cw = this.positive(this.controlWidth, 24), ch = this.positive(this.controlHeight, 30)
-    const fw = this.positive(this.fpvWidth, 22), fh = this.positive(this.fpvHeight, 20)
-    const sw = this.positive(this.statusWidth, 22), sh = this.positive(this.statusHeight, 10)
+    const cw = this.positive(this.controlWidth, 30), ch = this.positive(this.controlHeight, 40)
+    const fw = this.positive(this.fpvWidth, 26), fh = this.positive(this.fpvHeight, 25)
+    const sw = this.positive(this.statusWidth, 26), sh = this.positive(this.statusHeight, 20)
     const gap = this.positive(this.controlGap, 0.7)
     const body = this.positive(this.bodyTextSize, 64)
     this.surface("ReachableServiceHeader", "HeaderContent", hw, hh)
@@ -92,11 +92,13 @@ export class ReachableOperatorUI extends BaseScriptComponent {
     this.surface("ReachableFPVPanel", "FPVContent", fw, fh)
     this.surface("ReachableAimStatus", "AimContent", sw, sh)
 
-    this.label("ServiceTitle", this.serviceTitle || "Reachable", hw - 2, 2.4, this.positive(this.titleTextSize, 96))
-    this.label("ServiceTagline", this.serviceTagline || "One operator. More ways to be there.", hw - 2, 1.8, this.positive(this.taglineTextSize, 64))
-    this.label("ServiceBoundary", "SIMULATED REMOTE SERVICE · MOTORS OFF", hw - 2, 1.8, this.positive(this.boundaryTextSize, 56))
-    this.column("HeaderContent", hw - 2, hh - 1, ["ServiceTitle", "ServiceTagline", "ServiceBoundary"], [2.4, 1.8, 1.8], 0.2)
+    this.label("ServiceTitle", this.serviceTitle || "Reachable", hw - 2, 3, this.positive(this.titleTextSize, 96))
+    this.label("ServiceTagline", this.serviceTagline || "One operator. More ways to be there.", hw - 2, 1.9, this.positive(this.taglineTextSize, 64))
+    this.label("ServiceBoundary", "SIMULATED REMOTE SERVICE · MOTORS OFF", hw - 2, 1.9, this.positive(this.boundaryTextSize, 56))
+    this.column("HeaderContent", hw - 2, hh - 1, ["ServiceTitle", "ServiceTagline", "ServiceBoundary"], [3, 1.9, 1.9], 0.2)
 
+    // At size 64 a line measures ~1.82cm; budget full wrapped safety/capability copy.
+    // Keep UIKit truncation and unscaled typography; the Flex cells own the space.
     const inner = cw - 2, two = (inner - 1.8) / 2, three = (inner - 3.6) / 3
     this.button("DeviceReachy", "Reachy Mini", two, () => this.selectDevice.invoke("reachy"))
     this.button("DeviceLamp", "Autonomous\nLamp", two, () => this.selectDevice.invoke("lamp"))
@@ -108,17 +110,17 @@ export class ReachableOperatorUI extends BaseScriptComponent {
     this.button("ActionAcknowledge", "Acknowledge", two, () => this.selectAction.invoke("acknowledge"))
     this.button("ActionDirect", "Direct\nattention", two, () => this.selectAction.invoke("direct"))
     this.row("IntentRow", inner, ["ActionAcknowledge", "ActionDirect"], [two, two])
-    this.label("ClutchHint", "OPEN HAND TO ARM\nPINCH + HOLD TO AIM · RELEASE TO STOP", inner, 3, body)
+    this.label("ClutchHint", "OPEN HAND TO ARM\nPINCH + HOLD TO AIM · RELEASE TO STOP", inner, 8, body)
     this.button("StopButton", "STOP", two, () => this.stop.invoke(), true)
     this.button("CutInputButton", "Cut input", two, () => this.inputCutChanged.invoke(!this.cut))
     this.row("SafetyRow", inner, ["StopButton", "CutInputButton"], [two, two])
-    this.label("CapabilityText", "No locomotion · no motor connection\nVoice/Muse: optional context only", inner, 4.7, body)
+    this.label("CapabilityText", "No locomotion · no motor connection\nVoice/Muse: optional context only", inner, 6.4, body)
     this.column("ControlContent", inner, ch - 2,
-      ["DeviceRow", "TargetRow", "IntentRow", "ClutchHint", "SafetyRow", "CapabilityText"], [4.2, 4.2, 4.2, 3, 4.2, 4.7], gap)
+      ["DeviceRow", "TargetRow", "IntentRow", "ClutchHint", "SafetyRow", "CapabilityText"], [4.8, 4.8, 4.8, 8, 4.8, 6.4], gap)
 
-    this.label("FPVTitle", "ROBOT FPV · SIMULATED", fw - 2, 2, body)
+    this.label("FPVTitle", "ROBOT FPV · SIMULATED", fw - 2, 2.2, body)
     this.fpv = this.hosts.FPVImage.createComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
-    this.fpv.size = new vec2(fw - 2, fh - 6)
+    this.fpv.size = new vec2(fw - 2, fh - 10)
     this.fpv.cornerRadius = 0.5
     this.fpv.baseType = "Color"
     this.fpv.blendMode = RoundedRectBlendMode.Disabled
@@ -127,16 +129,16 @@ export class ReachableOperatorUI extends BaseScriptComponent {
     this.fpv.initialize()
     this.hosts.FPVCrosshair.getTransform().setLocalPosition(new vec3(0, 0, 0.1))
     this.label("FPVCrosshair", "+", 3, 3, 64)
-    this.label("FPVLegend", "Crosshair: view center\nDot: requested target · no camera feed", fw - 2, 2.5, body)
-    this.column("FPVContent", fw - 2, fh - 1, ["FPVTitle", "FPVImage", "FPVLegend"], [2, fh - 6, 2.5], 0.25)
+    this.label("FPVLegend", "Crosshair: view center\nDot: requested target · no camera feed", fw - 2, 6, body)
+    this.column("FPVContent", fw - 2, fh - 1, ["FPVTitle", "FPVImage", "FPVLegend"], [2.2, fh - 10, 6], 0.25)
 
-    this.label("StatusText", "RELEASED · STOPPED", sw - 2, 1.3, body)
-    this.label("TargetText", "Target: awaiting intent", sw - 2, 1.3, body)
-    this.label("RequestedText", "Requested: —", sw - 2, 1.3, body)
-    this.label("CommandText", "Command estimate: —", sw - 2, 1.3, body)
-    this.label("RenderedText", "Rendered: unverified", sw - 2, 1.3, body)
-    this.label("ReachabilityText", "No hardware feedback", sw - 2, 1.7, body)
-    this.column("AimContent", sw - 2, sh - 1, ["StatusText", "TargetText", "RequestedText", "CommandText", "RenderedText", "ReachabilityText"], [1.3, 1.3, 1.3, 1.3, 1.3, 1.7], 0.1)
+    this.label("StatusText", "RELEASED · STOPPED", sw - 2, 4, body)
+    this.label("TargetText", "Target: awaiting intent", sw - 2, 2.2, body)
+    this.label("RequestedText", "Requested: —", sw - 2, 2.2, body)
+    this.label("CommandText", "Command estimate: —", sw - 2, 2.2, body)
+    this.label("RenderedText", "Rendered: unverified", sw - 2, 2.2, body)
+    this.label("ReachabilityText", "No hardware feedback", sw - 2, 4.8, body)
+    this.column("AimContent", sw - 2, sh - 1, ["StatusText", "TargetText", "RequestedText", "CommandText", "RenderedText", "ReachabilityText"], [4, 2.2, 2.2, 2.2, 2.2, 4.8], 0.15)
     this.initialized = true
     console.log("[ReachableOperatorUI] READY: authored hosts, UIKit controls, simulation only")
   }
@@ -150,7 +152,7 @@ export class ReachableOperatorUI extends BaseScriptComponent {
   public setStatus(mode: string, detail: string, targetId: string, held: boolean): void {
     this.write("StatusText", mode.replace(/_/g, " ").toUpperCase() + (held ? " · HELD" : " · STOPPED"))
     this.write("TargetText", "Target: " + targetId)
-    this.write("ClutchHint", detail + "\nOPEN HAND → PINCH + HOLD · RELEASE TO STOP")
+    this.write("ClutchHint", detail + "\nOPEN HAND → PINCH + HOLD\nRELEASE TO STOP")
   }
 
   public setAim(requestedYawDeg: number, requestedTiltDeg: number, commandYawDeg: number, commandTiltDeg: number, errorDeg: number, reachable: boolean): void {
@@ -244,11 +246,11 @@ export class ReachableOperatorUI extends BaseScriptComponent {
   private button(name: string, value: string, width: number, handler: () => void, urgent = false): void {
     const button = this.hosts[name].createComponent(Button.getTypeName()) as Button
     button.setVariant({theme: "System3", shape: "Rectangle", style: urgent ? "Primary" : "Secondary"})
-    button.size = new vec3(width, 4.2, 1)
+    button.size = new vec3(width, 4.8, 1)
     button.colliderFitElement = false
-    button.colliderSize = new vec3(width, 4.2, 0.5)
+    button.colliderSize = new vec3(width, 4.8, 0.5)
     button.colliderCenter = new vec3(0, 0, -0.25)
-    this.label(name, value, width, 4.2, this.positive(this.buttonTextSize, 64))
+    this.label(name, value, width, 4.8, this.positive(this.buttonTextSize, 64))
     button.initialize()
     // UIKit initializes to All (including Poke). Require a deliberate pinch for
     // every console button, including STOP; approach/retraction must not select.
@@ -290,7 +292,7 @@ export class ReachableOperatorUI extends BaseScriptComponent {
     layout.onInitialized.add(() => layout.refreshChildren())
   }
   private row(name: string, width: number, children: string[], widths: number[]): void {
-    this.layout(name, width, 4.2, children, widths, children.map(() => 4.2), true, 1.8)
+    this.layout(name, width, 4.8, children, widths, children.map(() => 4.8), true, 1.8)
   }
   private column(name: string, width: number, height: number, children: string[], heights: number[], gap: number): void {
     this.layout(name, width, height, children, children.map(() => width), heights, false, gap)

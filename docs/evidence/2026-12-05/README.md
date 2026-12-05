@@ -38,6 +38,11 @@ Traces contain only generated gesture metadata, not captured camera media.
 
 ## Remaining validation
 
+Later on December 5, the editor connection was recovered, the clipped UI was
+fixed, and 28 targeted native Lens Preview checks passed. See the separate
+[Lens UI recovery evidence](lens-preview/README.md). The following paragraph
+preserves the state at the time of this earlier Mac streaming run.
+
 This run does not prove sustained human webcam tracking, network camera quality,
 physical LiDAR, headset tracking, or native Lens Preview control. Physical device
 testing is deferred until Steven connects the devices. Lens Studio was reopened

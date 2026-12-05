@@ -1,0 +1,17 @@
+{
+  "_metadata": {
+    "executionTimeMs": 34,
+    "timestamp": "2026-12-05T19:35:16.051Z"
+  },
+  "data": {
+    "control": {
+      "success": true
+    },
+    "fpv": {
+      "success": true
+    },
+    "status": {
+      "success": true
+    }
+  }
+}

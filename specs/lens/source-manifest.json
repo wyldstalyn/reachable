@@ -4,11 +4,11 @@
     "InteractionKit": "4.0.0",
     "UIKit": "4.0.0"
   },
-  "status": "partial native Preview verification",
+  "status": "Targeted native Preview UI and synthetic-hand control pass verified; physical devices unverified",
   "files": [
     {
       "path": "specs/lens/Assets/Scripts/ReachableMain.ts",
-      "sha256": "5fa8645aee20042577ab47eb8a7060f4723dc66ce6d778ef24b6827968fa0bf8"
+      "sha256": "230b16f7e67ff0077abadf7a81829eb3f919649d67ee4ce0aceb0ae530df0d33"
     },
     {
       "path": "specs/lens/Assets/Scripts/ReachableIntentCore.ts",
@@ -32,7 +32,7 @@
     },
     {
       "path": "specs/lens/Assets/Scripts/ReachableOperatorUI.ts",
-      "sha256": "f67e1ba028df415e322f4139d684a12820769843dcca297c6dc4b8622b46c408"
+      "sha256": "448376f4add864cb41288e3cc31b510127e959bcfd9c9ac8e285ea2c0470dc1e"
     }
   ],
   "notes": [

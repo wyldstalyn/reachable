@@ -100,7 +100,7 @@ The December 4 pass completed all 41 iPhone/iPad/Vision Pro simulator tests with
 
 ## SPECS development
 
-The [SPECS source](specs/README.md) now includes an actual native Lens integration tested in Lens Studio Preview with synthetic InteractionKit hands: 13 recorded control assertions passed, including held switch, release, stale input and bounded Lamp aim. **Native Lens verification remains partial** because of clipped UI instructions, interrupted holds and incomplete Frame checks. [Evidence and screenshots](docs/evidence/2026-12-04/lens-preview/README.md) distinguish these results. The GitHub Lens folder is a source bundle requiring scene assembly; the Mac and Apple clients above remain directly runnable.
+The [SPECS source](specs/README.md) includes a native Lens integration tested in Lens Studio Preview with synthetic InteractionKit hands. The December 5 pass fixed clipped instructions and passed **28 checks** covering aim, acknowledgement, held switching, release, stale input, bounded Lamp aim, text visibility and interaction geometry. [Before/after screenshots and exact evidence](docs/evidence/2026-12-05/lens-preview/README.md) distinguish this native simulation pass from unverified physical devices and long-duration performance. The GitHub Lens folder is a source bundle requiring scene assembly; the Mac and Apple clients above remain directly runnable.
 
 ## Boundaries
 

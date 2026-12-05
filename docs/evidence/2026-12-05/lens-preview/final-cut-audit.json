@@ -1,0 +1,829 @@
+{
+  "texts": [
+    {
+      "name": "ServiceTitle Content",
+      "text": "Reachable",
+      "rect": {
+        "left": -22.899999618530273,
+        "right": 22.899999618530273,
+        "bottom": -1.5,
+        "top": 1.5,
+        "width": 45.79999923706055,
+        "height": 3
+      },
+      "box": {
+        "left": -4.974798202514648,
+        "right": 4.974798202514648,
+        "bottom": -1.3642473220825195,
+        "top": 1.3642473220825195,
+        "width": 9.949596405029297,
+        "height": 2.728494644165039
+      },
+      "lastGlyph": {
+        "left": 3.9633736610412598,
+        "right": 4.974798202514648,
+        "bottom": -1.3642473220825195,
+        "top": 1.3642473220825195,
+        "width": 1.0114245414733887,
+        "height": 2.728494644165039
+      },
+      "size": 96,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ServiceTagline Content",
+      "text": "One operator. More ways to be there.",
+      "rect": {
+        "left": -22.899999618530273,
+        "right": 22.899999618530273,
+        "bottom": -0.949999988079071,
+        "top": 0.949999988079071,
+        "width": 45.79999923706055,
+        "height": 1.899999976158142
+      },
+      "box": {
+        "left": -11.854838371276855,
+        "right": 11.854838371276855,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 23.70967674255371,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 11.666666030883789,
+        "right": 11.854838371276855,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.1881723403930664,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ServiceBoundary Content",
+      "text": "SIMULATED REMOTE SERVICE \u00b7 MOTORS OFF",
+      "rect": {
+        "left": -22.899999618530273,
+        "right": 22.899999618530273,
+        "bottom": -0.949999988079071,
+        "top": 0.949999988079071,
+        "width": 45.79999923706055,
+        "height": 1.899999976158142
+      },
+      "box": {
+        "left": -13.734598159790039,
+        "right": 13.734598159790039,
+        "bottom": -0.795810878276825,
+        "top": 0.795810878276825,
+        "width": 27.469196319580078,
+        "height": 1.59162175655365
+      },
+      "lastGlyph": {
+        "left": 13.144599914550781,
+        "right": 13.734598159790039,
+        "bottom": -0.795810878276825,
+        "top": 0.795810878276825,
+        "width": 0.5899982452392578,
+        "height": 1.59162175655365
+      },
+      "size": 56,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "DeviceReachy Content",
+      "text": "Reachy Mini",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -3.8967292308807373,
+        "right": 3.8967292308807373,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 7.793458461761475,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 3.7399191856384277,
+        "right": 3.8967292308807373,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.15681004524230957,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "DeviceLamp Content",
+      "text": "\u2713 Autonomous\nLamp",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -4.774865627288818,
+        "right": 4.774865627288818,
+        "bottom": -2.1169354915618896,
+        "top": 2.1169354915618896,
+        "width": 9.549731254577637,
+        "height": 4.233870983123779
+      },
+      "lastGlyph": {
+        "left": 1.0192651748657227,
+        "right": 1.7249103784561157,
+        "bottom": -2.1169354915618896,
+        "top": 0,
+        "width": 0.7056452035903931,
+        "height": 2.1169354915618896
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "TargetVisitor Content",
+      "text": "Visitor",
+      "rect": {
+        "left": -3.9666666984558105,
+        "right": 3.9666666984558105,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 7.933333396911621,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -2.069892406463623,
+        "right": 2.069892406463623,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 4.139784812927246,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 1.6778672933578491,
+        "right": 2.069892406463623,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.3920251131057739,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "TargetExhibit Content",
+      "text": "Exhibit",
+      "rect": {
+        "left": -3.9666666984558105,
+        "right": 3.9666666984558105,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 7.933333396911621,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -2.1247758865356445,
+        "right": 2.1247758865356445,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 4.249551773071289,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 1.7013888359069824,
+        "right": 2.1247758865356445,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.4233870506286621,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "TargetEdge Content",
+      "text": "\u2713 Limit test",
+      "rect": {
+        "left": -3.9666666984558105,
+        "right": 3.9666666984558105,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 7.933333396911621,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -3.6536736488342285,
+        "right": 3.6536736488342285,
+        "bottom": -1.0584677457809448,
+        "top": 1.0584677457809448,
+        "width": 7.307347297668457,
+        "height": 2.1169354915618896
+      },
+      "lastGlyph": {
+        "left": 3.2302865982055664,
+        "right": 3.6536736488342285,
+        "bottom": -1.0584677457809448,
+        "top": 1.0584677457809448,
+        "width": 0.4233870506286621,
+        "height": 2.1169354915618896
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ActionAcknowledge Content",
+      "text": "Acknowledge",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -4.406362056732178,
+        "right": 4.406362056732178,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 8.812724113464355,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 3.732078790664673,
+        "right": 4.406362056732178,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.6742832660675049,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ActionDirect Content",
+      "text": "\u2713 Direct\nattention",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -2.8068995475769043,
+        "right": 2.8068995475769043,
+        "bottom": -2.1169354915618896,
+        "top": 2.1169354915618896,
+        "width": 5.613799095153809,
+        "height": 4.233870983123779
+      },
+      "lastGlyph": {
+        "left": 2.179659366607666,
+        "right": 2.8068995475769043,
+        "bottom": -2.1169354915618896,
+        "top": 0,
+        "width": 0.6272401809692383,
+        "height": 2.1169354915618896
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ClutchHint Content",
+      "text": "stale input \u00b7 release to arm \u00b7 INPUT CUT\nOPEN HAND \u2192 PINCH + HOLD\nRELEASE TO STOP",
+      "rect": {
+        "left": -13.899999618530273,
+        "right": 13.899999618530273,
+        "bottom": -4,
+        "top": 4,
+        "width": 27.799999237060547,
+        "height": 8
+      },
+      "box": {
+        "left": -12.67025089263916,
+        "right": 12.67025089263916,
+        "bottom": -2.72849440574646,
+        "top": 2.72849440574646,
+        "width": 25.34050178527832,
+        "height": 5.45698881149292
+      },
+      "lastGlyph": {
+        "left": 5.504032135009766,
+        "right": 6.272401332855225,
+        "bottom": -2.72849440574646,
+        "top": -0.9094981551170349,
+        "width": 0.768369197845459,
+        "height": 1.818996250629425
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "StopButton Content",
+      "text": "STOP",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -1.8425178527832031,
+        "right": 1.8425178527832031,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 3.6850357055664062,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 1.0741486549377441,
+        "right": 1.8425178527832031,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.768369197845459,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "CutInputButton Content",
+      "text": "Restore\ninput",
+      "rect": {
+        "left": -6.450000286102295,
+        "right": 6.450000286102295,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 12.90000057220459,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -2.430555582046509,
+        "right": 2.430555582046509,
+        "bottom": -1.8189963102340698,
+        "top": 1.8189963102340698,
+        "width": 4.861111164093018,
+        "height": 3.6379926204681396
+      },
+      "lastGlyph": {
+        "left": 1.152553677558899,
+        "right": 1.5759408473968506,
+        "bottom": -1.8189963102340698,
+        "top": 0,
+        "width": 0.42338716983795166,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "CapabilityText Content",
+      "text": "Lamp \u00b7 aim only; acknowledgement unsupported\nOptical aim uncalibrated \u00b7 beam unavailable",
+      "rect": {
+        "left": -13.899999618530273,
+        "right": 13.899999618530273,
+        "bottom": -3.200000047683716,
+        "top": 3.200000047683716,
+        "width": 27.799999237060547,
+        "height": 6.400000095367432
+      },
+      "box": {
+        "left": -13.854166030883789,
+        "right": 13.854166030883789,
+        "bottom": -2.72849440574646,
+        "top": 2.72849440574646,
+        "width": 27.708332061767578,
+        "height": 5.45698881149292
+      },
+      "lastGlyph": {
+        "left": 13.179883003234863,
+        "right": 13.854166030883789,
+        "bottom": -2.72849440574646,
+        "top": -0.9094981551170349,
+        "width": 0.6742830276489258,
+        "height": 1.818996250629425
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "FPVTitle Content",
+      "text": "LAMP AIM VIEW \u00b7 VIRTUAL",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -1.100000023841858,
+        "top": 1.100000023841858,
+        "width": 23.799999237060547,
+        "height": 2.200000047683716
+      },
+      "box": {
+        "left": -8.953852653503418,
+        "right": 8.953852653503418,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 17.907705307006836,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 8.279569625854492,
+        "right": 8.953852653503418,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.6742830276489258,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "FPVCrosshair Content",
+      "text": "+",
+      "rect": {
+        "left": -1.399999976158142,
+        "right": 1.399999976158142,
+        "bottom": -1.5,
+        "top": 1.5,
+        "width": 2.799999952316284,
+        "height": 3
+      },
+      "box": {
+        "left": -0.35282257199287415,
+        "right": 0.35282257199287415,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.7056451439857483,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": -0.35282257199287415,
+        "right": 0.35282257199287415,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.7056451439857483,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "FPVLegend Content",
+      "text": "Crosshair: view center\nDot: requested target \u00b7 no camera feed",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -3,
+        "top": 3,
+        "width": 23.799999237060547,
+        "height": 6
+      },
+      "box": {
+        "left": -10.647400856018066,
+        "right": 10.647400856018066,
+        "bottom": -2.72849440574646,
+        "top": 2.72849440574646,
+        "width": 21.294801712036133,
+        "height": 5.45698881149292
+      },
+      "lastGlyph": {
+        "left": 0.6742831468582153,
+        "right": 1.3799282312393188,
+        "bottom": -2.72849440574646,
+        "top": -0.9094981551170349,
+        "width": 0.7056450843811035,
+        "height": 1.818996250629425
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "StatusText Content",
+      "text": "UNREACHABLE \u00b7 STOPPED",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -2,
+        "top": 2,
+        "width": 23.799999237060547,
+        "height": 4
+      },
+      "box": {
+        "left": -9.094982147216797,
+        "right": 9.094982147216797,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 18.189964294433594,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 8.232526779174805,
+        "right": 9.094982147216797,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.8624553680419922,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "TargetText Content",
+      "text": "Target: exhibit-edge-03",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -1.100000023841858,
+        "top": 1.100000023841858,
+        "width": 23.799999237060547,
+        "height": 2.200000047683716
+      },
+      "box": {
+        "left": -7.511200428009033,
+        "right": 7.511200428009033,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 15.022400856018066,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 6.789874076843262,
+        "right": 7.511200428009033,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.7213263511657715,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "RequestedText Content",
+      "text": "Requested Y/T: +35.0\u00b0 / +2.3\u00b0",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -1.100000023841858,
+        "top": 1.100000023841858,
+        "width": 23.799999237060547,
+        "height": 2.200000047683716
+      },
+      "box": {
+        "left": -9.416441917419434,
+        "right": 9.416441917419434,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 18.832883834838867,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 8.977374076843262,
+        "right": 9.416441917419434,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.4390678405761719,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "CommandText Content",
+      "text": "Command est. Y/T: +30.0\u00b0 / +2.3\u00b0",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -1.100000023841858,
+        "top": 1.100000023841858,
+        "width": 23.799999237060547,
+        "height": 2.200000047683716
+      },
+      "box": {
+        "left": -10.647400856018066,
+        "right": 10.647400856018066,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 21.294801712036133,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 10.208333015441895,
+        "right": 10.647400856018066,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.4390678405761719,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "RenderedText Content",
+      "text": "Rendered Y/T: +30.0\u00b0 / +2.3\u00b0",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -1.100000023841858,
+        "top": 1.100000023841858,
+        "width": 23.799999237060547,
+        "height": 2.200000047683716
+      },
+      "box": {
+        "left": -9.087141036987305,
+        "right": 9.087141036987305,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 18.17428207397461,
+        "height": 1.8189963102340698
+      },
+      "lastGlyph": {
+        "left": 8.648073196411133,
+        "right": 9.087141036987305,
+        "bottom": -0.9094981551170349,
+        "top": 0.9094981551170349,
+        "width": 0.4390678405761719,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    },
+    {
+      "name": "ReachabilityText Content",
+      "text": "UNREACHABLE \u00b7 error +5.0\u00b0\nNo hardware feedback",
+      "rect": {
+        "left": -11.899999618530273,
+        "right": 11.899999618530273,
+        "bottom": -2.4000000953674316,
+        "top": 2.4000000953674316,
+        "width": 23.799999237060547,
+        "height": 4.800000190734863
+      },
+      "box": {
+        "left": -9.212589263916016,
+        "right": 9.212589263916016,
+        "bottom": -1.8189963102340698,
+        "top": 1.8189963102340698,
+        "width": 18.42517852783203,
+        "height": 3.6379926204681396
+      },
+      "lastGlyph": {
+        "left": 6.6095428466796875,
+        "right": 7.2524638175964355,
+        "bottom": -1.8189963102340698,
+        "top": 0,
+        "width": 0.642920970916748,
+        "height": 1.8189963102340698
+      },
+      "size": 64,
+      "verticalOverflow": 1,
+      "sizeToFit": false
+    }
+  ],
+  "panels": [
+    {
+      "name": "ReachableServiceHeader",
+      "position": {
+        "x": 0,
+        "y": 31,
+        "z": -110
+      },
+      "rotation": "{x: 0, y: 0, z: 0, w: 1}",
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowTranslation": false,
+      "allowScaling": false,
+      "innerSize": "{x: 48, y: 8}",
+      "planeEnabled": false
+    },
+    {
+      "name": "ReachableControlPanel",
+      "position": {
+        "x": -23,
+        "y": -15,
+        "z": -130
+      },
+      "rotation": "{x: 0, y: 0, z: 0, w: 1}",
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowTranslation": false,
+      "allowScaling": false,
+      "innerSize": "{x: 30, y: 40}",
+      "planeEnabled": false
+    },
+    {
+      "name": "ReachableFPVPanel",
+      "position": {
+        "x": 21,
+        "y": 2.5,
+        "z": -132
+      },
+      "rotation": "{x: 0, y: 0, z: 0, w: 1}",
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowTranslation": false,
+      "allowScaling": false,
+      "innerSize": "{x: 26, y: 25}",
+      "planeEnabled": false
+    },
+    {
+      "name": "ReachableAimStatus",
+      "position": {
+        "x": 21,
+        "y": -23,
+        "z": -134
+      },
+      "rotation": "{x: 0, y: 0, z: 0, w: 1}",
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowTranslation": false,
+      "allowScaling": false,
+      "innerSize": "{x: 26, y: 20}",
+      "planeEnabled": false
+    }
+  ],
+  "buttons": [
+    {
+      "name": "DeviceReachy",
+      "targetingMode": 3
+    },
+    {
+      "name": "DeviceLamp",
+      "targetingMode": 3
+    },
+    {
+      "name": "TargetVisitor",
+      "targetingMode": 3
+    },
+    {
+      "name": "TargetExhibit",
+      "targetingMode": 3
+    },
+    {
+      "name": "TargetEdge",
+      "targetingMode": 3
+    },
+    {
+      "name": "ActionAcknowledge",
+      "targetingMode": 3
+    },
+    {
+      "name": "ActionDirect",
+      "targetingMode": 3
+    },
+    {
+      "name": "StopButton",
+      "targetingMode": 3
+    },
+    {
+      "name": "CutInputButton",
+      "targetingMode": 3
+    }
+  ]
+}

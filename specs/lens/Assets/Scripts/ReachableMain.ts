@@ -103,7 +103,7 @@ export class ReachableMain extends BaseScriptComponent {
     const deg=180/Math.PI,observed=commandedAim(state.device,renderer.jointAngles);
     const mode=!state.aim.reachable?'UNREACHABLE':state.active?'PINCH + HOLD TO AIM':state.ready?'PINCH TO AIM':'OPEN HAND TO ARM';
     this.ui.setSelection(state.device,targetKey(state),state.intent.action);
-    this.ui.setStatus(mode,state.reason+(this.inputCut?' · INPUT CUT':'')+' · '+this.lastInput.inputKind,state.intent.targetId,state.active);
+    this.ui.setStatus(mode,state.reason+(this.inputCut?' · INPUT CUT':''),state.intent.targetId,state.active);
     this.ui.setAim(state.aim.requested.yaw*deg,state.aim.requested.tilt*deg,state.aim.observed.yaw*deg,state.aim.observed.tilt*deg,
       Math.hypot(state.aim.requested.yaw-observed.yaw,state.aim.requested.tilt-observed.tilt)*deg,state.aim.reachable);
     this.ui.setRenderedAim(observed.yaw*deg,observed.tilt*deg,true);

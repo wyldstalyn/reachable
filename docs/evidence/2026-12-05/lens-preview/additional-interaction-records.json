@@ -1,0 +1,244 @@
+{
+  "final13": {
+    "args": {
+      "action": "Batch",
+      "previewName": "Preview 1",
+      "timeoutMs": 15000,
+      "actions": [
+        {
+          "action": "Pinch",
+          "uniqueId": "7110842919874545140:-8538751079120369704",
+          "handType": "left",
+          "durationMs": 150
+        },
+        {
+          "action": "Gesture",
+          "gesture": "palm",
+          "handType": "right",
+          "worldPosition": {
+            "x": -5.2,
+            "y": 19.3,
+            "z": -60
+          },
+          "durationMs": 350
+        },
+        {
+          "action": "Pinch",
+          "handType": "right",
+          "worldPosition": {
+            "x": -5.2,
+            "y": 19.3,
+            "z": -60
+          },
+          "hold": true
+        },
+        {
+          "action": "Drag",
+          "handType": "right",
+          "worldPosition": {
+            "x": -5.2,
+            "y": 19.3,
+            "z": -60
+          },
+          "hold": true,
+          "durationMs": 1200
+        },
+        {
+          "action": "Release",
+          "handType": "right"
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"action\":\"Batch\",\"handState\":{\"left\":{\"status\":\"free\"},\"right\":{\"status\":\"free\"}},\"stepCount\":5,\"success\":true}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "savedFixedPanels": {
+    "args": {
+      "action": "Batch",
+      "actions": [
+        {
+          "action": "Pinch",
+          "uniqueId": "7699162287935670228:-7161751907771113102",
+          "handType": "left",
+          "hold": true
+        },
+        {
+          "action": "Drag",
+          "uniqueId": "7699162287935670228:-7161751907771113102",
+          "handType": "left",
+          "worldPosition": {
+            "x": 4,
+            "y": 33,
+            "z": -110
+          },
+          "hold": true,
+          "durationMs": 250
+        },
+        {
+          "action": "Rotate",
+          "handType": "left",
+          "rotation": {
+            "x": 0,
+            "y": 15,
+            "z": 0
+          },
+          "durationMs": 200
+        },
+        {
+          "action": "Release",
+          "handType": "left"
+        },
+        {
+          "action": "Pinch",
+          "uniqueId": "-7913987461377339740:-5849896042291184158",
+          "handType": "left",
+          "hold": true
+        },
+        {
+          "action": "Drag",
+          "uniqueId": "-7913987461377339740:-5849896042291184158",
+          "handType": "left",
+          "worldPosition": {
+            "x": -19,
+            "y": -13,
+            "z": -130
+          },
+          "hold": true,
+          "durationMs": 250
+        },
+        {
+          "action": "Rotate",
+          "handType": "left",
+          "rotation": {
+            "x": 0,
+            "y": 15,
+            "z": 0
+          },
+          "durationMs": 200
+        },
+        {
+          "action": "Release",
+          "handType": "left"
+        },
+        {
+          "action": "Pinch",
+          "uniqueId": "1769302797399838106:-8727242899632309896",
+          "handType": "left",
+          "hold": true
+        },
+        {
+          "action": "Drag",
+          "uniqueId": "1769302797399838106:-8727242899632309896",
+          "handType": "left",
+          "worldPosition": {
+            "x": 25,
+            "y": 1,
+            "z": -132
+          },
+          "hold": true,
+          "durationMs": 250
+        },
+        {
+          "action": "Rotate",
+          "handType": "left",
+          "rotation": {
+            "x": 0,
+            "y": 15,
+            "z": 0
+          },
+          "durationMs": 200
+        },
+        {
+          "action": "Release",
+          "handType": "left"
+        },
+        {
+          "action": "Pinch",
+          "uniqueId": "1887825375064638263:-5020629791110970328",
+          "handType": "left",
+          "hold": true
+        },
+        {
+          "action": "Drag",
+          "uniqueId": "1887825375064638263:-5020629791110970328",
+          "handType": "left",
+          "worldPosition": {
+            "x": 25,
+            "y": -25,
+            "z": -134
+          },
+          "hold": true,
+          "durationMs": 250
+        },
+        {
+          "action": "Rotate",
+          "handType": "left",
+          "rotation": {
+            "x": 0,
+            "y": 15,
+            "z": 0
+          },
+          "durationMs": 200
+        },
+        {
+          "action": "Release",
+          "handType": "left"
+        }
+      ],
+      "previewName": "Preview 1",
+      "timeoutMs": 20000
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"action\":\"Batch\",\"handState\":{\"left\":{\"status\":\"free\"},\"right\":{\"status\":\"free\"}},\"stepCount\":16,\"success\":true}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "savedLampStop": {
+    "args": {
+      "action": "Batch",
+      "previewName": "Preview 1",
+      "timeoutMs": 12000,
+      "actions": [
+        {
+          "action": "Pinch",
+          "uniqueId": "7461042862159577893:-8413256464564259338",
+          "handType": "left",
+          "durationMs": 150
+        },
+        {
+          "action": "Pinch",
+          "uniqueId": "5549472585603893621:-4842349489091845825",
+          "handType": "left",
+          "durationMs": 150
+        },
+        {
+          "action": "Pinch",
+          "uniqueId": "6576274729519500361:-5761416831215697025",
+          "handType": "left",
+          "durationMs": 150
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"action\":\"Batch\",\"handState\":{\"left\":{\"status\":\"free\"},\"right\":{\"status\":\"free\"}},\"stepCount\":3,\"success\":true}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

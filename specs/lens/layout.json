@@ -1,0 +1,80 @@
+{
+  "units": "centimeters",
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "buttonHeight": 4.8,
+  "buttonColliderDepth": 0.5,
+  "hosts": [
+    {
+      "name": "ReachableServiceHeader",
+      "size": [
+        48,
+        8
+      ],
+      "position": [
+        0,
+        31,
+        -110
+      ]
+    },
+    {
+      "name": "ReachableControlPanel",
+      "size": [
+        30,
+        40
+      ],
+      "position": [
+        -23,
+        -15,
+        -130
+      ]
+    },
+    {
+      "name": "ReachableFPVPanel",
+      "size": [
+        26,
+        25
+      ],
+      "position": [
+        21,
+        -1,
+        -132
+      ]
+    },
+    {
+      "name": "ReachableAimStatus",
+      "size": [
+        26,
+        20
+      ],
+      "position": [
+        21,
+        -27,
+        -134
+      ]
+    }
+  ],
+  "operatorUIInputs": {
+    "headerWidth": 48,
+    "headerHeight": 8,
+    "controlWidth": 30,
+    "controlHeight": 40,
+    "fpvWidth": 26,
+    "fpvHeight": 25,
+    "statusWidth": 26,
+    "statusHeight": 20,
+    "bodyTextSize": 64,
+    "buttonTextSize": 64,
+    "titleTextSize": 96,
+    "taglineTextSize": 64,
+    "boundaryTextSize": 56
+  },
+  "notes": [
+    "Set authored hosts and existing component inspector inputs consistently; script defaults do not replace existing overrides.",
+    "Frame manipulation and interaction planes remain disabled.",
+    "Native synthetic Preview verified; no physical actuation or standalone scene export."
+  ]
+}

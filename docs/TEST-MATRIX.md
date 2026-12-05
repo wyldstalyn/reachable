@@ -11,8 +11,10 @@ drive holds each, with zero unintended held interruptions. Held switching,
 release, stale input, fresh recovery and hand loss passed with the production
 watchdog unchanged. [Reports and repeatable command](evidence/2026-12-05/README.md)
 separate this generated-input result from human webcam and physical-device tests.
-Lens Studio was reopened, but the clipped UI and fresh native Preview tests are
-still blocked by the coding session's missing editor tools. Devices remain deferred.
+The editor connection was subsequently recovered from the actual Lens project
+folder. The clipped UI is fixed and 28 fresh native Preview checks pass, including
+text visibility and fixed-panel geometry. [Native Lens evidence](evidence/2026-12-05/lens-preview/README.md)
+records the exact scope; physical devices remain deferred.
 
 ## December 4 offline regression and SPECS preparation
 
@@ -151,4 +153,4 @@ bounds checks, but its Opal permission request remained pending and was stopped.
 Cameras were off afterward.
 
 Camera, LiDAR and headset capability cannot be proven by simulator tests. The
-SPECS Lens Studio Preview now has [separate partial evidence](evidence/2026-12-04/lens-preview/README.md); its final UI and interaction-bounds gates are not complete, and the subsequent export/recovery attempt failed. Reachable sends no motor commands; it does not disable motors owned by other apps.
+SPECS Lens Studio Preview now has [separate partial evidence](evidence/2026-12-04/lens-preview/README.md); that earlier pass had incomplete UI/bounds gates and a failed export/recovery attempt. The December 5 targeted UI/bounds pass above supersedes those gates; standalone scene export remains incomplete. Reachable sends no motor commands; it does not disable motors owned by other apps.

@@ -1,0 +1,10 @@
+{
+  "daemon": "stopped",
+  "sessions": [
+    {
+      "targetId": "Default/Snap_Plugin_Gui_PreviewPanel_52fc2a95-41a3-427b-a138-1e00eb1c405e",
+      "title": "Preview 1",
+      "breakpointsRemoved": 0
+    }
+  ]
+}

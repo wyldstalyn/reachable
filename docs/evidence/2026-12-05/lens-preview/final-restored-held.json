@@ -1,0 +1,139 @@
+{
+  "monotonicTimeMs": 189567.24316600594,
+  "source": "lens_preview_synthetic_hand",
+  "device": "lamp",
+  "epoch": 3,
+  "sequence": 1402,
+  "inputTracked": true,
+  "inputHeld": true,
+  "freshPinchEvent": false,
+  "inputKind": "IK_right_tracked_hand",
+  "uiSuppressed": false,
+  "inputCut": false,
+  "targetId": "exhibit-edge-03",
+  "targetPoint": [
+    0.6999999904632568,
+    0.04999998092651368,
+    1.0000000381469727
+  ],
+  "action": "direct",
+  "active": false,
+  "ready": false,
+  "reason": "stale input \u00b7 release to arm",
+  "pose": [
+    0.523599,
+    0.20818773868561438,
+    -0.024563216056843088,
+    0.008187738685614362,
+    0
+  ],
+  "goal": [
+    0.523599,
+    0.20818773868561438,
+    -0.024563216056843088,
+    0.008187738685614362,
+    0
+  ],
+  "requestedAim": {
+    "yaw": 0.6107259400673137,
+    "tilt": 0.04093869342807181
+  },
+  "commandEstimate": {
+    "yaw": 0.523599,
+    "tilt": 0.04093869342807181
+  },
+  "rendererJointAngles": [
+    0.5235990100836977,
+    0.20818774863136963,
+    -0.02456321433567806,
+    0.008187737989812063,
+    0
+  ],
+  "renderer": {
+    "jointNames": [
+      "base_yaw",
+      "base_pitch",
+      "elbow_pitch",
+      "wrist_pitch",
+      "wrist_roll"
+    ],
+    "jointAngles": [
+      0.5235990100836977,
+      0.20818774863136963,
+      -0.02456321433567806,
+      0.008187737989812063,
+      0
+    ],
+    "localQuaternions": [
+      [
+        0,
+        0,
+        -0.2588191628456116,
+        0.9659258127212524
+      ],
+      [
+        0,
+        0.10390599071979523,
+        0,
+        0.9945871233940125
+      ],
+      [
+        0,
+        0.012281298637390137,
+        0,
+        0.9999246001243591
+      ],
+      [
+        0,
+        0.0040938579477369785,
+        0,
+        0.9999917149543762
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "headForwardWorld": [
+      0.49958133697509766,
+      0.04092726111412048,
+      0.8652997016906738
+    ],
+    "eyeWorld": [
+      0,
+      13.299999237060547,
+      -184.39999389648438
+    ],
+    "targetWorld": [
+      28,
+      15.299999237060547,
+      -144.39999389648438
+    ],
+    "targetForwardDot": 48.68212127685547,
+    "fpvTargetScreen": [
+      0.4486275613307953,
+      0.49987781047821045
+    ],
+    "fpvTargetInFront": true,
+    "fpvCameraQuaternion": [
+      -0.005297488532960415,
+      0.96572345495224,
+      -0.019770490005612373,
+      -0.25876498222351074
+    ],
+    "fpvView": "virtual semantic lamp aim",
+    "observation": "renderer transform readback; no hardware or calibrated optical sensing"
+  },
+  "reachable": false,
+  "ignoredCapabilities": [],
+  "hardware": false,
+  "remoteNetworking": false,
+  "beamSupported": false,
+  "base": {
+    "forward": 0,
+    "yaw": 0,
+    "reason": "optional hoverboard not enabled; never a lamp capability"
+  }
+}

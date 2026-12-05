@@ -1,0 +1,476 @@
+{
+  "status": "verified",
+  "scope": "Targeted UI recovery and synthetic native InteractionKit Lens Preview tests only",
+  "generatedAt": "2026-12-05T19:49:20.873195+00:00",
+  "project": "Local Lens Studio project; inherited scene is not distributed",
+  "lensStudioVersion": "5.25.0.26111423",
+  "preview": "Preview 1",
+  "environment": "Sunlit Room / SPECS 27",
+  "physicalOutput": false,
+  "checks": [
+    {
+      "name": "Reachy native right-hand aim and tracked displacement",
+      "status": "pass",
+      "evidence": "final-reachy-direct-release-trace.json",
+      "details": null
+    },
+    {
+      "name": "Release freezes output",
+      "status": "pass",
+      "evidence": "final-reachy-direct-release-trace.json",
+      "details": {
+        "releasedRows": 93
+      }
+    },
+    {
+      "name": "Reachy acknowledgement rendered",
+      "status": "pass",
+      "evidence": "final-reachy-ack-trace.json",
+      "details": {
+        "peakAntennaRad": 0.21922251387456576
+      }
+    },
+    {
+      "name": "Held device switch preserves target ID and exact point",
+      "status": "pass",
+      "evidence": "final-reachy-ack-held.json; final-lamp-held-switch.json",
+      "details": null
+    },
+    {
+      "name": "Held device switch cannot restart",
+      "status": "pass",
+      "evidence": "final-lamp-held-switch-trace.json",
+      "details": null
+    },
+    {
+      "name": "Lamp fresh release and pinch enables aim",
+      "status": "pass",
+      "evidence": "final-lamp-fresh-ack.json",
+      "details": null
+    },
+    {
+      "name": "Lamp acknowledgement explicitly unsupported",
+      "status": "pass",
+      "evidence": "final-lamp-fresh-ack.json; final-lamp-ack-preview.png",
+      "details": [
+        "antennae acknowledgement: unsupported; aim only"
+      ]
+    },
+    {
+      "name": "Held action switch requires fresh clutch",
+      "status": "pass",
+      "evidence": "final-action-held-switch.json",
+      "details": null
+    },
+    {
+      "name": "Held target switch requires fresh clutch",
+      "status": "pass",
+      "evidence": "final-target-held-switch.json",
+      "details": null
+    },
+    {
+      "name": "Two distinct front-facing target IDs",
+      "status": "pass",
+      "evidence": "final-lamp-fresh-ack.json; final-lamp-exhibit.json",
+      "details": {
+        "ids": [
+          "visitor-01",
+          "exhibit-02"
+        ],
+        "forwardDots": [
+          41.23689651489258,
+          44.125282287597656
+        ]
+      }
+    },
+    {
+      "name": "Lamp out-of-range target is marked and bounded",
+      "status": "pass",
+      "evidence": "final-lamp-unreachable.json; final-lamp-limit-clear-preview.png",
+      "details": {
+        "requestedYawRad": 0.6107259400673137,
+        "boundedYawRad": 0.523599
+      }
+    },
+    {
+      "name": "200ms stale watchdog stops active input stream",
+      "status": "pass",
+      "evidence": "final-continuous-cut-trace.json",
+      "details": {
+        "stopAfterLastObservedDeliveredFrameMs": 201.8293330038432,
+        "stopAfterCutMs": 169.14683301001787
+      }
+    },
+    {
+      "name": "Restored input cannot restart while held",
+      "status": "pass",
+      "evidence": "final-continuous-cut-trace.json",
+      "details": null
+    },
+    {
+      "name": "STOP freezes active controller without held restart",
+      "status": "pass",
+      "evidence": "final-stop-held-trace.json",
+      "details": null
+    },
+    {
+      "name": "Joint limits and 0.6 rad/s rate bound",
+      "status": "pass",
+      "evidence": [
+        "final-reachy-direct-release-trace",
+        "final-reachy-ack-trace",
+        "final-lamp-held-switch-trace",
+        "final-lamp-fresh-ack-trace",
+        "final-action-held-switch-trace",
+        "final-target-held-switch-trace",
+        "final-lamp-exhibit-trace",
+        "final-lamp-unreachable-trace",
+        "final-continuous-cut-trace",
+        "final-stop-held-trace"
+      ],
+      "details": {
+        "maxRateRadS": 0.6000000000000006
+      }
+    },
+    {
+      "name": "Requested versus rendered transform readback retained",
+      "status": "pass",
+      "evidence": [
+        "final-reachy-direct-release-trace",
+        "final-reachy-ack-trace",
+        "final-lamp-held-switch-trace",
+        "final-lamp-fresh-ack-trace",
+        "final-action-held-switch-trace",
+        "final-target-held-switch-trace",
+        "final-lamp-exhibit-trace",
+        "final-lamp-unreachable-trace",
+        "final-continuous-cut-trace",
+        "final-stop-held-trace"
+      ],
+      "details": {
+        "maxJointReadbackErrorRad": 3.397100845070611e-08
+      }
+    },
+    {
+      "name": "Physical output and remote networking remain off",
+      "status": "pass",
+      "evidence": [
+        "final-reachy-direct-release-trace",
+        "final-reachy-ack-trace",
+        "final-lamp-held-switch-trace",
+        "final-lamp-fresh-ack-trace",
+        "final-action-held-switch-trace",
+        "final-target-held-switch-trace",
+        "final-lamp-exhibit-trace",
+        "final-lamp-unreachable-trace",
+        "final-continuous-cut-trace",
+        "final-stop-held-trace"
+      ],
+      "details": null
+    },
+    {
+      "name": "Primary captured control traces stay below stale frame-gap threshold",
+      "status": "pass",
+      "evidence": [
+        "final-reachy-direct-release-trace",
+        "final-reachy-ack-trace",
+        "final-lamp-held-switch-trace",
+        "final-lamp-fresh-ack-trace",
+        "final-action-held-switch-trace",
+        "final-target-held-switch-trace",
+        "final-lamp-exhibit-trace",
+        "final-lamp-unreachable-trace",
+        "final-continuous-cut-trace",
+        "final-stop-held-trace"
+      ],
+      "details": null
+    },
+    {
+      "name": "All 23 text elements fit in sampled device/action/safety states",
+      "status": "pass",
+      "evidence": [
+        "final-panel-manipulation-audit.json",
+        "final-baseline-audit.json",
+        "final-lamp-unreachable-audit.json",
+        "final-layout-audit.json",
+        "final-reachy-direct-audit.json",
+        "final-lamp-active-audit.json",
+        "final-stop-audit.json",
+        "final-lamp-ack-audit.json",
+        "final-lamp-direct-audit.json",
+        "final-fixed-panels-audit.json",
+        "final-cut-audit.json",
+        "saved-fixed-panels-audit.json",
+        "saved-layout-audit.json",
+        "saved-lamp-stopped-audit.json"
+      ],
+      "details": {
+        "stateAudits": 14,
+        "failures": []
+      }
+    },
+    {
+      "name": "Nine stock controls remain Direct|Indirect pinch only",
+      "status": "pass",
+      "evidence": "saved-fixed-panels-audit.json",
+      "details": null
+    },
+    {
+      "name": "All nine controls exercised through native IK pinch",
+      "status": "pass",
+      "evidence": "interaction-records.json",
+      "details": {
+        "controlsExercised": 9
+      }
+    },
+    {
+      "name": "Four fixed panels reject synthetic drag and rotation",
+      "status": "pass",
+      "evidence": "saved-layout-audit.json; saved-fixed-panels-audit.json; additional-interaction-records.json",
+      "details": null
+    },
+    {
+      "name": "Four panel aggregate XYZ bounds match independent expected dimensions",
+      "status": "pass",
+      "evidence": "saved-interaction-geometry.json",
+      "details": {
+        "panels": [
+          {
+            "name": "ReachableServiceHeader",
+            "expectedMin": [
+              -25.0,
+              26.0,
+              -131.0
+            ],
+            "expectedMax": [
+              25.0,
+              36.0,
+              -89.0
+            ],
+            "actualMin": [
+              -25,
+              26,
+              -131
+            ],
+            "actualMax": [
+              25,
+              36,
+              -89
+            ],
+            "pass": true
+          },
+          {
+            "name": "ReachableControlPanel",
+            "expectedMin": [
+              -39.0,
+              -36.0,
+              -151.0
+            ],
+            "expectedMax": [
+              -7.0,
+              6.0,
+              -109.0
+            ],
+            "actualMin": [
+              -39,
+              -36,
+              -151
+            ],
+            "actualMax": [
+              -7,
+              6,
+              -109
+            ],
+            "pass": true
+          },
+          {
+            "name": "ReachableFPVPanel",
+            "expectedMin": [
+              7.0,
+              -14.5,
+              -153.0
+            ],
+            "expectedMax": [
+              35.0,
+              12.5,
+              -111.0
+            ],
+            "actualMin": [
+              7,
+              -14.5,
+              -153
+            ],
+            "actualMax": [
+              35,
+              12.5,
+              -111
+            ],
+            "pass": true
+          },
+          {
+            "name": "ReachableAimStatus",
+            "expectedMin": [
+              7.0,
+              -38.0,
+              -155.0
+            ],
+            "expectedMax": [
+              35.0,
+              -16.0,
+              -113.0
+            ],
+            "actualMin": [
+              7,
+              -38,
+              -155
+            ],
+            "actualMax": [
+              35,
+              -16,
+              -113
+            ],
+            "pass": true
+          }
+        ],
+        "zDerivation": "Disabled IK plane volume still included by aggregate query: 2*(FrameConstants.nearFieldInteractionZoneDistance 15 + IK hysteresis 6)=42 cm. Actual Frame collider depth is 1 cm, independently checked below."
+      }
+    },
+    {
+      "name": "Four panel XY envelopes remain disjoint",
+      "status": "pass",
+      "evidence": "saved-interaction-geometry.json",
+      "details": null
+    },
+    {
+      "name": "Actual Frame collider depth is 1cm; interaction planes disabled",
+      "status": "pass",
+      "evidence": "saved-fixed-panels-audit.json",
+      "details": null
+    },
+    {
+      "name": "Final controls released, stopped and input restored",
+      "status": "pass",
+      "evidence": "final-state.json",
+      "details": null
+    },
+    {
+      "name": "Debugger daemon cleaned up",
+      "status": "pass",
+      "evidence": "debugger-cleanup.json",
+      "details": null
+    },
+    {
+      "name": "Saved visible preview startup clean",
+      "status": "pass",
+      "evidence": "saved-startup.json",
+      "details": null
+    }
+  ],
+  "traceMetrics": [
+    {
+      "file": "final-reachy-direct-release-trace.json",
+      "rows": 375,
+      "activeRows": 39,
+      "maxFrameGapMs": 55.997999996179715,
+      "maxJointRateRadS": 0.6000000000000002
+    },
+    {
+      "file": "final-reachy-ack-trace.json",
+      "rows": 162,
+      "activeRows": 53,
+      "maxFrameGapMs": 54.093832994112745,
+      "maxJointRateRadS": 0.6000000000000001
+    },
+    {
+      "file": "final-lamp-held-switch-trace.json",
+      "rows": 102,
+      "activeRows": 31,
+      "maxFrameGapMs": 88.1541249982547,
+      "maxJointRateRadS": 0.0
+    },
+    {
+      "file": "final-lamp-fresh-ack-trace.json",
+      "rows": 147,
+      "activeRows": 63,
+      "maxFrameGapMs": 54.23220800003037,
+      "maxJointRateRadS": 0.6000000000000003
+    },
+    {
+      "file": "final-action-held-switch-trace.json",
+      "rows": 99,
+      "activeRows": 30,
+      "maxFrameGapMs": 86.66220799204893,
+      "maxJointRateRadS": 0.0
+    },
+    {
+      "file": "final-target-held-switch-trace.json",
+      "rows": 293,
+      "activeRows": 72,
+      "maxFrameGapMs": 86.66220799204893,
+      "maxJointRateRadS": 2.49668001483132e-07
+    },
+    {
+      "file": "final-lamp-exhibit-trace.json",
+      "rows": 146,
+      "activeRows": 62,
+      "maxFrameGapMs": 57.25433299085125,
+      "maxJointRateRadS": 0.6000000000000003
+    },
+    {
+      "file": "final-lamp-unreachable-trace.json",
+      "rows": 367,
+      "activeRows": 133,
+      "maxFrameGapMs": 195.36087499000132,
+      "maxJointRateRadS": 0.6000000000000006
+    },
+    {
+      "file": "final-continuous-cut-trace.json",
+      "rows": 356,
+      "activeRows": 52,
+      "maxFrameGapMs": 71.74766701064073,
+      "maxJointRateRadS": 0.6000000000000006
+    },
+    {
+      "file": "final-stop-held-trace.json",
+      "rows": 512,
+      "activeRows": 102,
+      "maxFrameGapMs": 71.74766701064073,
+      "maxJointRateRadS": 0.6000000000000006
+    }
+  ],
+  "changedSource": [
+    "Assets/Scripts/ReachableOperatorUI.ts",
+    "Assets/Scripts/ReachableMain.ts"
+  ],
+  "changedScene": "Assets/Scene.scene",
+  "hashes": {
+    "Assets/Scripts/ReachableHandSession.ts": "4628fd2ba0b8b624933dd6220bcf402df015d2d29174c9d97ab167223871f36e",
+    "Assets/Scripts/ReachableMain.ts": "230b16f7e67ff0077abadf7a81829eb3f919649d67ee4ce0aceb0ae530df0d33",
+    "Assets/Scripts/ReachableSceneContracts.ts": "47f6865f846a924ec902593ceb3bfdc5a5a3a4b37ae5897894adf862e22fb9d9",
+    "Assets/Scripts/ReachableSimulation.ts": "6c64eb3d5df1632b386acdb8d6b218168850558cd9f47df4e1d56af1f119a7d4",
+    "Assets/Scripts/ReachableOperatorUI.ts": "448376f4add864cb41288e3cc31b510127e959bcfd9c9ac8e285ea2c0470dc1e",
+    "Assets/Scripts/ReachableIntentCore.ts": "5436168b6cb3ad0b3a517c61c1d400ff2807abc1e612ccac9870bee33c53dd37",
+    "Assets/Scripts/ReachableHandController.ts": "253f87be478a9f2001239ad6d346252680dd1f3df283847fbb50af9a4502011a",
+    "Assets/Scene.scene": "95fd4d9030146a113c75cd060533989be25587e94e9041092a047fb4afbc6e75"
+  },
+  "limitations": [
+    "Synthetic IK input; no physical devices, human tracking, physical camera, actuator or remote robot tests.",
+    "No optical calibration or real camera feedback; FPV and Lamp view remain virtual.",
+    "Bounded short traces prove control assertions, not a long-duration smoothness/performance benchmark.",
+    "Text rect/final-character audits cover the saved sampled states; unknown future copy or different typography requires a fresh layout check.",
+    "Earlier startup runs emitted UIKit capitilizationOverride deprecation warnings; saved final startup had no warnings/errors.",
+    "First screenshot-separated cut attempt already stopped before cut and is excluded from watchdog proof. Continuous final11 supplies that proof.",
+    "No two-hand scale gesture tool used; scale disabled readback and unchanged scale during drag/rotate verified.",
+    "No scene export, public repository edits, publication, installs or hardware operations."
+  ],
+  "screenshots": [
+    "before-preview.png",
+    "saved-reachy-preview.png",
+    "saved-lamp-stopped-preview.png",
+    "final-reachy-ack-preview.png",
+    "final-lamp-ack-preview.png",
+    "final-lamp-exhibit-preview.png",
+    "final-lamp-limit-clear-preview.png",
+    "final-input-cut-preview.png"
+  ]
+}

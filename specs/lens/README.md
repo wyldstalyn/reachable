@@ -2,7 +2,7 @@
 
 The seven scripts in `Assets/Scripts/` ran in **Lens Studio 5.25.0.26111423, Preview 1**, using InteractionKit 4.0.0 and UIKit 4.0.0. Synthetic hands entered the real InteractionKit path. No controller-command or joint-pose injection was used for the native run.
 
-**Status: partially verified.** Thirteen recorded control assertions pass. The final UI audit still finds clipped instructions, later held runs stopped on frame gaps, and the exhaustive interaction gate is incomplete. This directory is an authored-source bundle, **not a standalone `.esproj` or installable Lens**. The existing native Mac and Apple apps remain independently runnable from the repository root.
+**Status: targeted UI and synthetic-hand Preview pass verified.** The December 5 pass fixed clipped instructions and passed 28 checks covering native control, text layout, all nine controls and fixed-panel geometry. Physical devices and long-duration performance remain unverified. This directory is an authored-source bundle, **not a standalone `.esproj` or installable Lens**. The existing native Mac and Apple apps remain independently runnable from the repository root.
 
 ## Components and assembly
 
@@ -21,7 +21,7 @@ The local tested scene used robot stage `(0,-4,-190)` cm. Semantic eye origin is
 
 Reachy's camera is an identity child of the existing GLB `ReachyFPVMount`, which already has its 180° Y correction. Lamp uses a separately labeled virtual aim camera at the semantic eye origin. Both render target geometry on layer 29 into a 640×480 texture, render order -10. Main camera renders layers 0 and 29. This is renderer feedback, not physical camera or calibrated lamp optical feedback.
 
-The UI layout uses a header at `(0,31,-110)`, controls at `(-12,-22,-110)`, FPV at `(14,-13,-112)`, and aim status at `(14,-31,-114)` cm. Current size-64 body text clips several second lines: do not treat this layout as signed off or use it for hardware operation.
+The tested UI layout uses a 48×8 cm header at `(0,31,-110)`, 30×40 controls at `(-23,-15,-130)`, 26×25 FPV at `(21,-1,-132)`, and 26×20 aim status at `(21,-27,-134)` cm, all scale 1. [layout.json](layout.json) preserves the scene settings as well as the source defaults. Size-64 body text now fits the sampled states; button/collider height is 4.8 cm. Copying scripts alone does not update existing inspector overrides or host transforms.
 
 ## Repeat the operator routine
 
@@ -41,9 +41,10 @@ From the repository root, Node with `stripTypeScriptTypes` and Python 3:
 ```sh
 node specs/lens/tests/hand-event-order.mjs
 python3 specs/lens/tests/check-recorded-cases.py
+python3 specs/lens/tests/check-ui-recovery.py
 python3 specs/lens/tests/check-preview-trace.py docs/evidence/2026-12-04/lens-preview/lamp-cut-restore-release-trace.json
 ```
 
-The first command tests the real hand wrapper against mocked IK timing (10 cases, 50 rows); it is not native Preview proof. The other commands validate already-recorded native observations; they do not drive a new Preview run. See [the evidence report](../../docs/evidence/2026-12-04/lens-preview/README.md) for passed, failed and unverified scopes.
+The first command tests the real hand wrapper against mocked IK timing (10 cases, 50 rows); it is not native Preview proof. The other commands validate already-recorded native observations; they do not drive a new Preview run. See [the December 5 evidence report](../../docs/evidence/2026-12-05/lens-preview/README.md) for the UI fix and fresh native tests, and the [December 4 report](../../docs/evidence/2026-12-04/lens-preview/README.md) for retained earlier failures.
 
 Next small embodiment step: add the already-library Asimov aim adapter only after inventorying its named joints and limits; reuse these target IDs and clutch checks. Do not claim universal policy transfer. Voice/Muse can supply context or corrections, never motor commands. Hoverboard forward/yaw remains a separate disabled optional base capability and is never transferred to Lamp.

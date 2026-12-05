@@ -1,0 +1,128 @@
+{
+  "monotonicTimeMs": 93211.17591598886,
+  "source": "lens_preview_synthetic_hand",
+  "device": "reachy",
+  "epoch": 2,
+  "sequence": 742,
+  "inputTracked": true,
+  "inputHeld": false,
+  "freshPinchEvent": false,
+  "inputKind": "IK_right_tracked_hand",
+  "uiSuppressed": false,
+  "inputCut": false,
+  "targetId": "visitor-01",
+  "targetPoint": [
+    -0.22000000000000003,
+    0.11999998092651368,
+    1.0000000381469727
+  ],
+  "action": "direct",
+  "active": false,
+  "ready": true,
+  "reason": "released",
+  "pose": [
+    -0.21655029697119263,
+    -0.11666511560537711,
+    0,
+    0
+  ],
+  "goal": [
+    -0.21655029697119263,
+    -0.11666511560537711,
+    0,
+    0
+  ],
+  "requestedAim": {
+    "yaw": -0.21655029697119263,
+    "tilt": 0.11666511560537711
+  },
+  "commandEstimate": {
+    "yaw": -0.21655029697119263,
+    "tilt": 0.11666511560537711
+  },
+  "rendererJointAngles": [
+    -0.216550285832899,
+    -0.1166651179103261,
+    0,
+    0
+  ],
+  "renderer": {
+    "jointNames": [
+      "body_yaw",
+      "head_pitch",
+      "left_antenna",
+      "right_antenna"
+    ],
+    "jointAngles": [
+      -0.216550285832899,
+      -0.1166651179103261,
+      0,
+      0
+    ],
+    "localQuaternions": [
+      [
+        0,
+        -0.108063705265522,
+        0,
+        0.9941439628601074
+      ],
+      [
+        -0.05829948931932449,
+        0,
+        0,
+        0.998299241065979
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "headForwardWorld": [
+      -0.21340124309062958,
+      0.11640075594186783,
+      0.970005989074707
+    ],
+    "eyeWorld": [
+      -1.3657678365707397,
+      14.044964790344238,
+      -183.79196166992188
+    ],
+    "targetWorld": [
+      -8.800000190734863,
+      18.099998474121094,
+      -144.39999389648438
+    ],
+    "targetForwardDot": 40.26892852783203,
+    "fpvTargetScreen": [
+      0.48241180181503296,
+      0.5124077796936035
+    ],
+    "fpvTargetInFront": true,
+    "fpvCameraQuaternion": [
+      0.006300020031630993,
+      0.9924531579017639,
+      -0.05795813351869583,
+      0.10787991434335709
+    ],
+    "fpvView": "simulated head-mounted camera",
+    "observation": "renderer transform readback; no hardware or calibrated optical sensing"
+  },
+  "reachable": true,
+  "ignoredCapabilities": [],
+  "hardware": false,
+  "remoteNetworking": false,
+  "beamSupported": false,
+  "base": {
+    "forward": 0,
+    "yaw": 0,
+    "reason": "optional hoverboard not enabled; never a lamp capability"
+  }
+}

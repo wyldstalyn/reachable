@@ -1,0 +1,56 @@
+{
+  "rootSceneObjects": [
+    {
+      "enabled": true,
+      "name": "ThemeManager"
+    },
+    {
+      "enabled": true,
+      "name": "Camera Object"
+    },
+    {
+      "enabled": true,
+      "name": "Lighting"
+    },
+    {
+      "enabled": true,
+      "name": "InteractionKit"
+    },
+    {
+      "enabled": false,
+      "name": "Hello SPECS"
+    },
+    {
+      "enabled": true,
+      "name": "AiPreviewAgent Handler"
+    },
+    {
+      "enabled": false,
+      "name": "White Glove"
+    },
+    {
+      "enabled": false,
+      "name": "RemoteServiceGateway"
+    },
+    {
+      "enabled": false,
+      "name": "White Glove Ego"
+    },
+    {
+      "enabled": true,
+      "name": "LEAF Plugin Bridge"
+    },
+    {
+      "enabled": false,
+      "name": "Oblique Asimov Teleop"
+    },
+    {
+      "enabled": true,
+      "name": "ReachableMainRoot"
+    },
+    {
+      "enabled": true,
+      "name": "ReachableOperatorUIRoot"
+    }
+  ]
+}
