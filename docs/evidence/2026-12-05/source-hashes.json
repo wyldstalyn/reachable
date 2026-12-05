@@ -1,0 +1,12 @@
+{
+  "native/scripts/StreamingTests.swift": "200060621a9c34cef25d31775ad97f7c9280a461b76d05c27eaef02e67ac118f",
+  "native/Sources/HandTracker.swift": "0ac8f0fdea103933b8396920dd7233ed8dd47e7c52eded8a78c6da2111e0c9ce",
+  "native/Sources/HandVision.swift": "88a9a38e4262a3156f4ed7c60c9552e995b53f421abcfbcb6d4cb7d839e0cd5c",
+  "native/Sources/HandGesture.swift": "3834fd16362b42cee57409cfa9e9cb516baa350619b392e41c32b1dc887fdfec",
+  "native/Sources/OperatorModel.swift": "cf782e5d011ec387003da908bb54cc11efba388984a962271618a647dea649d7",
+  "native/Sources/Simulation.swift": "748299d190fe8dbd842bd9586420f57aee36a9d51fad3562d62cfdc6edc0ac9c",
+  "src/intent.js": "9f60dbd0567f5bd94c7973913eff16a517e3ce9ee5b48303d3d073118fdddcf1",
+  "src/native-bridge.js": "04fdff98bd4d28cae33dffd2343f526a7bdb76bfd34f36c8d41c64293bd8f8ab",
+  "native/fixtures/synthetic-open-hand.png": "d1c8f08076f4a85e8bdabcb6d077de95e9caac68119faca2c7507631caeb6954",
+  "native/fixtures/synthetic-pinch-hand.png": "aa908e2d02f9c8ce0d5187e15ea242c4b7137a1e74513888326898c2dd805285"
+}

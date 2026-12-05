@@ -168,6 +168,19 @@ bash native/scripts/test-native.sh
 bash native/scripts/render-demo.sh
 ```
 
+For a longer synthetic streaming check, extend each of the three drive holds
+(Reachy, Lamp, then recovery) for both camera input paths:
+
+```sh
+REACHABLE_STREAM_HOLD_SECONDS=30 bash native/scripts/test-native.sh
+```
+
+The override accepts 1–300 seconds per hold; omitting it preserves the short
+regression run. The report records the requested duration and retains the same
+200 ms watchdog, fresh-clutch requirement and interrupted-hold exit status.
+This exercises generated images through the asynchronous tracker, not a human
+using a webcam or physical SPECS.
+
 The renderer produces a 48-second MP4, command trace and 12 assertions in a new
 `demo/<timestamp>` folder. Generated hand images pass through the real Apple
 Vision detector, shared gesture filter, production `OperatorModel` and SceneKit

@@ -5,6 +5,14 @@ import ImageIO
 
 @main struct StreamingTests {
     static func main() throws {
+        let requestedHold=ProcessInfo.processInfo.environment["REACHABLE_STREAM_HOLD_SECONDS"]
+        let sustainedHold=requestedHold.flatMap(Double.init)
+        if let requestedHold=requestedHold {
+            guard let seconds=sustainedHold, seconds.isFinite, seconds>=1, seconds<=300 else {
+                fputs("REACHABLE_STREAM_HOLD_SECONDS must be a number from 1 through 300; got \(requestedHold)\n",stderr)
+                exit(1)
+            }
+        }
         let resources=URL(fileURLWithPath:CommandLine.arguments[1]), fixtures=try FixtureFrames(folder:URL(fileURLWithPath:CommandLine.arguments[2]))
         var reports=[[String:Any]](), interrupted=false
         for kind in (CommandLine.arguments.count>4 ? [CommandLine.arguments[4]] : ["pixel-buffer","jpeg"]) {
@@ -53,8 +61,11 @@ import ImageIO
             }
             producer.resume()
             func send(_ pose:String,_ frames:Int) {
+                let isDriveStage=["reachy-hold","lamp-hold","recovery-hold"].contains(stage)
+                let seconds=isDriveStage ? (sustainedHold ?? Double(frames)*0.1) : Double(frames)*0.1
+                if isDriveStage { print("RUN: \(kind) \(stage), \(seconds)s generated-hand hold");fflush(stdout) }
                 captureLock.lock();capturePose=pose;captureLock.unlock()
-                RunLoop.current.run(until:Date().addingTimeInterval(Double(frames)*0.1))
+                RunLoop.current.run(until:Date().addingTimeInterval(seconds))
                 captureLock.lock();capturePose=nil;captureLock.unlock()
             }
 
@@ -89,7 +100,10 @@ import ImageIO
                 try JSONSerialization.data(withJSONObject:trace,options:[.prettyPrinted,.sortedKeys]).write(to:URL(fileURLWithPath:CommandLine.arguments[3]+"."+kind+".trace.json"))
             }
             let report:[String:Any]=["source":kind,"continuousHoldVerified":continuous,"heldCheckpointActive":heldCheckpoints,"interruptionsWhilePinched":dropouts,"expectedHeldSwitchStops":expectedSwitchStops,"input":"AI-generated hand images","clock":"real monotonic clock and production asynchronous tracker","syntheticCameraFps":30,"receivedObservations":received,"phases":phases,"medianDeliveryMs":sorted[sorted.count/2],"maxAcceptedDeliveryMs":sorted.last!,"reachyAndLamp":true,"switchWhilePinchedBlocked":true,"releaseAndStaleStopped":true,"noHandStopped":true,"physicalOutput":model.state!.hardware]
-            reports.append(report);print(String(data:try JSONSerialization.data(withJSONObject:report,options:.sortedKeys),encoding:.utf8)!);fflush(stdout)
+            var timedReport=report
+            timedReport["requestedSustainedHoldSeconds"]=sustainedHold as Any? ?? NSNull()
+            timedReport["testScope"]="Synthetic image streaming through production tracker and simulation; no physical cameras or motors"
+            reports.append(timedReport);print(String(data:try JSONSerialization.data(withJSONObject:timedReport,options:.sortedKeys),encoding:.utf8)!);fflush(stdout)
         }
         if CommandLine.arguments.count>3 { try JSONSerialization.data(withJSONObject:reports,options:[.prettyPrinted,.sortedKeys]).write(to:URL(fileURLWithPath:CommandLine.arguments[3])) }
         print("PASS: functional movement, switching and stop checks through production asynchronous camera paths; inspect continuousHoldVerified separately")

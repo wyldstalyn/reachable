@@ -1,8 +1,18 @@
-# Validation matrix — December 4, 2026
+# Validation matrix — December 5, 2026
 
 This is a development prototype, not a completed physical-device validation.
 The source contains the iPhone/iPad and Vision Pro clients and the native Mac app.
 All commanded motion remains simulated; there is no physical motor transport.
+
+## December 5 sustained native streaming follow-up
+
+Both asynchronous native Mac camera paths passed three 30-second synthetic-hand
+drive holds each, with zero unintended held interruptions. Held switching,
+release, stale input, fresh recovery and hand loss passed with the production
+watchdog unchanged. [Reports and repeatable command](evidence/2026-12-05/README.md)
+separate this generated-input result from human webcam and physical-device tests.
+Lens Studio was reopened, but the clipped UI and fresh native Preview tests are
+still blocked by the coding session's missing editor tools. Devices remain deferred.
 
 ## December 4 offline regression and SPECS preparation
 
