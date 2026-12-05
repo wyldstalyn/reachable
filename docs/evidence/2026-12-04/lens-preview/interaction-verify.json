@@ -1,0 +1,787 @@
+{
+  "status": "incomplete",
+  "scope": "Nine action buttons measured; four fixed Frames explicitly incomplete. Gesture functional evidence is in closed-loop-summary.json.",
+  "interactions": [
+    {
+      "interaction": "DeviceReachy",
+      "target": "-8916813181159650489:-5009773332048525652",
+      "asset": "ReachableReachyMiniRoot",
+      "measured_cm": [
+        21.747787475585938,
+        29.287232875823975,
+        19.968017578125
+      ],
+      "expected_aabb_cm": [
+        19.8,
+        29.61,
+        16.2
+      ],
+      "worldPosition": [
+        0,
+        -4,
+        -190
+      ],
+      "expected_anchor": [
+        0,
+        -4,
+        -190
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 10.873893737792969,
+            "y": 25.187232971191406,
+            "z": -180.0159912109375
+          },
+          "min": {
+            "x": -10.873893737792969,
+            "y": -4.099999904632568,
+            "z": -199.9840087890625
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableReachyMiniRoot",
+          "parentName": "ReachableRobotStage",
+          "parentUniqueId": "5742441176482924305:-8411492926899522518",
+          "uniqueId": "-7434825855289965740:-6165116322054927620"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 0,
+            "y": -4,
+            "z": -190
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "TargetVisitor",
+      "target": "-1965956279126766713:-5046927510149223770",
+      "asset": "ReachableTargetVisitor",
+      "measured_cm": [
+        3.6000003814697266,
+        3.59999942779541,
+        3.600006103515625
+      ],
+      "expected_aabb_cm": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "worldPosition": [
+        -11.199999809265137,
+        17.299999237060547,
+        -144.39999389648438
+      ],
+      "expected_anchor": [
+        -11.2,
+        17.3,
+        -144.4
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": -9.399999618530273,
+            "y": 19.099998474121094,
+            "z": -142.59999084472656
+          },
+          "min": {
+            "x": -13,
+            "y": 15.499999046325684,
+            "z": -146.1999969482422
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableTargetVisitor",
+          "parentName": "ReachableMainRoot",
+          "parentUniqueId": "3251897483342400096:-5113336557221486633",
+          "uniqueId": "3224990018877804305:-7249803334073977039"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": -11.199999809265137,
+            "y": 17.299999237060547,
+            "z": -144.39999389648438
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "TargetEdge",
+      "target": "7110842919874545140:-8538751079120369704",
+      "asset": "ReachableTargetEdge",
+      "measured_cm": [
+        3.5999984741210938,
+        3.59999942779541,
+        3.600006103515625
+      ],
+      "expected_aabb_cm": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "worldPosition": [
+        28,
+        15.299999237060547,
+        -144.39999389648438
+      ],
+      "expected_anchor": [
+        28,
+        15.3,
+        -144.4
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 29.799999237060547,
+            "y": 17.099998474121094,
+            "z": -142.59999084472656
+          },
+          "min": {
+            "x": 26.200000762939453,
+            "y": 13.499999046325684,
+            "z": -146.1999969482422
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableTargetEdge",
+          "parentName": "ReachableMainRoot",
+          "parentUniqueId": "3251897483342400096:-5113336557221486633",
+          "uniqueId": "2181640433152639897:-5870822840520224794"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 28,
+            "y": 15.299999237060547,
+            "z": -144.39999389648438
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-unreachable-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "ActionAcknowledge",
+      "target": "-4177179642297497686:-6280215486575525066",
+      "asset": "ReachableTargetEdge",
+      "measured_cm": [
+        3.5999984741210938,
+        3.59999942779541,
+        3.600006103515625
+      ],
+      "expected_aabb_cm": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "worldPosition": [
+        28,
+        15.299999237060547,
+        -144.39999389648438
+      ],
+      "expected_anchor": [
+        28,
+        15.3,
+        -144.4
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 29.799999237060547,
+            "y": 17.099998474121094,
+            "z": -142.59999084472656
+          },
+          "min": {
+            "x": 26.200000762939453,
+            "y": 13.499999046325684,
+            "z": -146.1999969482422
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableTargetEdge",
+          "parentName": "ReachableMainRoot",
+          "parentUniqueId": "3251897483342400096:-5113336557221486633",
+          "uniqueId": "2181640433152639897:-5870822840520224794"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 28,
+            "y": 15.299999237060547,
+            "z": -144.39999389648438
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-unreachable-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "ActionDirect",
+      "target": "5552066593563168479:-5149456093157257061",
+      "asset": "ReachableTargetEdge",
+      "measured_cm": [
+        3.5999984741210938,
+        3.59999942779541,
+        3.600006103515625
+      ],
+      "expected_aabb_cm": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "worldPosition": [
+        28,
+        15.299999237060547,
+        -144.39999389648438
+      ],
+      "expected_anchor": [
+        28,
+        15.3,
+        -144.4
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 29.799999237060547,
+            "y": 17.099998474121094,
+            "z": -142.59999084472656
+          },
+          "min": {
+            "x": 26.200000762939453,
+            "y": 13.499999046325684,
+            "z": -146.1999969482422
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableTargetEdge",
+          "parentName": "ReachableMainRoot",
+          "parentUniqueId": "3251897483342400096:-5113336557221486633",
+          "uniqueId": "2181640433152639897:-5870822840520224794"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 28,
+            "y": 15.299999237060547,
+            "z": -144.39999389648438
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-unreachable-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "DeviceLamp",
+      "target": "7461042862159577893:-8413256464564259338",
+      "asset": "ReachableAutonomousLampRoot",
+      "measured_cm": [
+        23.72757911682129,
+        30.413986206054688,
+        18
+      ],
+      "expected_aabb_cm": [
+        22.73584,
+        31.24573,
+        18
+      ],
+      "worldPosition": [
+        0,
+        -4,
+        -190
+      ],
+      "expected_anchor": [
+        0,
+        -4,
+        -190
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 10.332562446594238,
+            "y": 26.163986206054688,
+            "z": -181
+          },
+          "min": {
+            "x": -13.39501667022705,
+            "y": -4.25,
+            "z": -199
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableAutonomousLampRoot",
+          "parentName": "ReachableRobotStage",
+          "parentUniqueId": "5742441176482924305:-8411492926899522518",
+          "uniqueId": "-5294803668624192359:-7652354852218976147"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 0,
+            "y": -4,
+            "z": -190
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "StopButton",
+      "target": "6576274729519500361:-5761416831215697025",
+      "asset": "ReachableAutonomousLampRoot",
+      "measured_cm": [
+        23.72757911682129,
+        30.413986206054688,
+        18
+      ],
+      "expected_aabb_cm": [
+        22.73584,
+        31.24573,
+        18
+      ],
+      "worldPosition": [
+        0,
+        -4,
+        -190
+      ],
+      "expected_anchor": [
+        0,
+        -4,
+        -190
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 10.332562446594238,
+            "y": 26.163986206054688,
+            "z": -181
+          },
+          "min": {
+            "x": -13.39501667022705,
+            "y": -4.25,
+            "z": -199
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableAutonomousLampRoot",
+          "parentName": "ReachableRobotStage",
+          "parentUniqueId": "5742441176482924305:-8411492926899522518",
+          "uniqueId": "-5294803668624192359:-7652354852218976147"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 0,
+            "y": -4,
+            "z": -190
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "CutInputButton",
+      "target": "1410700258149483328:-8900355263548740343",
+      "asset": "ReachableAutonomousLampRoot",
+      "measured_cm": [
+        23.72757911682129,
+        30.413986206054688,
+        18
+      ],
+      "expected_aabb_cm": [
+        22.73584,
+        31.24573,
+        18
+      ],
+      "worldPosition": [
+        0,
+        -4,
+        -190
+      ],
+      "expected_anchor": [
+        0,
+        -4,
+        -190
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 10.332562446594238,
+            "y": 26.163986206054688,
+            "z": -181
+          },
+          "min": {
+            "x": -13.39501667022705,
+            "y": -4.25,
+            "z": -199
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableAutonomousLampRoot",
+          "parentName": "ReachableRobotStage",
+          "parentUniqueId": "5742441176482924305:-8411492926899522518",
+          "uniqueId": "-5294803668624192359:-7652354852218976147"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 0,
+            "y": -4,
+            "z": -190
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "TargetExhibitRetry",
+      "target": "5549472585603893621:-4842349489091845825",
+      "asset": "ReachableTargetExhibit",
+      "measured_cm": [
+        3.5999984741210938,
+        3.5999984741210938,
+        3.600006103515625
+      ],
+      "expected_aabb_cm": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "worldPosition": [
+        18,
+        18.100000381469727,
+        -144.39999389648438
+      ],
+      "expected_anchor": [
+        18,
+        18.1,
+        -144.4
+      ],
+      "worldScale": [
+        1,
+        1,
+        1
+      ],
+      "worldRotation": {
+        "w": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "raw_snapshot": {
+        "bounds": {
+          "max": {
+            "x": 19.799999237060547,
+            "y": 19.899999618530273,
+            "z": -142.59999084472656
+          },
+          "min": {
+            "x": 16.200000762939453,
+            "y": 16.30000114440918,
+            "z": -146.1999969482422
+          }
+        },
+        "summary": {
+          "childCount": 1,
+          "componentTypes": [],
+          "enabled": true,
+          "name": "ReachableTargetExhibit",
+          "parentName": "ReachableMainRoot",
+          "parentUniqueId": "3251897483342400096:-5113336557221486633",
+          "uniqueId": "8995879494740887491:-5586580940825496132"
+        },
+        "transform": {
+          "worldPosition": {
+            "x": 18,
+            "y": 18.100000381469727,
+            "z": -144.39999389648438
+          },
+          "worldRotation": {
+            "w": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "worldScale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "visible": true,
+      "verdict": "pass",
+      "reason": "size within band, placed at anchor, visible",
+      "visual_evidence": [
+        "lamp-final-orthographic.png",
+        "reachy-final-orthographic.png"
+      ]
+    },
+    {
+      "interaction": "ReachableServiceHeader fixed Frame",
+      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "visible": null,
+      "verdict": "fail",
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+    },
+    {
+      "interaction": "ReachableControlPanel fixed Frame",
+      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "visible": null,
+      "verdict": "fail",
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+    },
+    {
+      "interaction": "ReachableFPVPanel fixed Frame",
+      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "visible": null,
+      "verdict": "fail",
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+    },
+    {
+      "interaction": "ReachableAimStatus fixed Frame",
+      "limitation": "Present in interactable inventory; no independent gesture/no-op verification. Not counted as a pass.",
+      "visible": null,
+      "verdict": "fail",
+      "reason": "incomplete: measured_cm / expected_aabb_cm missing or malformed"
+    }
+  ]
+}

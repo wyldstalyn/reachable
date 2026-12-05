@@ -96,11 +96,11 @@ from the simulated head because physical movement is disabled.
 
 The [48-second generated-hand walkthrough](https://github.com/wyldstalyn/reachable/releases/download/v0.2.0-alpha.2/Reachable-synthetic-hand-walkthrough.mp4) shows open → pinch → aim → release, switching embodiments, and stale-input recovery. It is an offline instructional replay using the real detector, not live webcam or hardware evidence.
 
-The December 4 pass completed all 41 iPhone/iPad/Vision Pro simulator tests with zero skips and fixed connection editing so it cannot engage the clutch. The iPad retained long XCTest animation waits; physical sensors and native SPECS remain unverified. [Screenshots and exact evidence](docs/evidence/2026-12-04/apple-followup.md) and [the test matrix](docs/TEST-MATRIX.md) distinguish those results.
+The December 4 pass completed all 41 iPhone/iPad/Vision Pro simulator tests with zero skips and fixed connection editing so it cannot engage the clutch. The iPad retained long XCTest animation waits; physical sensors remain unverified. [Screenshots and exact evidence](docs/evidence/2026-12-04/apple-followup.md) and [the test matrix](docs/TEST-MATRIX.md) distinguish those results.
 
 ## SPECS development
 
-The [SPECS foundation](specs/README.md) contains the portable typed controller, articulated robot assets and offline regression tests. It is explicitly **not yet a runnable or verified Lens Studio Preview integration**. The native Mac and Apple clients above remain the runnable prototype.
+The [SPECS source](specs/README.md) now includes an actual native Lens integration tested in Lens Studio Preview with synthetic InteractionKit hands: 13 recorded control assertions passed, including held switch, release, stale input and bounded Lamp aim. **Native Lens verification remains partial** because of clipped UI instructions, interrupted holds and incomplete Frame checks. [Evidence and screenshots](docs/evidence/2026-12-04/lens-preview/README.md) distinguish these results. The GitHub Lens folder is a source bundle requiring scene assembly; the Mac and Apple clients above remain directly runnable.
 
 ## Boundaries
 

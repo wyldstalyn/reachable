@@ -1,0 +1,43 @@
+{
+  "lens_studio": "5.25.0.26111423",
+  "packages": {
+    "InteractionKit": "4.0.0",
+    "UIKit": "4.0.0"
+  },
+  "status": "partial native Preview verification",
+  "files": [
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableMain.ts",
+      "sha256": "5fa8645aee20042577ab47eb8a7060f4723dc66ce6d778ef24b6827968fa0bf8"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableIntentCore.ts",
+      "sha256": "5436168b6cb3ad0b3a517c61c1d400ff2807abc1e612ccac9870bee33c53dd37"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableHandSession.ts",
+      "sha256": "4628fd2ba0b8b624933dd6220bcf402df015d2d29174c9d97ab167223871f36e"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableHandController.ts",
+      "sha256": "253f87be478a9f2001239ad6d346252680dd1f3df283847fbb50af9a4502011a"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableSimulation.ts",
+      "sha256": "6c64eb3d5df1632b386acdb8d6b218168850558cd9f47df4e1d56af1f119a7d4"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableSceneContracts.ts",
+      "sha256": "47f6865f846a924ec902593ceb3bfdc5a5a3a4b37ae5897894adf862e22fb9d9"
+    },
+    {
+      "path": "specs/lens/Assets/Scripts/ReachableOperatorUI.ts",
+      "sha256": "f67e1ba028df415e322f4139d684a12820769843dcca297c6dc4b8622b46c408"
+    }
+  ],
+  "notes": [
+    "These are exact authored source bytes from the tested local Lens.",
+    "No inherited project, package cache, credentials, camera frames or raw audio included.",
+    "This source bundle requires scene assembly; it is not a standalone .esproj."
+  ]
+}

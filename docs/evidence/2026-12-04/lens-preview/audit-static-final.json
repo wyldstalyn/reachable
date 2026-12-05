@@ -1,0 +1,87 @@
+{
+  "step": "audit-static",
+  "status": "ok",
+  "errors": [],
+  "retries": 0,
+  "deviations": [
+    "Final bounded filesystem-only audit of seven Reachable TypeScript files and reused assets. No editor, scene query, compile, Preview, fixes, agents, network or physical actuation. Only audit-static-final.json is written; previous audit-static.json is preserved.",
+    "Legacy exclusions preserved: verify-scripts.js scans 14 files and exits 1 for exactly 12 inherited Hard Rule 3 findings in HelloSpecs.ts (lines 1-5,25) and WhiteGlove.ts (lines 1-5,60); zero Reachable findings, zero warnings, lifecycle gate passed. WhiteGloveCapture.ts retains its explicit header size rationale.",
+    "Hard Rule 3: zero Reachable non-UI Text/UIKit violations, hand-rolled panel/button/label-stack violations, private-theme writes, BackPlate references or handmade dismiss controls. Zero grid-cell carve-outs. The two UI local-position assignments are crosshair center/depth and content-root depth; the Main collider match only reads existing components to toggle debug drawing.",
+    "All 51 Reachable inputs have this.field reads. Seven files span 24-310 lines. Mechanics-driven plan exempts lower-tier knob cap; inherited watchdog/rate/joint safety constants remain fixed by the explicit core_reuse contract. No music planned, no requireAsset calls anywhere in Assets/Scripts, and all Reachable relative imports resolve.",
+    "All seven scripts, three planned GLBs and ReachableFPV.renderTarget exist with .meta files. GLB hashes match mesh.json and scripts-fix3.json. Main uses typed ReachableOperatorUI, Simulation consumes authored root/joint/marker/camera/texture inputs, and Main forwards Simulation.fpvTexture to UI. Actual scene bindings remain the runtime audit responsibility.",
+    "All 13 inspected plan/asset/mesh/scripts/UI/fix/bootstrap records contain step,status,errors,deviations,retries. scripts.json records all three marker-color inputs and explicit defaults; ui.json records current panel and typography settings. Source exposure is verified; final serialized scene values are not inferred.",
+    "No verdict on final scene saving, placement, ThemeManager, required scene bindings, diagnostic debris, rendered dimensions, text clipping, marker appearance, native pinch behavior or runtime logs. Updated 64/96/56 typography and async Frame completion need coordinated native validation.",
+    "UI Cut input can stop through hover suppression before the stale timeout; that alone cannot prove the 200ms watchdog. Preserve separate labeled synthetic delivery-cut evidence and native behavior evidence."
+  ],
+  "issues": [],
+  "resolved_prior_issues": [
+    {
+      "category": "exposure-discipline",
+      "file": "Assets/Scripts/ReachableSimulation.ts",
+      "evidence": "Lines 25-27 declare reachableMarkerColor, unreachableMarkerColor and unselectedMarkerColor; render reads all three at line 95 and requested-marker colors at line 99. scripts.json includes each input and explicit default."
+    },
+    {
+      "category": "initialization-failure-reporting",
+      "file": "Assets/Scripts/ReachableOperatorUI.ts",
+      "evidence": "initialize throws after prior failed attempt (line 71) or a missing host (line 80). Main sets started only after ui.initialize returns (line 61), so synchronous missing-host failure cannot log READY or start its update loop."
+    }
+  ],
+  "fix_checks": {
+    "fix1": "Marker-color inputs are live; missing-host initialization fails explicitly; Frame close/follow setters are inside onInitialized.",
+    "fix2": "HandController preserves a fresh down edge for at most 150ms until held arrives and invalidates it on stop/cut; UI uses stock dark RoundedRectangle backing, public blendMode/opacity and stock trigger diagnostics. Existing hand controller hash matches fix3.",
+    "fix3": "Simulation clones only marker materials and sets baseColorFactor plus RGB emissiveFactor, with no ENABLE_GLTF_LIGHTING runtime write. All nine UI buttons use the same factory with Direct|Indirect after initialize. Typography inputs/defaults are button/body/tagline 64, title 96, boundary 56; additive-display limitation comment retained."
+  },
+  "verification": {
+    "command": "node <installed-clad>/skills/specs-author-scripts/tools/verify-scripts.js <local-lens-project>/Assets/Scripts",
+    "exit_code": 1,
+    "files_scanned": 14,
+    "reachable_findings": 0,
+    "legacy_excluded_findings": 12,
+    "warnings": 0,
+    "lifecycle_gate": "passed",
+    "input_count": 51,
+    "unused_inputs": [],
+    "missing_relative_imports": [],
+    "requireAsset_count": 0,
+    "missing_requireAsset": [],
+    "files": {
+      "Assets/Scripts/ReachableHandController.ts": {
+        "lines": 117,
+        "sha256": "253f87be478a9f2001239ad6d346252680dd1f3df283847fbb50af9a4502011a"
+      },
+      "Assets/Scripts/ReachableHandSession.ts": {
+        "lines": 72,
+        "sha256": "4628fd2ba0b8b624933dd6220bcf402df015d2d29174c9d97ab167223871f36e"
+      },
+      "Assets/Scripts/ReachableIntentCore.ts": {
+        "lines": 182,
+        "sha256": "5436168b6cb3ad0b3a517c61c1d400ff2807abc1e612ccac9870bee33c53dd37"
+      },
+      "Assets/Scripts/ReachableMain.ts": {
+        "lines": 122,
+        "sha256": "5fa8645aee20042577ab47eb8a7060f4723dc66ce6d778ef24b6827968fa0bf8"
+      },
+      "Assets/Scripts/ReachableOperatorUI.ts": {
+        "lines": 310,
+        "sha256": "f67e1ba028df415e322f4139d684a12820769843dcca297c6dc4b8622b46c408"
+      },
+      "Assets/Scripts/ReachableSceneContracts.ts": {
+        "lines": 24,
+        "sha256": "47f6865f846a924ec902593ceb3bfdc5a5a3a4b37ae5897894adf862e22fb9d9"
+      },
+      "Assets/Scripts/ReachableSimulation.ts": {
+        "lines": 125,
+        "sha256": "6c64eb3d5df1632b386acdb8d6b218168850558cd9f47df4e1d56af1f119a7d4"
+      }
+    },
+    "glb_sha256": {
+      "ReachableAutonomousLamp.glb": "83ccdee40f38f16aec7d61450464648c7fbb75434ff3b3b29a9dcc25a9c5906b",
+      "ReachableReachyMini.glb": "6a2401dca7f02327792ff51449710d12e4137264f7456772dec00ed98a8d4cfd",
+      "ReachableTargetMarker.glb": "d75e6abef57714aabdbe320c23e4287d4c96745af543bb08b8699b2c1532438b"
+    },
+    "core_session_hand_hashes_match_fix3": true,
+    "glb_hashes_match_mesh_and_fix3": true,
+    "native_runtime": "not run; static audit only"
+  },
+  "output_path": ".clad/steps/audit-static-final.json"
+}

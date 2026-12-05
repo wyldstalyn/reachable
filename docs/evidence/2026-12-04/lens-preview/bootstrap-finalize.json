@@ -1,0 +1,217 @@
+{
+  "step": "bootstrap-scripts",
+  "mode": "targeted-finalize",
+  "output_path": ".clad/steps/bootstrap-finalize.json",
+  "status": "partial",
+  "errors": [],
+  "deviations": [
+    "Targeted finalization only: no new scene objects, source edits, feature changes or placement mutations.",
+    "One typed scene-graphql mutation batch applied all six requested values; no VirtualScene apply needed.",
+    "GraphQL aggregate isError was true only for three already-correct values (taglineTextSize, boundaryTextSize, panelColor); independent readback and saved scene confirm exact intended values within float precision. No retries or second apply.",
+    "Existing Main and Hand refs verified by component properties after getProperty serialized native references as empty objects.",
+    "Historical bootstrap-scripts.json failure record retained unchanged, per root instruction.",
+    "Visual completion remains partial: baseline shows crowded status text and acknowledgement label not visibly legible; full glyph-fit measurement and closed-loop gesture tests belong to root.",
+    "Placement not remeasured in this targeted no-transform-change pass; no claim of layout pass."
+  ],
+  "retries": 0,
+  "applies_used": 1,
+  "virtual_scene_applies_used": 0,
+  "graphql_mutation_batches": 1,
+  "wired_inputs": [
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "bodyTextSize",
+      "value": 64,
+      "verified": true
+    },
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "boundaryTextSize",
+      "value": 56,
+      "verified": true
+    },
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "buttonTextSize",
+      "value": 64,
+      "verified": true
+    },
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "panelColor",
+      "value": {
+        "w": 1,
+        "x": 0.02500000037252903,
+        "y": 0.03999999910593033,
+        "z": 0.04500000178813934
+      },
+      "verified": true
+    },
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "taglineTextSize",
+      "value": 64,
+      "verified": true
+    },
+    {
+      "component_id": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "input": "titleTextSize",
+      "value": 96,
+      "verified": true
+    }
+  ],
+  "apply_errors": [
+    {
+      "kind": "idempotent_write_warning",
+      "inputs": [
+        "taglineTextSize",
+        "boundaryTextSize",
+        "panelColor"
+      ],
+      "resolution": "Readback already matches desired values; saved Scene.scene also matches."
+    }
+  ],
+  "placement": {
+    "overlaps": [
+      "Not remeasured; baseline shows dense text requiring root glyph-fit audit."
+    ],
+    "containment_violations": [
+      "Unverified; acknowledgement label is not clearly legible in baseline."
+    ],
+    "viewport_escapes": [
+      "Not remeasured in targeted finalization."
+    ]
+  },
+  "synckit_hygiene": null,
+  "project_saved": true,
+  "scene_disk": {
+    "path": "<local-lens-project>/Assets/Scene.scene",
+    "bytes": 382933,
+    "mtime_ns": 1796428332038491000,
+    "sha256": "fe74494bde34ba584d6c12a28b9cb721d3747670dd2d77967ffc83b2d320b7e0"
+  },
+  "saved_input_evidence": "Assets/Scene.scene lines 3273-3285 contain button64/body64/title96/tagline64/boundary56/panelColor(.025,.04,.045,1).",
+  "compile_initial": {
+    "logFile": "<lens-studio-user-data>/logs/LensStudioLog-2026-12-04-14-31-11-599-6633d.txt",
+    "status": "succeeded"
+  },
+  "compile_final": {
+    "logFile": "<lens-studio-user-data>/logs/LensStudioLog-2026-12-04-14-31-11-599-6633d.txt",
+    "status": "succeeded"
+  },
+  "runtime_log_status": "clean",
+  "runtime_errors": [],
+  "runtime_warnings": [
+    "W 15:52:26.610 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/61bac0400e5c9b45618577c49e5dc67a/Data/Scripts/Components/Layout2D/TextMeasurement.js:116] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+    "W 15:52:26.621 [Preview 1] [textMetricsKey@d452a8a1-6742-4084-8cf6-84d3407f6757/61bac0400e5c9b45618577c49e5dc67a/Data/Scripts/Components/Layout2D/TextMeasurement.js:107] Warning on 'capitilizationOverride': This API is deprecated. Deprecated APIs will stop functioning in an upcoming Lens Studio version.",
+    "W 15:52:27.211 [CamPlat.LensCore.Scn.Rendering.SnapGraphics] Depth format Depth24UnormStencil8 is not renderable; using Depth32FloatStencil8. (×5)"
+  ],
+  "runtime_evidence": {
+    "previewName": "Preview 1",
+    "status": "success",
+    "firstActivityAtMs": 3788,
+    "windowElapsedMs": 7238,
+    "logFile": "<lens-studio-user-data>/logs/LensStudioLog-2026-12-04-14-31-11-599-6633d.txt",
+    "byteOffset": 8126720,
+    "truncated": true,
+    "printsCapped": false,
+    "errorsCapped": false,
+    "nine_pinch_only_controls": 9,
+    "four_surfaces_ready": 4,
+    "main_ready": true,
+    "scope": "Startup only. No gesture or long-running behavior tested by this finalizer."
+  },
+  "readbacks": {
+    "hand_operatorUIRoot": {},
+    "hand_previewMouseFixture": false,
+    "hand_worldCamera": {},
+    "main_handController": {},
+    "main_simulation": {},
+    "main_ui": {},
+    "simulation_reachableMarkerColor": {
+      "w": 1,
+      "x": 0.25,
+      "y": 0.949999988079071,
+      "z": 0.6899999976158142
+    },
+    "simulation_unreachableMarkerColor": {
+      "w": 1,
+      "x": 1,
+      "y": 0.3499999940395355,
+      "z": 0.07999999821186066
+    },
+    "simulation_unselectedMarkerColor": {
+      "w": 1,
+      "x": 0.30000001192092896,
+      "y": 0.3400000035762787,
+      "z": 0.36000001430511475
+    },
+    "ui_bodyTextSize": 64,
+    "ui_boundaryTextSize": 56,
+    "ui_buttonTextSize": 64,
+    "ui_panelColor": {
+      "w": 1,
+      "x": 0.02500000037252903,
+      "y": 0.03999999910593033,
+      "z": 0.04500000178813934
+    },
+    "ui_taglineTextSize": 64,
+    "ui_titleTextSize": 96
+  },
+  "reference_readbacks": {
+    "main_ui": {
+      "UUID": "415a430d-edac-4b3b-bfb4-f3ee706a1a0f",
+      "name": "ReachableOperatorUI"
+    },
+    "main_simulation": {
+      "UUID": "ec58d256-2c48-42bc-8ae5-ef82411bf2c8",
+      "name": "ReachableSimulation"
+    },
+    "main_handController": {
+      "UUID": "a3b11dfa-6f89-4837-8946-9412c45d9f92",
+      "name": "ReachableHandController"
+    },
+    "hand_worldCamera": {
+      "UUID": "00000000-0000-0065-0000-000000000065",
+      "name": "Camera"
+    },
+    "hand_operatorUIRoot": {
+      "UUID": "01b3eb23-d873-4d8b-b44b-9669e4c85484",
+      "name": "ReachableOperatorUIRoot"
+    },
+    "hand_previewMouseFixture": false
+  },
+  "marker_defaults_verified": {
+    "reachable": {
+      "w": 1,
+      "x": 0.25,
+      "y": 0.949999988079071,
+      "z": 0.6899999976158142
+    },
+    "unreachable": {
+      "w": 1,
+      "x": 1,
+      "y": 0.3499999940395355,
+      "z": 0.07999999821186066
+    },
+    "unselected": {
+      "w": 1,
+      "x": 0.30000001192092896,
+      "y": 0.3400000035762787,
+      "z": 0.36000001430511475
+    },
+    "emissive_runtime_probe": "Not performed; baseline visually shows mint and gray markers. Root owns clone-property probe and unreachable orange check."
+  },
+  "screenshot_paths": [
+    "<local-lens-project>/.clad/steps/bootstrap-finalize-preview1.png"
+  ],
+  "not_verified": [
+    "All wrapped glyph fit and text clipping",
+    "Closed-loop tracked pinch/release, switch-pending and stale-input behavior after fixes",
+    "Runtime marker clone emissive values and unreachable orange state",
+    "Hardware, networking, headset readability"
+  ],
+  "physical_actuation": false,
+  "network_enabled": false,
+  "publication": false
+}

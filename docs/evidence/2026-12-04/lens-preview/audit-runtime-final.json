@@ -1,0 +1,61 @@
+{
+  "step": "audit-runtime",
+  "status": "partial",
+  "errors": [],
+  "retries": 0,
+  "deviations": [
+    "Final read-only audit after three fix cycles. No refresh, compile, interaction, scene/source mutation, save, network, physical actuation or publication. Root concurrently owns native hand testing; snapshots therefore represent different moments, not a controlled interaction sequence.",
+    "audit-static-final.json is ok with no issues; no static checks repeated. Old clutch race and trigger findings are not re-reported: source fixes exist and final native proof belongs to root.",
+    "Actual Preview 1 panel inspected, not only an orthographic capture. Additive black transparency is expected and is not itself a defect. Header, buttons, requested/command/rendered aim values and mint/gray markers are now readable. The remaining finding is concrete missing multiline text.",
+    "One enabled ThemeManager is first root and editor _theme is System3. Authored Main/UI roots exist. No ZZProbe or authored diagnostic debris found; existing IK, AiPreviewAgent, LEAF and runtime dispatchers are retained infrastructure. RemoteServiceGateway, White Glove and legacy Asimov teleop roots are disabled.",
+    "Saved Scene.scene is 382933 bytes, sha256 fe74494bde34ba584d6c12a28b9cb721d3747670dd2d77967ffc83b2d320b7e0, mtime_ns 1796428332038491006; matches bootstrap-finalize save and contains Main/UI roots.",
+    "Reachy runtime aggregate while articulated measured 22.3166 x 29.1806 x 22.0018 cm, consistent with 19.8 x 29.61 x 16.2 cm rest envelope. Sole import scale 100, wrappers 1. Disabled Lamp measured 22.7358 x 31.2457 x 18 cm; matches mesh manifest but does not establish visible Lamp appearance at that snapshot. Target spheres measured 3.6 cm. No scale defect.",
+    "Four panel XY envelopes remain disjoint: Control maxX=1, FPV/Status minX=2; FPV minY=-24, Status maxY=-25; Header separate. No confirmed coplanar overlap. Text QueryRuntimeScene bounds are fallback 20 cm cubes, not usable glyph bounds.",
+    "All nine controls emitted targetingMode=3 after initialization in final Preview 1 logs. Runtime Interactable property reader returns no fields, so bitmask proof is instrumented runtime startup logs, not independent property readback. Direct|Indirect excludes Poke; no interaction verdict inferred.",
+    "Actual panel and supplementary orthographic view show mint requested/selected marker, gray other target and FPV crosshair. Prior all-black marker defect is resolved for observed states. Orange unreachable state was not captured in this read-only audit. Orthographic multi-panel capture clips outer edges due capture framing, so it is not evidence of horizontal panel clipping.",
+    "No runtime error lines since final bootstrap byte offset 8126720 through 15:55:00 local; actual Preview renders and queries succeed. Historical failures remain in old records. No SyncKit planned, so hygiene triple is not applicable.",
+    "Three-cycle cap respected: remaining authored UI limitation is reported without another fix."
+  ],
+  "issues": [
+    {
+      "category": "multiline-ui-text-clipping",
+      "severity": "hard",
+      "file": "Assets/Scripts/ReachableOperatorUI.ts",
+      "responsible_step": "ui",
+      "detail": "At final body/button size 64, multiline ElementContent rows do not display all stored text. Actual Preview panel shows only Direct while runtime Text is 'Direct\\nattention'; FPV legend shows 'Crosshair: view center' while its second line 'Dot: requested target · no camera feed' is absent; reachability shows IN RANGE/error but its second line 'No hardware feedback' is absent. ClutchHint's stored OPEN HAND → PINCH + HOLD · RELEASE TO STOP line is absent below the visible state fragment. Capability text shows only its first wrapped phrase; the Reachy 'No locomotion · no motor connection' line is absent. This hides operating and simulation limitations. Acknowledge itself is now visible. Root should report this self-caused UI limitation after the three-cycle cap; no claim that black additive transparency is the defect."
+    }
+  ],
+  "runtime_log_status": "clean",
+  "scene_saved": true,
+  "debris_found": [],
+  "verification": {
+    "preview": "Preview 1",
+    "actual_preview_panel_inspected": true,
+    "scene_structure": "pass",
+    "theme": "pass",
+    "saved_scene": "pass",
+    "diagnostic_cleanup": "pass",
+    "scale": "pass_observed_geometry",
+    "panel_coplanar_overlap": "none_observed",
+    "all_nine_buttons_mode3": "runtime_startup_logs",
+    "mint_gray_markers": "pass_world_and_fpv",
+    "orange_unreachable_marker": "not_observed",
+    "fpv_texture_and_crosshair": "present",
+    "title_and_acknowledge_label": "visible",
+    "multiline_operating_and_limitations_text": "fail",
+    "native_hand_loop": "root_owned_not_audited",
+    "hardware_network": "not_tested"
+  },
+  "evidence_paths": [
+    ".clad/steps/audit-runtime-final-panel.png",
+    ".clad/steps/bootstrap-finalize.json",
+    ".clad/steps/audit-static-final.json"
+  ],
+  "not_verified": [
+    "Controlled native pinch, release, stale input, switch-pending and fresh-clutch sequence; root owns current test.",
+    "Unreachable orange state and selected/unselected identity across a controlled switch sequence.",
+    "Full independent runtime Interactable bitmask readback; startup instrumentation is available.",
+    "Physical SPECS readability, hardware, remote networking, lamp optical calibration or beam."
+  ],
+  "output_path": ".clad/steps/audit-runtime-final.json"
+}

@@ -8,13 +8,13 @@ All commanded motion remains simulated; there is no physical motor transport.
 
 A fresh isolated Mac build passes the shared core, native model, FPV, generated-image hand detector and both asynchronous generated-hand streaming paths. [Commands, timing and rendered evidence](evidence/2026-12-04/README.md) preserve the distinction from human camera and physical-device testing.
 
-The `specs/` development folder adds a typed controller port and articulated exports of the existing robot fixtures. It is not yet a runnable Lens project. The editor liveness gate worked before loading the existing project, but native Reachable Preview did not become available during this pass. No Lens closed-loop pass is claimed.
+The `specs/` folder now includes the native Lens source and a real Preview closed-loop pass with synthetic IK hands: 13 control assertions passed. Verification remains partial: UI clipping, later timing interruptions and four untested Frame interactables remain. The public source bundle requires scene assembly. [Native Lens evidence](evidence/2026-12-04/lens-preview/README.md) supersedes the earlier editor-startup blocker.
 
 ## Fresh Apple simulator pass — December 4
 
 The final source passes all **41 tests** across iPhone (14), iPad (14), and Vision Pro (13), with zero skipped checks. A reproduced iPhone connection-form overlap is fixed: editing hides the clutch, stops simulation and suspends tracked input. Tests verify Next/Done navigation and unchanged pose while typing. Depth math now covers four display rotations and nonidentity camera pose.
 
-[Full evidence and screenshots](evidence/2026-12-04/apple-followup.md) retain the initial failure and the iPad animation-wait caveat. The iPad functionally passed but its video workflow took 317 seconds due to repeated XCTest animation-complete waits; no latency/smoothness pass is claimed. Physical iPhone remains locked with Developer Mode disabled; iPad/headset are unavailable, and MacBook execution and native SPECS Preview remain unverified.
+[Full evidence and screenshots](evidence/2026-12-04/apple-followup.md) retain the initial failure and the iPad animation-wait caveat. The iPad functionally passed but its video workflow took 317 seconds due to repeated XCTest animation-complete waits; no latency/smoothness pass is claimed. Physical iPhone remains locked with Developer Mode disabled; iPad/headset are unavailable, and MacBook execution remains unverified; native SPECS Preview has separate partial evidence linked above.
 
 ## Build 4 camera follow-up — December 3
 
