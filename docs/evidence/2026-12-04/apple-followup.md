@@ -22,7 +22,7 @@ Product/test source commit: `5ffaf2d`. Unsigned generic iOS/iPadOS and visionOS 
 
 The iPad's independent screen capture during the wait showed a dismissed keyboard, visible connection controls and stopped pose. XCTest nevertheless reported missing animation-complete notifications. The functional result must not be described as a smoothness or latency pass.
 
-Physical status rechecked: paired iPhone locked with Developer Mode disabled; iPad and Vision Pro unavailable. No MacBook SSH service was advertised during discovery and no configured SSH host was found. This does not establish that remote access can never be configured; no MacBook execution was verified. Lens Studio remains occupied by the active Asimov project, and no Reachable Lens Preview pass is claimed.
+Physical status on December 4: paired iPhone locked with Developer Mode disabled; iPad and Vision Pro unavailable. No MacBook SSH service was advertised during discovery and no configured SSH host was found. This does not establish that remote access can never be configured; no MacBook execution was verified. Lens testing was separate from this Apple run; the later [December 5 native Lens pass](../2026-12-05/lens-preview/README.md) verifies the targeted UI and synthetic-hand workflow.
 
 The synthetic loopback server opens no camera. Test simulators run sequentially, without restarting shared CoreSimulator services or altering another task's simulator.
 
@@ -57,4 +57,14 @@ xcodebuild -project apple/Reachable.xcodeproj -scheme ReachableVision \
   -collect-test-diagnostics never test
 ```
 
-Run the iOS scheme separately on iPhone and iPad. A missing video fixture is a skip, not a pass; the recorded final runs had zero skipped tests. Stop the fixture with Ctrl-C afterward. Original failed and final `.xcresult` bundles remain in the local `apple/evidence` directory; the portable [summary](apple-simulator-summary.json) records counts and source identity.
+Run the iOS scheme separately on iPhone and iPad. A missing video fixture is a skip, not a pass; the recorded final runs had zero skipped tests. Stop the fixture with Ctrl-C afterward.
+
+The final `.xcresult` bundles are retained locally under the original validation
+checkout, `SPECS/work/Reachable-clad-publish/apple/evidence/`, not the release
+checkout's `apple/evidence/`. They are not included in the GitHub source download.
+On December 5, `xcrun xcresulttool get test-results summary --path <bundle>`
+revalidated each original bundle: 14/14 iPhone, 14/14 iPad and 13/13 Vision Pro,
+zero failed/skipped. This was a result inspection, not a new simulator run.
+The Apple and native application sources are unchanged from tested commit
+`5ffaf2d`. The portable [summary](apple-simulator-summary.json) records the relative
+bundle names, local base, counts and source identity.

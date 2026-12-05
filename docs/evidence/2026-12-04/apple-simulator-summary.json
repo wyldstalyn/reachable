@@ -43,7 +43,7 @@
   ],
   "caveats": [
     "iPad video test passed after repeated 60-second XCTest animation-complete waits; not a latency or smoothness pass",
-    "No physical sensors, MacBook webcam, or native SPECS Lens verified"
+    "This Apple simulator pass does not verify physical sensors or MacBook webcam. Native SPECS Preview has separate December 5 targeted evidence."
   ],
   "deviceSDKBuilds": [
     {
@@ -58,5 +58,12 @@
       "signed": false,
       "installedOnDevice": false
     }
-  ]
+  ],
+  "resultBundleBase": "SPECS/work/Reachable-clad-publish (original local validation checkout)",
+  "resultBundlesIncludedInGitHub": false,
+  "resultBundleRevalidation": {
+    "date": "2026-12-05",
+    "method": "xcrun xcresulttool get test-results summary --path <original local bundle> --compact",
+    "result": "All three original bundles match recorded counts; zero failed or skipped. No new simulator run."
+  }
 }
