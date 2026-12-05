@@ -40,3 +40,7 @@ CLAD's full-build workflow limits this pass to three audit/fix cycles; the remai
 See [native Lens source and routine](../../../../specs/lens/README.md) and its SHA-256 source manifest. `final-commands.json` records a subset of later tool arguments; `interaction-geometry-raw.json` includes each button action and post-action full transform/bounds. Current runtime IDs must be discovered anew before replay. Metadata contains synthetic target/gesture state only.
 
 The canonical typed core and GLBs were reused unchanged. No inherited private scene, package cache, credentials or user camera/audio capture is included. This repository addition is a source/evidence bundle; it is not a standalone Lens project export. Mac/iOS/iPadOS/visionOS source and their run instructions remain at the repository root.
+
+## Subsequent portable-scene export attempt
+
+The official editor export call failed its destination check and Lens Studio exited; zero export files were produced. The saved scene hash still exactly matches the previously tested build. The standard recovery launch reached Reachable startup, but its MCP tool list did not settle within 120 seconds, and the recovery script stopped that instance. [Exact metadata](native-export-attempt.json) preserves the failed attempt. The standalone Lens package remains unavailable; the source bundle and Mac/Apple apps are unchanged. A working editor session and verified export-path contract are required before retrying.

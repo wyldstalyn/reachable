@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "operation": "Lens Studio AssetManager.exportSceneObjects through official MCP",
+  "included_roots": [
+    "ThemeManager",
+    "Camera Object",
+    "Lighting",
+    "InteractionKit",
+    "ReachableMainRoot",
+    "ReachableOperatorUIRoot"
+  ],
+  "destination_kind": "new local directory",
+  "output_file_count": 0,
+  "observed_error": "Failed to export scene objects to file ReachableLensExport-20261204. Error: Check failed: (FileSystem::dirExists(destFile))",
+  "process_outcome": "Lens Studio exited during export; transport failed. Exact cause beyond exporter destination check is unverified.",
+  "saved_scene_sha256": "fe74494bde34ba584d6c12a28b9cb721d3747670dd2d77967ffc83b2d320b7e0",
+  "saved_scene_unchanged": true,
+  "recovery": {
+    "tool": "installed ls-studio-recover script",
+    "result": "FAILED",
+    "reason": "MCP answered on expected port but tool list did not settle within 120 seconds; last count -1.",
+    "startup_observation": "ReachableMain READY present in recovery launch log.",
+    "final_process_state": "Recovery script stopped the instance it launched.",
+    "next_step": "Open the saved project in Lens Studio and resume from a session with a working editor connection; inspect the native export destination contract before retrying."
+  },
+  "mac_apple_source_modified": false,
+  "previous_test_evidence_invalidated": false,
+  "portable_lens_export_ready": false,
+  "physical_actuation": false
+}
