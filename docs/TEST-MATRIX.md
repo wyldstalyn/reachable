@@ -141,5 +141,4 @@ bounds checks, but its Opal permission request remained pending and was stopped.
 Cameras were off afterward.
 
 Camera, LiDAR and headset capability cannot be proven by simulator tests. The
-SPECS Lens Studio Preview remains a separate, unverified integration. Reachable
-sends no motor commands; it does not disable motors owned by other apps.
+SPECS Lens Studio Preview now has [separate partial evidence](evidence/2026-12-04/lens-preview/README.md); its final UI and interaction-bounds gates are not complete, and the subsequent export/recovery attempt failed. Reachable sends no motor commands; it does not disable motors owned by other apps.
